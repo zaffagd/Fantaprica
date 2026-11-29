@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>28ª F.P.-Cup 2025/2026 - Fantaprica</title>
+    <style>
+        :root {
+            --primary-color: #1b4332;
+            --secondary-color: #2d6a4f;
+            --accent-color: #d8f3dc;
+            --gold-color: #d4af37;
+            --text-dark: #212529;
+            --bg-light: #f8f9fa;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+        }
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .back-link {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            font-size: 0.9rem;
+            background: rgba(255,255,255,0.15);
+            padding: 0.4rem 0.9rem;
+            border-radius: 20px;
+            margin-bottom: 1rem;
+            transition: background 0.2s;
+        }
+        .back-link:hover {
+            background: rgba(255,255,255,0.3);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.2rem;
+        }
+        header p {
+            margin: 0.5rem 0 0;
+            font-size: 1.05rem;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .section-title {
+            font-size: 1.6rem;
+            color: var(--primary-color);
+            margin: 2rem 0 1rem;
+            border-bottom: 2px solid #dee2e6;
+            padding-bottom: 0.5rem;
+        }
+        .table-wrapper {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.06);
+            overflow-x: auto;
+            border-top: 5px solid var(--gold-color);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+            font-size: 0.95rem;
+        }
+        thead {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        th, td {
+            padding: 0.85rem 0.6rem;
+            border-bottom: 1px solid #eee;
+        }
+        th {
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            font-size: 0.85rem;
+        }
+        td.team-col, th.team-col {
+            text-align: left;
+            padding-left: 1rem;
+            white-space: nowrap;
+        }
+        tbody tr:hover {
+            background-color: #f1f8f5;
+        }
+        tr.champion {
+            background-color: #fffdf0;
+            font-weight: 700;
+        }
+        tr.champion td.team-col {
+            color: var(--primary-color);
+        }
+        .pos-badge {
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            line-height: 24px;
+            border-radius: 50%;
+            background: #e9ecef;
+            font-weight: 700;
+            font-size: 0.85rem;
+        }
+        tr.champion .pos-badge {
+            background: var(--gold-color);
+            color: white;
+        }
+        .scores-table {
+            font-size: 0.82rem;
+        }
+        .scores-table th, .scores-table td {
+            padding: 0.7rem 0.45rem;
+            white-space: nowrap;
+        }
+        .scores-table th.sticky-col, .scores-table td.sticky-col {
+            position: sticky;
+            left: 0;
+            z-index: 2;
+        }
+        .scores-table thead th.sticky-col {
+            background-color: var(--primary-color);
+        }
+        .scores-table tbody td.sticky-col {
+            background-color: white;
+            border-right: 2px solid #dee2e6;
+        }
+        .scores-table tbody tr.champion td.sticky-col {
+            background-color: #fffdf0;
+        }
+        .scores-table tbody tr:hover td.sticky-col {
+            background-color: #f1f8f5;
+        }
+        .total-col {
+            font-weight: 700;
+            color: var(--primary-color);
+            background-color: #f8f9fa;
+            border-left: 2px solid #dee2e6;
+        }
+        .best-day {
+            font-weight: 700;
+            color: var(--secondary-color);
+            background-color: var(--accent-color);
+        }
+        .note {
+            font-size: 0.82rem;
+            color: #666;
+            margin-top: 0.75rem;
+        }
+        /* Bar Chart Race */
+        .race-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.06);
+            border-top: 5px solid var(--secondary-color);
+            padding: 1.25rem 1.5rem 1.5rem;
+        }
+        .race-controls {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 1.2rem;
+            padding-bottom: 0.9rem;
+            border-bottom: 1px solid #eee;
+        }
+        .race-btn {
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            padding: 0.45rem 0.95rem;
+            font-size: 0.88rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.2s, transform 0.1s;
+        }
+        .race-btn:hover {
+            background-color: var(--secondary-color);
+        }
+        .race-btn:active {
+            transform: scale(0.97);
+        }
+        .race-btn.secondary {
+            background-color: #e9ecef;
+            color: var(--text-dark);
+        }
+        .race-btn.secondary:hover {
+            background-color: #dee2e6;
+        }
+        .race-slider-wrap {
+            flex: 1;
+            min-width: 180px;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+        .race-slider {
+            flex: 1;
+            accent-color: var(--secondary-color);
+            cursor: pointer;
+        }
+        .race-speed {
+            border: 1px solid #ced4da;
+            border-radius: 6px;
+            padding: 0.4rem 0.55rem;
+            font-size: 0.85rem;
+            background: white;
+            color: var(--text-dark);
+            cursor: pointer;
+        }
+        .race-stage {
+            position: relative;
+            height: 368px;
+            margin-top: 0.5rem;
+            overflow: hidden;
+        }
+        .race-grid {
+            position: absolute;
+            top: 0;
+            bottom: 24px;
+            left: 145px;
+            right: 75px;
+            pointer-events: none;
+        }
+        .race-tick {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            border-left: 1px dashed #e2e8f0;
+        }
+        .race-tick-label {
+            position: absolute;
+            bottom: -22px;
+            left: 0;
+            transform: translateX(-50%);
+            font-size: 0.72rem;
+            color: #6c757d;
+            white-space: nowrap;
+        }
+        .race-bars {
+            position: relative;
+            height: 344px;
+        }
+        .race-row {
+            position: absolute;
+            left: 0;
+            right: 0;
+            height: 36px;
+            display: flex;
+            align-items: center;
+            transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+            will-change: transform;
+        }
+        .race-label {
+            width: 145px;
+            padding-right: 12px;
+            box-sizing: border-box;
+            text-align: right;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .race-track {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            height: 28px;
+            margin-right: 75px;
+            position: relative;
+        }
+        .race-bar {
+            height: 100%;
+            border-radius: 0 6px 6px 0;
+            min-width: 4px;
+            position: relative;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+        }
+        .race-value {
+            position: absolute;
+            left: 100%;
+            top: 50%;
+            transform: translateY(-50%);
+            margin-left: 8px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            font-variant-numeric: tabular-nums;
+            white-space: nowrap;
+        }
+        .race-day-badge {
+            background: var(--accent-color);
+            color: var(--primary-color);
+            padding: 0.4rem 0.85rem;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            font-weight: 800;
+            white-space: nowrap;
+            border: 1px solid rgba(45, 106, 79, 0.2);
+        }
+        @media (max-width: 600px) {
+            .race-label {
+                width: 110px;
+                font-size: 0.76rem;
+                padding-right: 8px;
+            }
+            .race-grid {
+                left: 110px;
+                right: 62px;
+            }
+            .race-track {
+                margin-right: 62px;
+            }
+        }
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: #343a40;
+            color: white;
+            margin-top: 3rem;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="back-link">← Torna alla Stagione 2025/2026</a>
+        <h1>🏆 28ª F.P.-Cup (2025/2026)</h1>
+        <p>Classifica Finale a Punteggio Cumulativo • Anno Solare 2026 (21 Giornate)</p>
+    </header>
+
+    <div class="container">
+
+        <!-- CLASSIFICA FINALE -->
+        <h2 class="section-title">🏆 Classifica Finale</h2>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Pos</th>
+                        <th class="team-col">Squadra</th>
+                        <th>Presidente</th>
+                        <th>Punti Totali</th>
+                        <th>Media / G</th>
+                        <th>Distacco</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="champion">
+                        <td><span class="pos-badge">1</span></td>
+                        <td class="team-col">A.C. Lemonsoda 🏆</td>
+                        <td>Zaffa</td>
+                        <td><strong>1.517,0</strong></td>
+                        <td>72,24</td>
+                        <td>—</td>
+                    </tr>
+                    <tr>
+                        <td><span class="pos-badge">2</span></td>
+                        <td class="team-col">S.S. Serenissimi</td>
+                        <td>Togno</td>
+                        <td><strong>1.503,0</strong></td>
+                        <td>71,57</td>
+                        <td>-14,0</td>
+                    </tr>
+                    <tr>
+                        <td><span class="pos-badge">3</span></td>
+                        <td class="team-col">F.C. Azulgrana</td>
+                        <td>Saa</td>
+                        <td><strong>1.490,0</strong></td>
+                        <td>70,95</td>
+                        <td>-27,0</td>
+                    </tr>
+                    <tr>
+                        <td><span class="pos-badge">4</span></td>
+                        <td class="team-col">A.C. Equinox</td>
+                        <td>Luca</td>
+                        <td><strong>1.476,0</strong></td>
+                        <td>70,29</td>
+                        <td>-41,0</td>
+                    </tr>
+                    <tr>
+                        <td><span class="pos-badge">5</span></td>
+                        <td class="team-col">F.T. Merengues</td>
+                        <td>Trillo</td>
+                        <td><strong>1.474,5</strong></td>
+                        <td>70,21</td>
+                        <td>-42,5</td>
+                    </tr>
+                    <tr>
+                        <td><span class="pos-badge">6</span></td>
+                        <td class="team-col">Nonloso</td>
+                        <td>Camel</td>
+                        <td><strong>1.443,5</strong></td>
+                        <td>68,74</td>
+                        <td>-73,5</td>
+                    </tr>
+                    <tr>
+                        <td><span class="pos-badge">7</span></td>
+                        <td class="team-col">F.C. Borgorosso</td>
+                        <td>Toi</td>
+                        <td><strong>1.421,0</strong></td>
+                        <td>67,67</td>
+                        <td>-96,0</td>
+                    </tr>
+                    <tr>
+                        <td><span class="pos-badge">8</span></td>
+                        <td class="team-col">F.C. Gotto</td>
+                        <td>Nini</td>
+                        <td><strong>1.416,5</strong></td>
+                        <td>67,45</td>
+                        <td>-100,5</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- ANDAMENTO TEMPORALE (BAR CHART RACE) -->
+        <h2 class="section-title">📈 Andamento Temporale della Competizione</h2>
+        <div class="race-card" id="race-section">
+            <div class="race-controls">
+                <button type="button" class="race-btn" id="race-toggle">▶ Play</button>
+                <button type="button" class="race-btn secondary" id="race-restart">↺ Riparti</button>
+                <div class="race-slider-wrap">
+                    <input type="range" class="race-slider" id="race-slider" min="0" max="20" step="0.01" value="0" aria-label="Seleziona giornata">
+                </div>
+                <select class="race-speed" id="race-speed" aria-label="Velocità animazione">
+                    <option value="0.3">0.5x</option>
+                    <option value="0.6" selected>1x</option>
+                    <option value="1.2">2x</option>
+                </select>
+                <div class="race-day-badge" id="race-day-label">1ª Giornata</div>
+            </div>
+            <div class="race-stage">
+                <div class="race-grid" id="race-grid"></div>
+                <div class="race-bars" id="race-bars"></div>
+            </div>
+        </div>
+
+        <!-- TABELLA RIASSUNTIVA GIORNATA PER GIORNATA -->
+        <h2 class="section-title">📊 Risultati Giornata per Giornata</h2>
+        <div class="table-wrapper">
+            <table class="scores-table">
+                <thead>
+                    <tr>
+                        <th>Pos</th>
+                        <th class="team-col sticky-col">Squadra</th>
+                        <th>1ª</th>
+                        <th>2ª</th>
+                        <th>3ª</th>
+                        <th>4ª</th>
+                        <th>5ª</th>
+                        <th>6ª</th>
+                        <th>7ª</th>
+                        <th>8ª</th>
+                        <th>9ª</th>
+                        <th>10ª</th>
+                        <th>11ª</th>
+                        <th>12ª</th>
+                        <th>13ª</th>
+                        <th>14ª</th>
+                        <th>15ª</th>
+                        <th>16ª</th>
+                        <th>17ª</th>
+                        <th>18ª</th>
+                        <th>19ª</th>
+                        <th>20ª</th>
+                        <th>21ª</th>
+                        <th>Totale</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="champion">
+                        <td><span class="pos-badge">1</span></td>
+                        <td class="team-col sticky-col">A.C. Lemonsoda 🏆</td>
+                        <td>77.5</td>
+                        <td>71.5</td>
+                        <td>77.5</td>
+                        <td class="best-day">74.0</td>
+                        <td class="best-day">89.0</td>
+                        <td>69.0</td>
+                        <td class="best-day">78.5</td>
+                        <td>69.5</td>
+                        <td>72.5</td>
+                        <td>70.5</td>
+                        <td>73.5</td>
+                        <td>67.0</td>
+                        <td>70.0</td>
+                        <td>77.5</td>
+                        <td>62.0</td>
+                        <td>70.0</td>
+                        <td>76.0</td>
+                        <td>71.0</td>
+                        <td>61.5</td>
+                        <td>76.0</td>
+                        <td>63.0</td>
+                        <td class="total-col">1.517,0</td>
+                    </tr>
+                    <tr>
+                        <td><span class="pos-badge">2</span></td>
+                        <td class="team-col sticky-col">S.S. Serenissimi</td>
+                        <td>68.5</td>
+                        <td>66.5</td>
+                        <td class="best-day">78.0</td>
+                        <td>65.0</td>
+                        <td>63.5</td>
+                        <td>76.0</td>
+                        <td>77.0</td>
+                        <td>70.0</td>
+                        <td>67.0</td>
+                        <td>73.0</td>
+                        <td>68.0</td>
+                        <td>70.0</td>
+                        <td>61.0</td>
+                        <td class="best-day">79.0</td>
+                        <td>82.5</td>
+                        <td>75.0</td>
+                        <td>68.5</td>
+                        <td class="best-day">81.5</td>
+                        <td>67.5</td>
+                        <td class="best-day">80.0</td>
+                        <td>65.5</td>
+                        <td class="total-col">1.503,0</td>
+                    </tr>
+                    <tr>
+                        <td><span class="pos-badge">3</span></td>
+                        <td class="team-col sticky-col">F.C. Azulgrana</td>
+                        <td>69.5</td>
+                        <td>69.5</td>
+                        <td>71.0</td>
+                        <td>67.0</td>
+                        <td>65.5</td>
+                        <td>74.5</td>
+                        <td>71.0</td>
+                        <td class="best-day">76.0</td>
+                        <td class="best-day">80.0</td>
+                        <td>69.0</td>
+                        <td>62.5</td>
+                        <td class="best-day">74.5</td>
+                        <td>76.5</td>
+                        <td>63.0</td>
+                        <td class="best-day">86.5</td>
+                        <td>61.0</td>
+                        <td>73.0</td>
+                        <td>72.0</td>
+                        <td>69.0</td>
+                        <td>69.0</td>
+                        <td>70.0</td>
+                        <td class="total-col">1.490,0</td>
+                    </tr>
+                    <tr>
+                        <td><span class="pos-badge">4</span></td>
+                        <td class="team-col sticky-col">A.C. Equinox</td>
+                        <td class="best-day">83.0</td>
+                        <td>64.5</td>
+                        <td>72.0</td>
+                        <td>62.0</td>
+                        <td>75.5</td>
+                        <td>63.0</td>
+                        <td>72.0</td>
+                        <td class="best-day">76.0</td>
+                        <td>64.0</td>
+                        <td>68.0</td>
+                        <td class="best-day">84.0</td>
+                        <td>67.0</td>
+                        <td>68.5</td>
+                        <td>65.5</td>
+                        <td>69.5</td>
+                        <td>66.0</td>
+                        <td class="best-day">78.5</td>
+                        <td>66.0</td>
+                        <td>70.0</td>
+                        <td>65.0</td>
+                        <td class="best-day">76.0</td>
+                        <td class="total-col">1.476,0</td>
+                    </tr>
+                    <tr>
+                        <td><span class="pos-badge">5</span></td>
+                        <td class="team-col sticky-col">F.T. Merengues</td>
+                        <td>67.5</td>
+                        <td>73.0</td>
+                        <td>72.5</td>
+                        <td>71.5</td>
+                        <td>76.0</td>
+                        <td>66.0</td>
+                        <td>72.5</td>
+                        <td>65.0</td>
+                        <td>75.0</td>
+                        <td>67.5</td>
+                        <td>69.0</td>
+                        <td>68.0</td>
+                        <td class="best-day">87.0</td>
+                        <td>68.0</td>
+                        <td>63.5</td>
+                        <td>69.5</td>
+                        <td>64.0</td>
+                        <td>73.5</td>
+                        <td>68.5</td>
+                        <td>67.5</td>
+                        <td>69.5</td>
+                        <td class="total-col">1.474,5</td>
+                    </tr>
+                    <tr>
+                        <td><span class="pos-badge">6</span></td>
+                        <td class="team-col sticky-col">Nonloso</td>
+                        <td>58.0</td>
+                        <td class="best-day">77.0</td>
+                        <td>76.5</td>
+                        <td>65.5</td>
+                        <td>77.0</td>
+                        <td class="best-day">78.0</td>
+                        <td>68.5</td>
+                        <td>67.5</td>
+                        <td>56.0</td>
+                        <td>67.5</td>
+                        <td>63.0</td>
+                        <td>65.5</td>
+                        <td>64.0</td>
+                        <td>75.0</td>
+                        <td>71.0</td>
+                        <td class="best-day">85.0</td>
+                        <td>60.5</td>
+                        <td>58.5</td>
+                        <td class="best-day">77.5</td>
+                        <td>61.0</td>
+                        <td>71.0</td>
+                        <td class="total-col">1.443,5</td>
+                    </tr>
+                    <tr>
+                        <td><span class="pos-badge">7</span></td>
+                        <td class="team-col sticky-col">F.C. Borgorosso</td>
+                        <td>66.5</td>
+                        <td>65.5</td>
+                        <td>68.0</td>
+                        <td>65.5</td>
+                        <td>61.5</td>
+                        <td>70.5</td>
+                        <td>75.0</td>
+                        <td>66.0</td>
+                        <td>71.0</td>
+                        <td class="best-day">80.5</td>
+                        <td>67.5</td>
+                        <td>73.5</td>
+                        <td>67.0</td>
+                        <td>66.5</td>
+                        <td>62.0</td>
+                        <td>60.0</td>
+                        <td>69.0</td>
+                        <td>66.5</td>
+                        <td>65.5</td>
+                        <td>63.0</td>
+                        <td>70.5</td>
+                        <td class="total-col">1.421,0</td>
+                    </tr>
+                    <tr>
+                        <td><span class="pos-badge">8</span></td>
+                        <td class="team-col sticky-col">F.C. Gotto</td>
+                        <td>65.5</td>
+                        <td>70.5</td>
+                        <td>73.0</td>
+                        <td>67.0</td>
+                        <td>74.5</td>
+                        <td>58.0</td>
+                        <td>70.0</td>
+                        <td>65.0</td>
+                        <td>70.5</td>
+                        <td>65.5</td>
+                        <td>70.0</td>
+                        <td>73.5</td>
+                        <td>60.5</td>
+                        <td>74.0</td>
+                        <td>73.0</td>
+                        <td>64.5</td>
+                        <td>67.0</td>
+                        <td>65.0</td>
+                        <td>67.0</td>
+                        <td>69.0</td>
+                        <td>53.5</td>
+                        <td class="total-col">1.416,5</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="note">I punteggi evidenziati in verde indicano il miglior risultato di giornata.</p>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Fantaprica.it • Lega Fanta-Prica dal 1995/1996</p>
+    </footer>
+
+    <script>
+        (function () {
+            const TEAM_COLORS = {
+                "A.C. Lemonsoda": "#2d6a4f",
+                "S.S. Serenissimi": "#1d4ed8",
+                "F.C. Azulgrana": "#b91c1c",
+                "A.C. Equinox": "#d97706",
+                "F.T. Merengues": "#475569",
+                "Nonloso": "#7c3aed",
+                "F.C. Borgorosso": "#be123c",
+                "F.C. Gotto": "#0891b2"
+            };
+
+            const rows = document.querySelectorAll(".scores-table tbody tr");
+            const teams = [];
+            rows.forEach((tr) => {
+                const nameCell = tr.querySelector("td.team-col");
+                if (!nameCell) return;
+                const cleanName = nameCell.textContent.replace("🏆", "").trim();
+                const cells = tr.querySelectorAll("td");
+                // cells[0] = Pos, cells[1] = Squadra, cells[2..22] = 1ª..21ª, cells[23] = Totale
+                const daily = [];
+                for (let i = 2; i <= 22; i++) {
+                    daily.push(parseFloat(cells[i].textContent.trim()));
+                }
+                const cumulative = [];
+                let acc = 0;
+                for (const val of daily) {
+                    acc = Math.round((acc + val) * 10) / 10;
+                    cumulative.push(acc);
+                }
+                teams.push({
+                    name: cleanName,
+                    color: TEAM_COLORS[cleanName] || "#2d6a4f",
+                    cumulative
+                });
+            });
+
+            if (!teams.length) return;
+
+            const ROW_HEIGHT = 43;
+            const MAX_G_IDX = 20; // 0..20 => 1ª..21ª Giornata
+            const barsContainer = document.getElementById("race-bars");
+            const gridContainer = document.getElementById("race-grid");
+            const dayLabel = document.getElementById("race-day-label");
+            const toggleBtn = document.getElementById("race-toggle");
+            const restartBtn = document.getElementById("race-restart");
+            const slider = document.getElementById("race-slider");
+            const speedSelect = document.getElementById("race-speed");
+            const raceSection = document.getElementById("race-section");
+
+            // Create DOM elements for each team
+            teams.forEach((team, idx) => {
+                const rowEl = document.createElement("div");
+                rowEl.className = "race-row";
+                rowEl.style.transform = `translateY(${idx * ROW_HEIGHT}px)`;
+
+                const labelEl = document.createElement("div");
+                labelEl.className = "race-label";
+                labelEl.textContent = team.name;
+
+                const trackEl = document.createElement("div");
+                trackEl.className = "race-track";
+
+                const barEl = document.createElement("div");
+                barEl.className = "race-bar";
+                barEl.style.backgroundColor = team.color;
+                barEl.style.width = "0%";
+
+                const valEl = document.createElement("span");
+                valEl.className = "race-value";
+                valEl.textContent = "0,0";
+
+                barEl.appendChild(valEl);
+                trackEl.appendChild(barEl);
+                rowEl.appendChild(labelEl);
+                rowEl.appendChild(trackEl);
+                barsContainer.appendChild(rowEl);
+
+                team.rowEl = rowEl;
+                team.barEl = barEl;
+                team.valEl = valEl;
+            });
+
+            function formatScore(val) {
+                const fixed = val.toFixed(1);
+                const parts = fixed.split(".");
+                if (parts[0].length > 3) {
+                    parts[0] = parts[0].slice(0, -3) + "." + parts[0].slice(-3);
+                }
+                return parts[0] + "," + parts[1];
+            }
+
+            function formatTick(val) {
+                const n = Math.round(val);
+                if (n >= 1000) {
+                    const s = String(n);
+                    return s.slice(0, -3) + "." + s.slice(-3);
+                }
+                return String(n);
+            }
+
+            function renderGrid(minVal, maxVal) {
+                const range = maxVal - minVal;
+                const step = range <= 35 ? 5 : range <= 70 ? 10 : range <= 150 ? 20 : range <= 350 ? 50 : 100;
+                const firstTick = Math.ceil(minVal / step) * step;
+                gridContainer.innerHTML = "";
+                for (let v = firstTick; v <= maxVal; v += step) {
+                    const pct = ((v - minVal) / range) * 100;
+                    if (pct < 2 || pct > 98) continue;
+                    const tick = document.createElement("div");
+                    tick.className = "race-tick";
+                    tick.style.left = pct.toFixed(2) + "%";
+                    const lbl = document.createElement("div");
+                    lbl.className = "race-tick-label";
+                    lbl.textContent = formatTick(v);
+                    tick.appendChild(lbl);
+                    gridContainer.appendChild(tick);
+                }
+            }
+
+            let currentT = 0;
+            let playing = false;
+            let lastTime = null;
+            let rafId = null;
+            let hasAutoStarted = false;
+
+            function renderAt(t) {
+                const clampedT = Math.max(0, Math.min(MAX_G_IDX, t));
+                const g0 = Math.floor(clampedT);
+                const g1 = Math.min(MAX_G_IDX, g0 + 1);
+                const frac = clampedT - g0;
+
+                const snapshot = teams.map((team) => {
+                    const v0 = team.cumulative[g0];
+                    const v1 = team.cumulative[g1];
+                    const val = v0 + (v1 - v0) * frac;
+                    return { team, val };
+                });
+
+                snapshot.sort((a, b) => b.val - a.val);
+                const leaderVal = snapshot[0].val;
+                const lastVal = snapshot[snapshot.length - 1].val;
+                const spread = Math.max(10, leaderVal - lastVal);
+                const axisMin = Math.max(0, lastVal - spread * 0.35);
+                const axisMax = leaderVal + spread * 0.1;
+
+                renderGrid(axisMin, axisMax);
+
+                snapshot.forEach((item, rank) => {
+                    const pct = Math.max(2, ((item.val - axisMin) / (axisMax - axisMin)) * 100);
+                    item.team.rowEl.style.transform = `translateY(${rank * ROW_HEIGHT}px)`;
+                    item.team.barEl.style.width = pct.toFixed(2) + "%";
+                    item.team.valEl.textContent = formatScore(item.val);
+                });
+
+                const currentDay = Math.min(21, Math.floor(clampedT + 0.0001) + 1);
+                dayLabel.textContent = currentDay + "ª Giornata / 21";
+                slider.value = clampedT.toFixed(2);
+            }
+
+            function step(timestamp) {
+                if (!playing) return;
+                if (lastTime !== null) {
+                    const dt = (timestamp - lastTime) / 1000;
+                    const speed = parseFloat(speedSelect.value);
+                    currentT += dt * speed;
+                    if (currentT >= MAX_G_IDX) {
+                        currentT = MAX_G_IDX;
+                        renderAt(currentT);
+                        pause();
+                        return;
+                    }
+                    renderAt(currentT);
+                }
+                lastTime = timestamp;
+                rafId = requestAnimationFrame(step);
+            }
+
+            function play() {
+                if (currentT >= MAX_G_IDX) {
+                    currentT = 0;
+                }
+                playing = true;
+                lastTime = null;
+                toggleBtn.textContent = "⏸ Pausa";
+                rafId = requestAnimationFrame(step);
+            }
+
+            function pause() {
+                playing = false;
+                lastTime = null;
+                toggleBtn.textContent = currentT >= MAX_G_IDX ? "↺ Rivedi" : "▶ Play";
+                if (rafId) cancelAnimationFrame(rafId);
+            }
+
+            toggleBtn.addEventListener("click", () => {
+                if (playing) pause();
+                else play();
+            });
+
+            restartBtn.addEventListener("click", () => {
+                currentT = 0;
+                renderAt(0);
+                play();
+            });
+
+            slider.addEventListener("input", () => {
+                pause();
+                currentT = parseFloat(slider.value);
+                renderAt(currentT);
+            });
+
+            // Initial render at Giornata 1
+            renderAt(0);
+
+            // Auto-start when scrolled into view
+            if ("IntersectionObserver" in window) {
+                const observer = new IntersectionObserver((entries) => {
+                    if (entries[0].isIntersecting && !hasAutoStarted) {
+                        hasAutoStarted = true;
+                        play();
+                        observer.disconnect();
+                    }
+                }, { threshold: 0.35 });
+                observer.observe(raceSection);
+            } else {
+                play();
+            }
+        })();
+    </script>
+
+</body>
+</html>
