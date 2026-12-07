@@ -1,350 +1,29 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>28ª F.P.-Cup 2025/2026 - Fantaprica</title>
-    <style>
-        :root {
-            --primary-color: #1b4332;
-            --secondary-color: #2d6a4f;
-            --accent-color: #d8f3dc;
-            --gold-color: #d4af37;
-            --text-dark: #212529;
-            --bg-light: #f8f9fa;
-        }
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: var(--bg-light);
-            color: var(--text-dark);
-        }
-        header {
-            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-            color: white;
-            text-align: center;
-            padding: 2rem 1rem;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-        }
-        .back-link {
-            display: inline-block;
-            color: white;
-            text-decoration: none;
-            font-size: 0.9rem;
-            background: rgba(255,255,255,0.15);
-            padding: 0.4rem 0.9rem;
-            border-radius: 20px;
-            margin-bottom: 1rem;
-            transition: background 0.2s;
-        }
-        .back-link:hover {
-            background: rgba(255,255,255,0.3);
-        }
-        header h1 {
-            margin: 0;
-            font-size: 2.2rem;
-        }
-        header p {
-            margin: 0.5rem 0 0;
-            font-size: 1.05rem;
-            opacity: 0.9;
-        }
-        .container {
-            max-width: 1100px;
-            margin: 2rem auto;
-            padding: 0 1rem;
-        }
-        .section-title {
-            font-size: 1.6rem;
-            color: var(--primary-color);
-            margin: 2rem 0 1rem;
-            border-bottom: 2px solid #dee2e6;
-            padding-bottom: 0.5rem;
-        }
-        .table-wrapper {
-            background: white;
-            border-radius: 10px;
-            box-shadow: 0 3px 6px rgba(0,0,0,0.06);
-            overflow-x: auto;
-            border-top: 5px solid var(--gold-color);
-        }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            text-align: center;
-            font-size: 0.95rem;
-        }
-        thead {
-            background-color: var(--primary-color);
-            color: white;
-        }
-        th, td {
-            padding: 0.85rem 0.6rem;
-            border-bottom: 1px solid #eee;
-        }
-        th {
-            font-weight: 600;
-            letter-spacing: 0.5px;
-            font-size: 0.85rem;
-        }
-        td.team-col, th.team-col {
-            text-align: left;
-            padding-left: 1rem;
-            white-space: nowrap;
-        }
-        tbody tr:hover {
-            background-color: #f1f8f5;
-        }
-        tr.champion {
-            background-color: #fffdf0;
-            font-weight: 700;
-        }
-        tr.champion td.team-col {
-            color: var(--primary-color);
-        }
-        .pos-badge {
-            display: inline-block;
-            width: 24px;
-            height: 24px;
-            line-height: 24px;
-            border-radius: 50%;
-            background: #e9ecef;
-            font-weight: 700;
-            font-size: 0.85rem;
-        }
-        tr.champion .pos-badge {
-            background: var(--gold-color);
-            color: white;
-        }
-        .scores-table {
-            font-size: 0.82rem;
-        }
-        .scores-table th, .scores-table td {
-            padding: 0.7rem 0.45rem;
-            white-space: nowrap;
-        }
-        .scores-table th.sticky-col, .scores-table td.sticky-col {
-            position: sticky;
-            left: 0;
-            z-index: 2;
-        }
-        .scores-table thead th.sticky-col {
-            background-color: var(--primary-color);
-        }
-        .scores-table tbody td.sticky-col {
-            background-color: white;
-            border-right: 2px solid #dee2e6;
-        }
-        .scores-table tbody tr.champion td.sticky-col {
-            background-color: #fffdf0;
-        }
-        .scores-table tbody tr:hover td.sticky-col {
-            background-color: #f1f8f5;
-        }
-        .total-col {
-            font-weight: 700;
-            color: var(--primary-color);
-            background-color: #f8f9fa;
-            border-left: 2px solid #dee2e6;
-        }
-        .best-day {
-            font-weight: 700;
-            color: var(--secondary-color);
-            background-color: var(--accent-color);
-        }
-        .note {
-            font-size: 0.82rem;
-            color: #666;
-            margin-top: 0.75rem;
-        }
-        /* Bar Chart Race */
-        .race-card {
-            background: white;
-            border-radius: 10px;
-            box-shadow: 0 3px 6px rgba(0,0,0,0.06);
-            border-top: 5px solid var(--secondary-color);
-            padding: 1.25rem 1.5rem 1.5rem;
-        }
-        .race-controls {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            gap: 0.75rem;
-            margin-bottom: 1.2rem;
-            padding-bottom: 0.9rem;
-            border-bottom: 1px solid #eee;
-        }
-        .race-btn {
-            background-color: var(--primary-color);
-            color: white;
-            border: none;
-            border-radius: 6px;
-            padding: 0.45rem 0.95rem;
-            font-size: 0.88rem;
-            font-weight: 600;
-            cursor: pointer;
-            transition: background-color 0.2s, transform 0.1s;
-        }
-        .race-btn:hover {
-            background-color: var(--secondary-color);
-        }
-        .race-btn:active {
-            transform: scale(0.97);
-        }
-        .race-btn.secondary {
-            background-color: #e9ecef;
-            color: var(--text-dark);
-        }
-        .race-btn.secondary:hover {
-            background-color: #dee2e6;
-        }
-        .race-slider-wrap {
-            flex: 1;
-            min-width: 180px;
-            display: flex;
-            align-items: center;
-            gap: 0.6rem;
-        }
-        .race-slider {
-            flex: 1;
-            accent-color: var(--secondary-color);
-            cursor: pointer;
-        }
-        .race-speed {
-            border: 1px solid #ced4da;
-            border-radius: 6px;
-            padding: 0.4rem 0.55rem;
-            font-size: 0.85rem;
-            background: white;
-            color: var(--text-dark);
-            cursor: pointer;
-        }
-        .race-stage {
-            position: relative;
-            height: 368px;
-            margin-top: 0.5rem;
-            overflow: hidden;
-        }
-        .race-grid {
-            position: absolute;
-            top: 0;
-            bottom: 24px;
-            left: 145px;
-            right: 75px;
-            pointer-events: none;
-        }
-        .race-tick {
-            position: absolute;
-            top: 0;
-            bottom: 0;
-            border-left: 1px dashed #e2e8f0;
-        }
-        .race-tick-label {
-            position: absolute;
-            bottom: -22px;
-            left: 0;
-            transform: translateX(-50%);
-            font-size: 0.72rem;
-            color: #6c757d;
-            white-space: nowrap;
-        }
-        .race-bars {
-            position: relative;
-            height: 344px;
-        }
-        .race-row {
-            position: absolute;
-            left: 0;
-            right: 0;
-            height: 36px;
-            display: flex;
-            align-items: center;
-            transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
-            will-change: transform;
-        }
-        .race-label {
-            width: 145px;
-            padding-right: 12px;
-            box-sizing: border-box;
-            text-align: right;
-            font-size: 0.85rem;
-            font-weight: 600;
-            color: var(--text-dark);
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
-        }
-        .race-track {
-            flex: 1;
-            display: flex;
-            align-items: center;
-            height: 28px;
-            margin-right: 75px;
-            position: relative;
-        }
-        .race-bar {
-            height: 100%;
-            border-radius: 0 6px 6px 0;
-            min-width: 4px;
-            position: relative;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.12);
-        }
-        .race-value {
-            position: absolute;
-            left: 100%;
-            top: 50%;
-            transform: translateY(-50%);
-            margin-left: 8px;
-            font-size: 0.82rem;
-            font-weight: 700;
-            color: var(--text-dark);
-            font-variant-numeric: tabular-nums;
-            white-space: nowrap;
-        }
-        .race-day-badge {
-            background: var(--accent-color);
-            color: var(--primary-color);
-            padding: 0.4rem 0.85rem;
-            border-radius: 6px;
-            font-size: 0.95rem;
-            font-weight: 800;
-            white-space: nowrap;
-            border: 1px solid rgba(45, 106, 79, 0.2);
-        }
-        @media (max-width: 600px) {
-            .race-label {
-                width: 110px;
-                font-size: 0.76rem;
-                padding-right: 8px;
-            }
-            .race-grid {
-                left: 110px;
-                right: 62px;
-            }
-            .race-track {
-                margin-right: 62px;
-            }
-        }
-        footer {
-            text-align: center;
-            padding: 1.5rem;
-            background-color: #343a40;
-            color: white;
-            margin-top: 3rem;
-            font-size: 0.9rem;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>28ª F.P.-Cup 2025/2026 - Fantaprica</title>
+  <link rel="stylesheet" href="../../assets/style.css" />
 </head>
-<body>
+<body class="subpage">
 
-    <header>
-        <a href="index.html" class="back-link">← Torna alla Stagione 2025/2026</a>
-        <h1>🏆 28ª F.P.-Cup (2025/2026)</h1>
+<main class="main">
+    <div class="page-header">
+      <div>
+        <h1 class="season-title">🏆 28ª F.P.-Cup (2025/2026)</h1>
         <p>Classifica Finale a Punteggio Cumulativo • Anno Solare 2026 (21 Giornate)</p>
-    </header>
+      </div>
+      <span class="card-tag">Stagione Conclusa</span>
+    </div>
 
-    <div class="container">
+    <div class="comp-tabs">
+      <a href="index.html" class="comp-tab">Panoramica</a>
+      <a href="campionato.html" class="comp-tab">Campionato</a>
+      <a href="fantacoppa.html" class="comp-tab active">F.P.-Cup</a>
+      <a href="mundialito.html" class="comp-tab">Mundialito</a>
+    </div>
+
 
         <!-- CLASSIFICA FINALE -->
         <h2 class="section-title">🏆 Classifica Finale</h2>
@@ -697,13 +376,13 @@
         </div>
         <p class="note">I punteggi evidenziati in verde indicano il miglior risultato di giornata.</p>
 
-    </div>
-
-    <footer>
-        <p>&copy; 2026 Fantaprica.it • Lega Fanta-Prica dal 1995/1996</p>
+    
+    <footer class="site-footer">
+      <p>&copy; 2026 Fantaprica.it • Lega Fanta-Prica dal 1995/1996</p>
     </footer>
+  </main>
 
-    <script>
+<script>
         (function () {
             const TEAM_COLORS = {
                 "A.C. Lemonsoda": "#2d6a4f",
@@ -934,6 +613,5 @@
             }
         })();
     </script>
-
 </body>
 </html>

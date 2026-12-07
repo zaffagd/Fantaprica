@@ -1,275 +1,56 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>8ª Giornata & Classifica - 31° Campionato 2025/2026 - Fantaprica</title>
-    <style>
-        :root {
-            --primary-color: #1b4332;
-            --secondary-color: #2d6a4f;
-            --accent-color: #d8f3dc;
-            --text-dark: #212529;
-            --bg-light: #f8f9fa;
-        }
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: var(--bg-light);
-            color: var(--text-dark);
-        }
-        header {
-            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-            color: white;
-            text-align: center;
-            padding: 1.8rem 1rem;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-        }
-        .back-link {
-            display: inline-block;
-            color: white;
-            text-decoration: none;
-            font-size: 0.85rem;
-            background: rgba(255,255,255,0.15);
-            padding: 0.35rem 0.8rem;
-            border-radius: 20px;
-            margin-bottom: 0.8rem;
-            transition: background 0.2s;
-        }
-        .back-link:hover {
-            background: rgba(255,255,255,0.3);
-        }
-        header h1 {
-            margin: 0;
-            font-size: 2rem;
-        }
-        header p {
-            margin: 0.4rem 0 0;
-            font-size: 1rem;
-            opacity: 0.9;
-        }
-        .container {
-            max-width: 1100px;
-            margin: 1.5rem auto;
-            padding: 0 1rem;
-        }
-        .section-title {
-            font-size: 1.4rem;
-            color: var(--primary-color);
-            margin: 2rem 0 1rem;
-            border-bottom: 2px solid #dee2e6;
-            padding-bottom: 0.4rem;
-        }
-        
-        .grid-main {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 2rem;
-        }
-        @media(min-width: 900px) {
-            .grid-main {
-                grid-template-columns: 1.1fr 0.9fr;
-            }
-        }
-
-        .matches-stack {
-            display: flex;
-            flex-direction: column;
-            gap: 0.8rem;
-        }
-        .match-card {
-            background: white;
-            border-radius: 8px;
-            padding: 0.9rem 1.2rem;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.04);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            border-left: 4px solid var(--secondary-color);
-        }
-        .team {
-            flex: 1;
-            font-weight: 600;
-            font-size: 0.95rem;
-        }
-        .team.home { text-align: right; }
-        .team.away { text-align: left; }
-        .team.winner { color: var(--primary-color); }
-        .match-score {
-            background: var(--accent-color);
-            color: var(--primary-color);
-            padding: 0.3rem 0.8rem;
-            border-radius: 6px;
-            font-size: 1.1rem;
-            font-weight: 700;
-            margin: 0 1rem;
-            text-align: center;
-            min-width: 70px;
-        }
-        .match-details {
-            font-size: 0.75rem;
-            color: #666;
-            text-align: center;
-            margin-top: 0.2rem;
-        }
-
-        .table-wrapper {
-            background: white;
-            border-radius: 8px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.04);
-            overflow-x: auto;
-        }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            text-align: center;
-            font-size: 0.85rem;
-        }
-        thead {
-            background-color: var(--primary-color);
-            color: white;
-        }
-        th, td {
-            padding: 0.6rem 0.4rem;
-            border-bottom: 1px solid #eee;
-        }
-        th { font-weight: 600; }
-        td.team-col, th.team-col { text-align: left; padding-left: 0.8rem; }
-        tbody tr:hover { background-color: #f8f9fa; }
-
-        /* Scontri diretti formazioni */
-        .matchup-container {
-            margin-top: 3rem;
-        }
-        .matchup-box {
-            background: white;
-            border-radius: 10px;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
-            margin-bottom: 2rem;
-            overflow: hidden;
-            border: 1px solid #e9ecef;
-        }
-        .matchup-header {
-            background: var(--primary-color);
-            color: white;
-            padding: 0.8rem 1.2rem;
-            font-weight: 700;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            font-size: 1.05rem;
-        }
-        .matchup-header span {
-            background: rgba(255,255,255,0.2);
-            padding: 0.2rem 0.6rem;
-            border-radius: 4px;
-            font-size: 0.9rem;
-        }
-        .matchup-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-        }
-        @media(min-width: 768px) {
-            .matchup-grid {
-                grid-template-columns: 1fr 1fr;
-            }
-        }
-        .team-lineup-pane {
-            padding: 1.2rem;
-        }
-        .team-lineup-pane:first-child {
-            border-right: 1px solid #eee;
-        }
-        .pane-title {
-            font-weight: 700;
-            color: var(--secondary-color);
-            font-size: 1rem;
-            margin-bottom: 0.8rem;
-            display: flex;
-            justify-content: space-between;
-            border-bottom: 2px solid var(--accent-color);
-            padding-bottom: 0.3rem;
-        }
-        .lineup-roles {
-            display: flex;
-            flex-direction: column;
-            gap: 0.5rem;
-            font-size: 0.85rem;
-        }
-        .role-group {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.3rem;
-            align-items: center;
-        }
-        .role-tag {
-            font-size: 0.65rem;
-            font-weight: 700;
-            background: #e9ecef;
-            color: #495057;
-            padding: 0.1rem 0.3rem;
-            border-radius: 3px;
-            text-transform: uppercase;
-        }
-        .player-chip {
-            background: #f1f3f5;
-            padding: 0.2rem 0.5rem;
-            border-radius: 4px;
-            font-size: 0.78rem;
-            display: inline-flex;
-            gap: 0.3rem;
-            align-items: center;
-        }
-        .player-chip.bonus {
-            background: #e8f5e9;
-            border-left: 3px solid var(--secondary-color);
-            font-weight: 600;
-        }
-        .player-chip.malus {
-            background: #ffebee;
-            border-left: 3px solid #c62828;
-            font-weight: 600;
-        }
-        .player-score {
-            font-weight: 700;
-            color: #333;
-            margin-left: 0.2rem;
-        }
-        .bonus-tag {
-            font-size: 0.7rem;
-            color: var(--secondary-color);
-            background: rgba(45, 106, 79, 0.1);
-            padding: 0 0.3rem;
-            border-radius: 3px;
-        }
-        .malus-tag {
-            font-size: 0.7rem;
-            color: #c62828;
-            background: rgba(198, 40, 40, 0.1);
-            padding: 0 0.3rem;
-            border-radius: 3px;
-        }
-
-        footer {
-            text-align: center;
-            padding: 1.5rem;
-            background-color: #343a40;
-            color: white;
-            margin-top: 3rem;
-            font-size: 0.85rem;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>8ª Giornata & Classifica - 31° Campionato 2025/2026 - Fantaprica</title>
+  <link rel="stylesheet" href="../../../assets/style.css" />
 </head>
-<body>
+<body class="subpage">
 
-    <header>
-        <a href="../campionato.html" class="back-link">← Torna al Riepilogo Campionato</a>
-        <h1>⚽ 8ª Giornata</h1>
+<main class="main">
+    <a href="../campionato.html" class="back-link">← Torna al Riepilogo Campionato</a>
+    <div class="page-header">
+      <div>
+        <h1 class="season-title">⚽ 8ª Giornata</h1>
         <p>Stagione 2025/2026 • 23 Novembre 2025</p>
-    </header>
+      </div>
+      <span class="card-tag">31° Campionato</span>
+    </div>
+    <div class="matchday-bar">
+      <div class="matchday-bar-label">Vai alla giornata</div>
+      <div class="matchday-grid">
+        <a href="giornata-01.html" class="md-pill">1</a>
+        <a href="giornata-02.html" class="md-pill">2</a>
+        <a href="giornata-03.html" class="md-pill">3</a>
+        <a href="giornata-04.html" class="md-pill">4</a>
+        <a href="giornata-05.html" class="md-pill">5</a>
+        <a href="giornata-06.html" class="md-pill">6</a>
+        <a href="giornata-07.html" class="md-pill">7</a>
+        <a href="giornata-08.html" class="md-pill active">8</a>
+        <a href="giornata-09.html" class="md-pill">9</a>
+        <a href="giornata-10.html" class="md-pill">10</a>
+        <a href="giornata-11.html" class="md-pill">11</a>
+        <a href="giornata-12.html" class="md-pill">12</a>
+        <a href="giornata-13.html" class="md-pill">13</a>
+        <a href="giornata-14.html" class="md-pill">14</a>
+        <a href="giornata-15.html" class="md-pill">15</a>
+        <a href="giornata-16.html" class="md-pill">16</a>
+        <a href="giornata-17.html" class="md-pill">17</a>
+        <a href="giornata-18.html" class="md-pill">18</a>
+        <a href="giornata-19.html" class="md-pill">19</a>
+        <a href="giornata-20.html" class="md-pill">20</a>
+        <a href="giornata-21.html" class="md-pill">21</a>
+        <a href="giornata-22.html" class="md-pill">22</a>
+        <a href="giornata-23.html" class="md-pill">23</a>
+        <a href="giornata-24.html" class="md-pill">24</a>
+        <a href="giornata-25.html" class="md-pill">25</a>
+        <a href="giornata-26.html" class="md-pill">26</a>
+        <a href="giornata-27.html" class="md-pill">27</a>
+        <a href="giornata-28.html" class="md-pill">28</a>
+      </div>
+    </div>
 
-    <div class="container">
 
         <div class="grid-main">
             
@@ -556,11 +337,10 @@
 
         </div>
 
-    </div>
-
-    <footer>
-        <p>&copy; 2026 Fantaprica.it • Lega Fanta-Prica dal 1995/1996</p>
+    
+    <footer class="site-footer">
+      <p>&copy; 2026 Fantaprica.it • Lega Fanta-Prica dal 1995/1996</p>
     </footer>
-
+  </main>
 </body>
 </html>

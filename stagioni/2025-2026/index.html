@@ -1,217 +1,29 @@
-
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Stagione 2025/2026 - Fantaprica</title>
-    <style>
-        :root {
-            --primary-color: #1b4332;
-            --secondary-color: #2d6a4f;
-            --accent-color: #d8f3dc;
-            --gold-color: #d4af37;
-            --text-dark: #212529;
-            --bg-light: #f8f9fa;
-        }
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: var(--bg-light);
-            color: var(--text-dark);
-        }
-        header {
-            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-            color: white;
-            text-align: center;
-            padding: 2rem 1rem;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-            position: relative;
-        }
-        .back-link {
-            display: inline-block;
-            color: white;
-            text-decoration: none;
-            font-size: 0.9rem;
-            background: rgba(255,255,255,0.15);
-            padding: 0.4rem 0.9rem;
-            border-radius: 20px;
-            margin-bottom: 1rem;
-            transition: background 0.2s;
-        }
-        .back-link:hover {
-            background: rgba(255,255,255,0.3);
-        }
-        header h1 {
-            margin: 0;
-            font-size: 2.3rem;
-        }
-        header p {
-            margin: 0.5rem 0 0;
-            font-size: 1.05rem;
-            opacity: 0.9;
-        }
-        .container {
-            max-width: 1200px;
-            margin: 2rem auto;
-            padding: 0 1rem;
-        }
-        .section-title {
-            font-size: 1.7rem;
-            color: var(--primary-color);
-            margin: 2.5rem 0 1.2rem;
-            border-bottom: 2px solid #dee2e6;
-            padding-bottom: 0.5rem;
-        }
-        /* Sezione Vincitori */
-        .winners-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 1.5rem;
-        }
-        .winner-card {
-            background: white;
-            border-radius: 10px;
-            padding: 1.5rem;
-            box-shadow: 0 3px 6px rgba(0,0,0,0.06);
-            border-top: 5px solid var(--gold-color);
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-        }
-        .winner-card h3 {
-            margin: 0 0 0.5rem;
-            color: var(--secondary-color);
-            font-size: 1.1rem;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-        }
-        .winner-name {
-            font-size: 1.6rem;
-            font-weight: 700;
-            color: var(--primary-color);
-            margin: 0.4rem 0;
-        }
-        .winner-meta {
-            font-size: 0.9rem;
-            color: #555;
-            margin-bottom: 1rem;
-        }
-        .btn {
-            display: inline-block;
-            background-color: var(--secondary-color);
-            color: white;
-            padding: 0.55rem 1rem;
-            border-radius: 5px;
-            text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: 600;
-            text-align: center;
-            transition: background-color 0.2s;
-        }
-        .btn:hover {
-            background-color: var(--primary-color);
-        }
-        /* Sezione Rose / Squadre */
-        .rosters-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
-            gap: 1.5rem;
-        }
-        .roster-card {
-            background: white;
-            border-radius: 10px;
-            padding: 1.3rem;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.06);
-            border-top: 4px solid var(--primary-color);
-        }
-        .roster-header {
-            border-bottom: 1px solid #eee;
-            padding-bottom: 0.7rem;
-            margin-bottom: 0.8rem;
-        }
-        .roster-header h3 {
-            margin: 0;
-            color: var(--primary-color);
-            font-size: 1.3rem;
-        }
-        .roster-header span {
-            font-size: 0.85rem;
-            color: #666;
-            font-weight: 600;
-        }
-        .role-title {
-            font-size: 0.8rem;
-            text-transform: uppercase;
-            font-weight: 700;
-            color: var(--secondary-color);
-            margin: 0.8rem 0 0.3rem;
-            letter-spacing: 0.5px;
-        }
-        .player-list {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-            font-size: 0.9rem;
-        }
-        .player-list li {
-            padding: 0.22rem 0;
-            border-bottom: 1px dashed #f0f0f0;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-        .player-out {
-            color: #888;
-        }
-        .player-out span.name {
-            text-decoration: line-through;
-        }
-        .badge-in {
-            background-color: var(--accent-color);
-            color: var(--primary-color);
-            font-size: 0.72rem;
-            font-weight: 700;
-            padding: 0.1rem 0.4rem;
-            border-radius: 4px;
-        }
-        .badge-out {
-            background-color: #ffe3e3;
-            color: #a4161a;
-            font-size: 0.72rem;
-            font-weight: 700;
-            padding: 0.1rem 0.4rem;
-            border-radius: 4px;
-        }
-        .legend {
-            background: white;
-            padding: 0.8rem 1.2rem;
-            border-radius: 8px;
-            font-size: 0.9rem;
-            margin-bottom: 1.5rem;
-            border-left: 4px solid var(--secondary-color);
-            line-height: 1.6;
-        }
-        footer {
-            text-align: center;
-            padding: 1.5rem;
-            background-color: #343a40;
-            color: white;
-            margin-top: 3rem;
-            font-size: 0.9rem;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stagione 2025/2026 - Fantaprica</title>
+  <link rel="stylesheet" href="../../assets/style.css" />
 </head>
-<body>
+<body class="subpage">
 
-    <header>
-        <a href="../../index.html" class="back-link">← Torna all'Archivio Stagioni</a>
-        <h1>🏆 Stagione 2025/2026 (XXXI Lega Fanta-Prica)</h1>
-        <p>Albo d'oro stagionale e rose complete (asta iniziale e mercato di riparazione)</p>
-    </header>
+<main class="main">
+    <div class="page-header">
+      <div>
+        <h1 class="season-title">🏆 Stagione 2025 / 2026 (XXXI Lega Fanta-Prica)</h1>
+        <p>Albo d'oro stagionale, classifiche, coppe, mundialito e rose complete</p>
+      </div>
+      <span class="card-tag">Stagione Conclusa</span>
+    </div>
 
-    <div class="container">
+    <div class="comp-tabs">
+      <a href="index.html" class="comp-tab active">Panoramica</a>
+      <a href="campionato.html" class="comp-tab">Campionato</a>
+      <a href="fantacoppa.html" class="comp-tab">F.P.-Cup</a>
+      <a href="mundialito.html" class="comp-tab">Mundialito</a>
+    </div>
+
 
         <!-- 1. SEZIONE VINCITORI DELLE TRE COMPETIZIONI -->
         <h2 class="section-title">🥇 I Vincitori della Stagione</h2>
@@ -659,11 +471,10 @@
 
         </div>
 
-    </div>
-
-    <footer>
-        <p>&copy; 2026 Fantaprica.it • Lega Fanta-Prica dal 1995/1996</p>
+    
+    <footer class="site-footer">
+      <p>&copy; 2026 Fantaprica.it • Lega Fanta-Prica dal 1995/1996</p>
     </footer>
-
+  </main>
 </body>
 </html>

@@ -1,240 +1,113 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fantaprica - Lega Fantacalcio Storica</title>
-    <style>
-        :root {
-            --primary-color: #1b4332;
-            --secondary-color: #2d6a4f;
-            --accent-color: #d8f3dc;
-            --text-dark: #212529;
-            --bg-light: #f8f9fa;
-        }
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: var(--bg-light);
-            color: var(--text-dark);
-        }
-        header {
-            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-            color: white;
-            text-align: center;
-            padding: 2.5rem 1rem;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-        }
-        header h1 {
-            margin: 0;
-            font-size: 2.5rem;
-            letter-spacing: 1px;
-        }
-        header p {
-            margin: 0.5rem 0 0;
-            font-size: 1.1rem;
-            opacity: 0.9;
-        }
-        .container {
-            max-width: 1200px;
-            margin: 2rem auto;
-            padding: 0 1rem;
-        }
-        .section-title {
-            font-size: 1.8rem;
-            color: var(--primary-color);
-            margin-bottom: 1rem;
-            border-bottom: 2px solid #dee2e6;
-            padding-bottom: 0.5rem;
-            margin-top: 2.5rem;
-        }
-        /* Griglia delle Stagioni */
-        .seasons-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 1rem;
-        }
-        .season-card {
-            background: white;
-            border-radius: 8px;
-            padding: 1.2rem;
-            text-align: center;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
-            transition: transform 0.2s, box-shadow 0.2s;
-            border-left: 4px solid var(--secondary-color);
-        }
-        .season-card:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-        }
-        .season-card h4 {
-            margin: 0 0 0.5rem 0;
-            color: var(--primary-color);
-            font-size: 1.2rem;
-        }
-        /* Griglia delle Squadre */
-        .teams-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 1rem;
-        }
-        .team-card {
-            background: white;
-            border-radius: 8px;
-            padding: 1.2rem 1rem;
-            text-align: center;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
-            transition: transform 0.2s, box-shadow 0.2s;
-            border-top: 4px solid var(--primary-color);
-        }
-        .team-card:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-        }
-        .team-card h4 {
-            margin: 0 0 0.25rem 0;
-            color: var(--primary-color);
-            font-size: 1.15rem;
-        }
-        .team-president {
-            font-size: 0.85rem;
-            color: #666;
-            margin-bottom: 0.6rem;
-        }
-        .btn {
-            display: inline-block;
-            background-color: var(--secondary-color);
-            color: white;
-            padding: 0.45rem 0.9rem;
-            border-radius: 4px;
-            text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: 600;
-            margin-top: 0.4rem;
-            transition: background-color 0.2s;
-        }
-        .btn:hover {
-            background-color: var(--primary-color);
-        }
-        footer {
-            text-align: center;
-            padding: 1.5rem;
-            background-color: #343a40;
-            color: white;
-            margin-top: 3rem;
-            font-size: 0.9rem;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fantaprica - Lega Fantacalcio Storica</title>
+  <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
 
-    <header>
-        <h1>🏆 Fantaprica</h1>
-        <p>Lega Fanta-Prica • Oltre 30 anni di gloria e competizioni dal 1995/1996</p>
-    </header>
+  <!-- BARRA MOBILE -->
+  <div class="mobile-header">
+    <strong>Fantaprica</strong>
+    <button class="menu-btn" onclick="document.getElementById('sidebar').classList.toggle('open')">
+      ☰ Stagioni &amp; Menu
+    </button>
+  </div>
 
-    <div class="container">
-        
-        <!-- SEZIONE STAGIONI (2015/2016 - 2025/2026) -->
-        <h2 class="section-title">📅 Archivio Stagioni</h2>
-        <div class="seasons-grid">
-            <div class="season-card">
-                <h4>2025/2026</h4>
-                <a href="stagioni/2025-2026/index.html" class="btn">Visualizza</a>
-            </div>
-            <div class="season-card">
-                <h4>2024/2025</h4>
-                <a href="stagioni/2024-2025/index.html" class="btn">Visualizza</a>
-            </div>
-            <div class="season-card">
-                <h4>2023/2024</h4>
-                <a href="stagioni/2023-2024/index.html" class="btn">Visualizza</a>
-            </div>
-            <div class="season-card">
-                <h4>2022/2023</h4>
-                <a href="stagioni/2022-2023/index.html" class="btn">Visualizza</a>
-            </div>
-            <div class="season-card">
-                <h4>2021/2022</h4>
-                <a href="stagioni/2021-2022/index.html" class="btn">Visualizza</a>
-            </div>
-            <div class="season-card">
-                <h4>2020/2021</h4>
-                <a href="stagioni/2020-2021/index.html" class="btn">Visualizza</a>
-            </div>
-            <div class="season-card">
-                <h4>2019/2020</h4>
-                <a href="stagioni/2019-2020/index.html" class="btn">Visualizza</a>
-            </div>
-            <div class="season-card">
-                <h4>2018/2019</h4>
-                <a href="stagioni/2018-2019/index.html" class="btn">Visualizza</a>
-            </div>
-            <div class="season-card">
-                <h4>2017/2018</h4>
-                <a href="stagioni/2017-2018/index.html" class="btn">Visualizza</a>
-            </div>
-            <div class="season-card">
-                <h4>2016/2017</h4>
-                <a href="stagioni/2016-2017/index.html" class="btn">Visualizza</a>
-            </div>
-            <div class="season-card">
-                <h4>2015/2016</h4>
-                <a href="stagioni/2015-2016/index.html" class="btn">Visualizza</a>
-            </div>
-        </div>
-
-        <!-- SEZIONE SQUADRE -->
-        <h2 class="section-title">🛡️ Le Squadre</h2>
-        <div class="teams-grid">
-            <div class="team-card">
-                <h4>A.C. Lemonsoda</h4>
-                <div class="team-president">Presidente: Zaffa</div>
-                <a href="squadre/lemonsoda.html" class="btn">Profilo Squadra</a>
-            </div>
-            <div class="team-card">
-                <h4>F.T. Merengues</h4>
-                <div class="team-president">Presidente: Trillo</div>
-                <a href="squadre/merengues.html" class="btn">Profilo Squadra</a>
-            </div>
-            <div class="team-card">
-                <h4>S.S. Serenissimi</h4>
-                <div class="team-president">Presidente: Togno</div>
-                <a href="squadre/serenissimi.html" class="btn">Profilo Squadra</a>
-            </div>
-            <div class="team-card">
-                <h4>A.C. Equinox</h4>
-                <div class="team-president">Presidente: Luca</div>
-                <a href="squadre/equinox.html" class="btn">Profilo Squadra</a>
-            </div>
-            <div class="team-card">
-                <h4>F.C. Gotto</h4>
-                <div class="team-president">Presidente: Nini</div>
-                <a href="squadre/gotto.html" class="btn">Profilo Squadra</a>
-            </div>
-            <div class="team-card">
-                <h4>Nonloso</h4>
-                <div class="team-president">Presidente: Camel</div>
-                <a href="squadre/nonloso.html" class="btn">Profilo Squadra</a>
-            </div>
-            <div class="team-card">
-                <h4>F.C. Borgorosso</h4>
-                <div class="team-president">Presidente: Toi</div>
-                <a href="squadre/borgorosso.html" class="btn">Profilo Squadra</a>
-            </div>
-            <div class="team-card">
-                <h4>F.C. Azulgrana</h4>
-                <div class="team-president">Presidente: Saa</div>
-                <a href="squadre/azulgrana.html" class="btn">Profilo Squadra</a>
-            </div>
-        </div>
-
+  <!-- SIDEBAR LATERALE -->
+  <aside class="sidebar" id="sidebar">
+    <div>
+      <div class="nav-group-title">Storico Lega</div>
+      <ul class="nav-list">
+        <li><a href="albo-d-oro.html" target="content-frame" class="nav-link active">Albo d'Oro</a></li>
+        <li><a href="record-statistiche.html" target="content-frame" class="nav-link">Record &amp; Statistiche</a></li>
+      </ul>
     </div>
 
-    <footer>
-        <p>&copy; 2026 Fantaprica.it • Lega Fanta-Prica dal 1995/1996</p>
-    </footer>
+    <details class="nav-expandable">
+      <summary>Squadre</summary>
+      <ul class="nav-list">
+        <li><a href="squadre/lemonsoda.html" target="content-frame" class="nav-link team-link">A.C. Lemonsoda</a></li>
+        <li><a href="squadre/merengues.html" target="content-frame" class="nav-link team-link">F.T. Merengues</a></li>
+        <li><a href="squadre/serenissimi.html" target="content-frame" class="nav-link team-link">S.S. Serenissimi</a></li>
+        <li><a href="squadre/equinox.html" target="content-frame" class="nav-link team-link">A.C. Equinox</a></li>
+        <li><a href="squadre/gotto.html" target="content-frame" class="nav-link team-link">F.C. Gotto</a></li>
+        <li><a href="squadre/nonloso.html" target="content-frame" class="nav-link team-link">Nonloso</a></li>
+        <li><a href="squadre/borgorosso.html" target="content-frame" class="nav-link team-link">F.C. Borgorosso</a></li>
+        <li><a href="squadre/azulgrana.html" target="content-frame" class="nav-link team-link">F.C. Azulgrana</a></li>
+      </ul>
+    </details>
+
+    <details class="nav-expandable">
+      <summary>Stagioni (30)</summary>
+      <ul class="nav-list seasons-list">
+        <li><a href="stagioni/2025-2026/index.html" target="content-frame" class="nav-link season-link">2025 / 2026 <span class="season-meta">#30</span></a></li>
+        <li><a href="stagioni/2024-2025/index.html" target="content-frame" class="nav-link season-link">2024 / 2025 <span class="season-meta">#29</span></a></li>
+        <li><a href="stagioni/2023-2024/index.html" target="content-frame" class="nav-link season-link">2023 / 2024 <span class="season-meta">#28</span></a></li>
+        <li><a href="stagioni/2022-2023/index.html" target="content-frame" class="nav-link season-link">2022 / 2023 <span class="season-meta">#27</span></a></li>
+        <li><a href="stagioni/2021-2022/index.html" target="content-frame" class="nav-link season-link">2021 / 2022 <span class="season-meta">#26</span></a></li>
+        <li><a href="stagioni/2020-2021/index.html" target="content-frame" class="nav-link season-link">2020 / 2021 <span class="season-meta">#25</span></a></li>
+        <li><a href="stagioni/2019-2020/index.html" target="content-frame" class="nav-link season-link">2019 / 2020 <span class="season-meta">#24</span></a></li>
+        <li><a href="stagioni/2018-2019/index.html" target="content-frame" class="nav-link season-link">2018 / 2019 <span class="season-meta">#23</span></a></li>
+        <li><a href="stagioni/2017-2018/index.html" target="content-frame" class="nav-link season-link">2017 / 2018 <span class="season-meta">#22</span></a></li>
+        <li><a href="stagioni/2016-2017/index.html" target="content-frame" class="nav-link season-link">2016 / 2017 <span class="season-meta">#21</span></a></li>
+        <li><a href="stagioni/2015-2016/index.html" target="content-frame" class="nav-link season-link">2015 / 2016 <span class="season-meta">#20</span></a></li>
+        <li><a href="stagioni/2014-2015/index.html" target="content-frame" class="nav-link season-link">2014 / 2015 <span class="season-meta">#19</span></a></li>
+        <li><a href="stagioni/2013-2014/index.html" target="content-frame" class="nav-link season-link">2013 / 2014 <span class="season-meta">#18</span></a></li>
+        <li><a href="stagioni/2012-2013/index.html" target="content-frame" class="nav-link season-link">2012 / 2013 <span class="season-meta">#17</span></a></li>
+        <li><a href="stagioni/2011-2012/index.html" target="content-frame" class="nav-link season-link">2011 / 2012 <span class="season-meta">#16</span></a></li>
+        <li><a href="stagioni/2010-2011/index.html" target="content-frame" class="nav-link season-link">2010 / 2011 <span class="season-meta">#15</span></a></li>
+        <li><a href="stagioni/2009-2010/index.html" target="content-frame" class="nav-link season-link">2009 / 2010 <span class="season-meta">#14</span></a></li>
+        <li><a href="stagioni/2008-2009/index.html" target="content-frame" class="nav-link season-link">2008 / 2009 <span class="season-meta">#13</span></a></li>
+        <li><a href="stagioni/2007-2008/index.html" target="content-frame" class="nav-link season-link">2007 / 2008 <span class="season-meta">#12</span></a></li>
+        <li><a href="stagioni/2006-2007/index.html" target="content-frame" class="nav-link season-link">2006 / 2007 <span class="season-meta">#11</span></a></li>
+        <li><a href="stagioni/2005-2006/index.html" target="content-frame" class="nav-link season-link">2005 / 2006 <span class="season-meta">#10</span></a></li>
+        <li><a href="stagioni/2004-2005/index.html" target="content-frame" class="nav-link season-link">2004 / 2005 <span class="season-meta">#9</span></a></li>
+        <li><a href="stagioni/2003-2004/index.html" target="content-frame" class="nav-link season-link">2003 / 2004 <span class="season-meta">#8</span></a></li>
+        <li><a href="stagioni/2002-2003/index.html" target="content-frame" class="nav-link season-link">2002 / 2003 <span class="season-meta">#7</span></a></li>
+        <li><a href="stagioni/2001-2002/index.html" target="content-frame" class="nav-link season-link">2001 / 2002 <span class="season-meta">#6</span></a></li>
+        <li><a href="stagioni/2000-2001/index.html" target="content-frame" class="nav-link season-link">2000 / 2001 <span class="season-meta">#5</span></a></li>
+        <li><a href="stagioni/1999-2000/index.html" target="content-frame" class="nav-link season-link">1999 / 2000 <span class="season-meta">#4</span></a></li>
+        <li><a href="stagioni/1998-1999/index.html" target="content-frame" class="nav-link season-link">1998 / 1999 <span class="season-meta">#3</span></a></li>
+        <li><a href="stagioni/1997-1998/index.html" target="content-frame" class="nav-link season-link">1997 / 1998 <span class="season-meta">#2</span></a></li>
+        <li><a href="stagioni/1996-1997/index.html" target="content-frame" class="nav-link season-link">1996 / 1997 <span class="season-meta">#1</span></a></li>
+      </ul>
+    </details>
+  </aside>
+
+  <main class="main" style="display:flex; flex-direction:column;">
+    <header class="home-hero" style="padding:1.15rem 1.5rem; margin-bottom:1rem;">
+      <div>
+        <div class="home-hero-eyebrow">Home Page · Lega Ufficiale</div>
+        <h1 class="home-hero-title">Fantaprica</h1>
+        <p class="home-hero-subtitle">Lega Fanta-Prica • Oltre 30 anni di gloria e competizioni dal 1995/1996</p>
+      </div>
+      <div class="home-hero-meta">
+        <div><strong>30 Stagioni</strong></div>
+        <div>Dal 1996/97 a oggi</div>
+      </div>
+    </header>
+
+    <div class="frame-wrap">
+      <iframe id="content-frame" name="content-frame" class="content-frame" src="albo-d-oro.html" title="Contenuto Fantaprica"></iframe>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      const sidebar = document.getElementById("sidebar");
+      const navLinks = sidebar.querySelectorAll("a.nav-link");
+      navLinks.forEach((link) => {
+        link.addEventListener("click", () => {
+          navLinks.forEach((l) => l.classList.remove("active"));
+          link.classList.add("active");
+          sidebar.classList.remove("open");
+        });
+      });
+    })();
+  </script>
 
 </body>
 </html>

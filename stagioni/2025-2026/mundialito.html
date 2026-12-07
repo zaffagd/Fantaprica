@@ -1,74 +1,29 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>26° Mundialito 2025/2026 - Fantaprica</title>
-    <style>
-        :root {
-            --primary-color: #1b4332;
-            --secondary-color: #2d6a4f;
-            --accent-color: #d8f3dc;
-            --gold-color: #d4af37;
-            --text-dark: #212529;
-            --bg-light: #f8f9fa;
-        }
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background-color: var(--bg-light); color: var(--text-dark); }
-        header { background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); color: white; text-align: center; padding: 2rem 1rem; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
-        .back-link { display: inline-block; color: white; text-decoration: none; font-size: 0.9rem; background: rgba(255,255,255,0.15); padding: 0.4rem 0.9rem; border-radius: 20px; margin-bottom: 1rem; transition: background 0.2s; }
-        .back-link:hover { background: rgba(255,255,255,0.3); }
-        header h1 { margin: 0; font-size: 2.2rem; }
-        header p { margin: 0.5rem 0 0; font-size: 1.05rem; opacity: 0.9; }
-        .container { max-width: 1100px; margin: 2rem auto; padding: 0 1rem; }
-        .section-title { font-size: 1.6rem; color: var(--primary-color); margin: 2rem 0 1rem; border-bottom: 2px solid #dee2e6; padding-bottom: 0.5rem; }
-        .groups-grid { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
-        @media(min-width: 900px) { .groups-grid { grid-template-columns: 1fr 1fr; } }
-        .group-title { font-size: 1.15rem; font-weight: 700; color: var(--secondary-color); margin: 0 0 0.7rem; }
-        .table-wrapper { background: white; border-radius: 10px; box-shadow: 0 3px 6px rgba(0,0,0,0.06); overflow-x: auto; border-top: 5px solid var(--gold-color); }
-        table { width: 100%; border-collapse: collapse; text-align: center; font-size: 0.9rem; }
-        thead { background-color: var(--primary-color); color: white; }
-        th, td { padding: 0.75rem 0.45rem; border-bottom: 1px solid #eee; }
-        th { font-weight: 600; font-size: 0.8rem; letter-spacing: 0.4px; }
-        td.team-col, th.team-col { text-align: left; padding-left: 0.85rem; white-space: nowrap; }
-        tbody tr:hover { background-color: #f1f8f5; }
-        tr.qualified { background-color: #f4fbf6; }
-        tr.qualified td:first-child { border-left: 4px solid var(--secondary-color); }
-        .pos-badge { display: inline-block; width: 24px; height: 24px; line-height: 24px; border-radius: 50%; background: #e9ecef; font-weight: 700; font-size: 0.82rem; }
-        tr.qualified .pos-badge { background: var(--secondary-color); color: white; }
-        .legend-note { font-size: 0.82rem; color: #555; margin-top: 0.75rem; }
-        .knockout-grid { display: grid; grid-template-columns: 1fr; gap: 1.5rem; align-items: stretch; }
-        @media(min-width: 820px) { .knockout-grid { grid-template-columns: 1fr 1fr; } }
-        .stage-box { background: white; border-radius: 10px; padding: 1.25rem; box-shadow: 0 3px 6px rgba(0,0,0,0.06); border-top: 5px solid var(--secondary-color); display: flex; flex-direction: column; justify-content: center; gap: 1rem; }
-        .stage-box.final-box { border-top-color: var(--gold-color); background: linear-gradient(180deg, #fffdf4 0%, #ffffff 45%); }
-        .stage-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eee; padding-bottom: 0.5rem; }
-        .stage-header h3 { margin: 0; font-size: 1.15rem; color: var(--primary-color); }
-        .stage-date { font-size: 0.8rem; color: #666; font-weight: 600; }
-        .ko-match { background: #f8f9fa; border-radius: 8px; padding: 0.9rem 1rem; border-left: 4px solid var(--secondary-color); display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; }
-        .final-box .ko-match { border-left-color: var(--gold-color); background: #fffbef; }
-        .ko-team { flex: 1; font-weight: 600; font-size: 0.95rem; }
-        .ko-team.home { text-align: right; }
-        .ko-team.away { text-align: left; }
-        .ko-team.winner { color: var(--primary-color); font-weight: 700; }
-        .ko-score { background: var(--accent-color); color: var(--primary-color); padding: 0.3rem 0.8rem; border-radius: 6px; font-weight: 700; font-size: 1.05rem; text-align: center; min-width: 66px; }
-        .final-box .ko-score { background: var(--gold-color); color: white; }
-        .ko-details { font-size: 0.75rem; color: #666; text-align: center; margin-top: 0.2rem; }
-        .winner-banner { text-align: center; padding: 0.75rem; background: var(--accent-color); color: var(--primary-color); border-radius: 8px; font-weight: 700; font-size: 1rem; }
-        .matchdays-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 0.9rem; margin-top: 1.2rem; }
-        .matchday-card { background: white; border-radius: 8px; padding: 1rem 0.8rem; text-align: center; text-decoration: none; color: var(--text-dark); box-shadow: 0 2px 4px rgba(0,0,0,0.05); border-left: 4px solid var(--secondary-color); transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s; display: flex; flex-direction: column; justify-content: center; }
-        .matchday-card.final-card { border-left-color: var(--gold-color); }
-        .matchday-card:hover { transform: translateY(-3px); box-shadow: 0 4px 8px rgba(0,0,0,0.12); background-color: var(--accent-color); }
-        .matchday-num { font-weight: 700; font-size: 1.05rem; color: var(--primary-color); }
-        .matchday-sub { font-size: 0.8rem; color: #666; margin-top: 0.25rem; }
-        footer { text-align: center; padding: 1.5rem; background-color: #343a40; color: white; margin-top: 3rem; font-size: 0.9rem; }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>26° Mundialito 2025/2026 - Fantaprica</title>
+  <link rel="stylesheet" href="../../assets/style.css" />
 </head>
-<body>
-    <header>
-        <a href="index.html" class="back-link">← Torna alla Stagione 2025/2026</a>
-        <h1>🌍 26° Mundialito Lega Fanta-Prica (2025/2026)</h1>
+<body class="subpage">
+
+<main class="main">
+    <div class="page-header">
+      <div>
+        <h1 class="season-title">🌍 26° Mundialito Lega Fanta-Prica (2025/2026)</h1>
         <p>Coppa del Presidente • Classifiche Gironi, Fase Finale e Archivio Risultati</p>
-    </header>
-    <div class="container">
+      </div>
+      <span class="card-tag">Stagione Conclusa</span>
+    </div>
+
+    <div class="comp-tabs">
+      <a href="index.html" class="comp-tab">Panoramica</a>
+      <a href="campionato.html" class="comp-tab">Campionato</a>
+      <a href="fantacoppa.html" class="comp-tab">F.P.-Cup</a>
+      <a href="mundialito.html" class="comp-tab active">Mundialito</a>
+    </div>
+
         <!-- CLASSIFICHE GIRONI -->
         <h2 class="section-title">📋 Classifiche Gironi</h2>
         <div class="groups-grid">
@@ -151,9 +106,10 @@
             <a href="mundialito/giornata-07.html" class="matchday-card"><span class="matchday-num">Semifinale</span><span class="matchday-sub">Gara Unica • 26 Apr 2026</span></a>
             <a href="mundialito/giornata-08.html" class="matchday-card final-card"><span class="matchday-num">Finale</span><span class="matchday-sub">San Siro • 24 Mag 2026</span></a>
         </div>
-    </div>
-    <footer>
-        <p>&copy; 2026 Fantaprica.it • Lega Fanta-Prica dal 1995/1996</p>
+    
+    <footer class="site-footer">
+      <p>&copy; 2026 Fantaprica.it • Lega Fanta-Prica dal 1995/1996</p>
     </footer>
+  </main>
 </body>
 </html>
