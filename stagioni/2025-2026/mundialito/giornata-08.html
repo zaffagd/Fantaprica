@@ -65,12 +65,29 @@
   </main>
 <script>
   (function () {
+    var lastH = 0;
     function notifyHeight() {
       var main = document.querySelector("main.main");
-      var h = main ? main.scrollHeight + 48 : document.body.scrollHeight;
-      window.parent.postMessage({ type: "resize-day-frame", height: h }, "*");
+      var h = Math.ceil(
+        Math.max(
+          document.body.scrollHeight,
+          main ? main.scrollHeight + 32 : 0
+        )
+      );
+      if (h > 100 && h !== lastH) {
+        lastH = h;
+        window.parent.postMessage({ type: "resize-day-frame", height: h }, "*");
+      }
     }
-    window.addEventListener("load", notifyHeight);
+    if ("ResizeObserver" in window) {
+      new ResizeObserver(notifyHeight).observe(document.body);
+    }
+    window.addEventListener("DOMContentLoaded", notifyHeight);
+    window.addEventListener("load", function () {
+      notifyHeight();
+      setTimeout(notifyHeight, 120);
+      setTimeout(notifyHeight, 400);
+    });
     window.addEventListener("resize", notifyHeight);
   })();
 </script>

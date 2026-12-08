@@ -719,14 +719,19 @@ tr.qualified .pos-badge {
 .groups-grid,
 .knockout-grid {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1.5rem;
+}
+
+.groups-grid > *,
+.knockout-grid > * {
+  min-width: 0;
 }
 
 @media (min-width: 880px) {
   .groups-grid,
   .knockout-grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   }
 }
 
@@ -838,13 +843,17 @@ tr.qualified .pos-badge {
 /* PAGINE GIORNATA & TABELLINI */
 .grid-main {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1.5rem;
+}
+
+.grid-main > * {
+  min-width: 0;
 }
 
 @media (min-width: 960px) {
   .grid-main {
-    grid-template-columns: 1.1fr 0.9fr;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
   }
 }
 
@@ -879,8 +888,10 @@ tr.qualified .pos-badge {
 
 .team {
   flex: 1;
+  min-width: 0;
   font-weight: 600;
   font-size: 0.92rem;
+  overflow-wrap: break-word;
 }
 
 .team.home { text-align: right; }
@@ -940,12 +951,16 @@ tr.qualified .pos-badge {
 
 .matchup-grid {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.matchup-grid > * {
+  min-width: 0;
 }
 
 @media (min-width: 768px) {
   .matchup-grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   }
 }
 
@@ -1532,7 +1547,13 @@ body.subpage {
   }
   .main {
     margin-left: 0;
-    padding: 1.25rem 1rem;
+    padding: 0.85rem 0.65rem;
+  }
+  body.subpage .main {
+    padding: 0.65rem 0.5rem;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
   }
   body.shell-page .mobile-header {
     flex-shrink: 0;
@@ -1541,7 +1562,7 @@ body.subpage {
     height: auto;
     flex: 1;
     min-height: 0;
-    padding: 0.75rem;
+    padding: 0.5rem;
   }
   body.shell-page .home-hero {
     padding: 0.75rem 1rem;
@@ -1571,5 +1592,33 @@ body.subpage {
   }
   .race-track {
     margin-right: 62px;
+  }
+  .match-card {
+    padding: 0.65rem 0.55rem;
+  }
+  .match-score {
+    margin: 0 0.4rem;
+    padding: 0.22rem 0.45rem;
+    min-width: 50px;
+    font-size: 0.88rem;
+  }
+  .team {
+    font-size: 0.8rem;
+  }
+  .ko-match {
+    padding: 0.65rem 0.55rem;
+    gap: 0.4rem;
+  }
+  .ko-team {
+    font-size: 0.8rem;
+    min-width: 0;
+  }
+  .ko-score {
+    padding: 0.22rem 0.45rem;
+    min-width: 50px;
+    font-size: 0.88rem;
+  }
+  .day-frame {
+    border: none;
   }
 }
