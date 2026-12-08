@@ -96,20 +96,49 @@
 
         <!-- ARCHIVIO DELLE 8 GIORNATE -->
         <h2 class="section-title">📅 Le 8 Giornate del Mundialito</h2>
-        <div class="matchdays-grid">
-            <a href="mundialito/giornata-01.html" class="matchday-card"><span class="matchday-num">1ª Giornata</span><span class="matchday-sub">Gironi • 21 Set 2025</span></a>
-            <a href="mundialito/giornata-02.html" class="matchday-card"><span class="matchday-num">2ª Giornata</span><span class="matchday-sub">Gironi • 30 Ott 2025</span></a>
-            <a href="mundialito/giornata-03.html" class="matchday-card"><span class="matchday-num">3ª Giornata</span><span class="matchday-sub">Gironi • 7 Dic 2025</span></a>
-            <a href="mundialito/giornata-04.html" class="matchday-card"><span class="matchday-num">4ª Giornata</span><span class="matchday-sub">Gironi • 6 Gen 2026</span></a>
-            <a href="mundialito/giornata-05.html" class="matchday-card"><span class="matchday-num">5ª Giornata</span><span class="matchday-sub">Gironi • 15 Feb 2026</span></a>
-            <a href="mundialito/giornata-06.html" class="matchday-card"><span class="matchday-num">6ª Giornata</span><span class="matchday-sub">Gironi • 22 Mar 2026</span></a>
-            <a href="mundialito/giornata-07.html" class="matchday-card"><span class="matchday-num">Semifinale</span><span class="matchday-sub">Gara Unica • 26 Apr 2026</span></a>
-            <a href="mundialito/giornata-08.html" class="matchday-card final-card"><span class="matchday-num">Finale</span><span class="matchday-sub">San Siro • 24 Mag 2026</span></a>
+        <div class="matchday-bar">
+            <div class="matchday-bar-label">Fasi e Giornate</div>
+            <div class="matchday-grid" id="day-pills">
+            <a href="mundialito/giornata-01.html" target="day-frame" class="md-pill active">1</a>
+            <a href="mundialito/giornata-02.html" target="day-frame" class="md-pill">2</a>
+            <a href="mundialito/giornata-03.html" target="day-frame" class="md-pill">3</a>
+            <a href="mundialito/giornata-04.html" target="day-frame" class="md-pill">4</a>
+            <a href="mundialito/giornata-05.html" target="day-frame" class="md-pill">5</a>
+            <a href="mundialito/giornata-06.html" target="day-frame" class="md-pill">6</a>
+            <a href="mundialito/giornata-07.html" target="day-frame" class="md-pill">SF</a>
+            <a href="mundialito/giornata-08.html" target="day-frame" class="md-pill">F</a>
+            </div>
         </div>
+        <iframe id="day-frame" scrolling="no" name="day-frame" class="day-frame" src="mundialito/giornata-01.html" title="Dettaglio Giornata Mundialito"></iframe>
     
     <footer class="site-footer">
       <p>&copy; 2026 Fantaprica.it • Lega Fanta-Prica dal 1995/1996</p>
     </footer>
   </main>
+
+<script>
+    (function () {
+        const pills = document.querySelectorAll("#day-pills .md-pill");
+        const frame = document.getElementById("day-frame");
+        pills.forEach((pill) => {
+            pill.addEventListener("click", () => {
+                pills.forEach((p) => p.classList.remove("active"));
+                pill.classList.add("active");
+            });
+        });
+        window.addEventListener("message", (e) => {
+            if (e.data && e.data.type === "resize-day-frame" && e.data.height > 200) {
+                frame.style.height = e.data.height + "px";
+            }
+        });
+        frame.addEventListener("load", () => {
+            try {
+                const main = frame.contentWindow.document.querySelector("main.main");
+                const h = main ? main.scrollHeight + 48 : frame.contentWindow.document.body.scrollHeight;
+                if (h > 200) frame.style.height = h + "px";
+            } catch (e) {}
+        });
+    })();
+</script>
 </body>
 </html>

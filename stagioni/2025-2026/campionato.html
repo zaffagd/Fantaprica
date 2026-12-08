@@ -177,36 +177,40 @@
 
         <!-- ARCHIVIO DELLE 28 GIORNATE -->
         <h2 class="section-title">📅 Le 28 Giornate di Campionato</h2>
-        <div class="matchdays-grid">
-            <a href="campionato/giornata-01.html" class="matchday-card"><span class="matchday-num">1ª Giornata</span><span class="matchday-sub">Risultati e tabellini</span></a>
-            <a href="campionato/giornata-02.html" class="matchday-card"><span class="matchday-num">2ª Giornata</span><span class="matchday-sub">Risultati e tabellini</span></a>
-            <a href="campionato/giornata-03.html" class="matchday-card"><span class="matchday-num">3ª Giornata</span><span class="matchday-sub">Risultati e tabellini</span></a>
-            <a href="campionato/giornata-04.html" class="matchday-card"><span class="matchday-num">4ª Giornata</span><span class="matchday-sub">Risultati e tabellini</span></a>
-            <a href="campionato/giornata-05.html" class="matchday-card"><span class="matchday-num">5ª Giornata</span><span class="matchday-sub">Risultati e tabellini</span></a>
-            <a href="campionato/giornata-06.html" class="matchday-card"><span class="matchday-num">6ª Giornata</span><span class="matchday-sub">Risultati e tabellini</span></a>
-            <a href="campionato/giornata-07.html" class="matchday-card"><span class="matchday-num">7ª Giornata</span><span class="matchday-sub">Risultati e tabellini</span></a>
-            <a href="campionato/giornata-08.html" class="matchday-card"><span class="matchday-num">8ª Giornata</span><span class="matchday-sub">Risultati e tabellini</span></a>
-            <a href="campionato/giornata-09.html" class="matchday-card"><span class="matchday-num">9ª Giornata</span><span class="matchday-sub">Risultati e tabellini</span></a>
-            <a href="campionato/giornata-10.html" class="matchday-card"><span class="matchday-num">10ª Giornata</span><span class="matchday-sub">Risultati e tabellini</span></a>
-            <a href="campionato/giornata-11.html" class="matchday-card"><span class="matchday-num">11ª Giornata</span><span class="matchday-sub">Risultati e tabellini</span></a>
-            <a href="campionato/giornata-12.html" class="matchday-card"><span class="matchday-num">12ª Giornata</span><span class="matchday-sub">Risultati e tabellini</span></a>
-            <a href="campionato/giornata-13.html" class="matchday-card"><span class="matchday-num">13ª Giornata</span><span class="matchday-sub">Risultati e tabellini</span></a>
-            <a href="campionato/giornata-14.html" class="matchday-card"><span class="matchday-num">14ª Giornata</span><span class="matchday-sub">Risultati e tabellini</span></a>
-            <a href="campionato/giornata-15.html" class="matchday-card"><span class="matchday-num">15ª Giornata</span><span class="matchday-sub">Risultati e tabellini</span></a>
-            <a href="campionato/giornata-16.html" class="matchday-card"><span class="matchday-num">16ª Giornata</span><span class="matchday-sub">Risultati e tabellini</span></a>
-            <a href="campionato/giornata-17.html" class="matchday-card"><span class="matchday-num">17ª Giornata</span><span class="matchday-sub">Risultati e tabellini</span></a>
-            <a href="campionato/giornata-18.html" class="matchday-card"><span class="matchday-num">18ª Giornata</span><span class="matchday-sub">Risultati e tabellini</span></a>
-            <a href="campionato/giornata-19.html" class="matchday-card"><span class="matchday-num">19ª Giornata</span><span class="matchday-sub">Risultati e tabellini</span></a>
-            <a href="campionato/giornata-20.html" class="matchday-card"><span class="matchday-num">20ª Giornata</span><span class="matchday-sub">Risultati e tabellini</span></a>
-            <a href="campionato/giornata-21.html" class="matchday-card"><span class="matchday-num">21ª Giornata</span><span class="matchday-sub">Risultati e tabellini</span></a>
-            <a href="campionato/giornata-22.html" class="matchday-card"><span class="matchday-num">22ª Giornata</span><span class="matchday-sub">Risultati e tabellini</span></a>
-            <a href="campionato/giornata-23.html" class="matchday-card"><span class="matchday-num">23ª Giornata</span><span class="matchday-sub">Risultati e tabellini</span></a>
-            <a href="campionato/giornata-24.html" class="matchday-card"><span class="matchday-num">24ª Giornata</span><span class="matchday-sub">Risultati e tabellini</span></a>
-            <a href="campionato/giornata-25.html" class="matchday-card"><span class="matchday-num">25ª Giornata</span><span class="matchday-sub">Risultati e tabellini</span></a>
-            <a href="campionato/giornata-26.html" class="matchday-card"><span class="matchday-num">26ª Giornata</span><span class="matchday-sub">Risultati e tabellini</span></a>
-            <a href="campionato/giornata-27.html" class="matchday-card"><span class="matchday-num">27ª Giornata</span><span class="matchday-sub">Risultati e tabellini</span></a>
-            <a href="campionato/giornata-28.html" class="matchday-card"><span class="matchday-num">28ª Giornata</span><span class="matchday-sub">Risultati e tabellini</span></a>
+        <div class="matchday-bar">
+            <div class="matchday-bar-label">Vai alla giornata</div>
+            <div class="matchday-grid" id="day-pills">
+            <a href="campionato/giornata-01.html" target="day-frame" class="md-pill active">1</a>
+            <a href="campionato/giornata-02.html" target="day-frame" class="md-pill">2</a>
+            <a href="campionato/giornata-03.html" target="day-frame" class="md-pill">3</a>
+            <a href="campionato/giornata-04.html" target="day-frame" class="md-pill">4</a>
+            <a href="campionato/giornata-05.html" target="day-frame" class="md-pill">5</a>
+            <a href="campionato/giornata-06.html" target="day-frame" class="md-pill">6</a>
+            <a href="campionato/giornata-07.html" target="day-frame" class="md-pill">7</a>
+            <a href="campionato/giornata-08.html" target="day-frame" class="md-pill">8</a>
+            <a href="campionato/giornata-09.html" target="day-frame" class="md-pill">9</a>
+            <a href="campionato/giornata-10.html" target="day-frame" class="md-pill">10</a>
+            <a href="campionato/giornata-11.html" target="day-frame" class="md-pill">11</a>
+            <a href="campionato/giornata-12.html" target="day-frame" class="md-pill">12</a>
+            <a href="campionato/giornata-13.html" target="day-frame" class="md-pill">13</a>
+            <a href="campionato/giornata-14.html" target="day-frame" class="md-pill">14</a>
+            <a href="campionato/giornata-15.html" target="day-frame" class="md-pill">15</a>
+            <a href="campionato/giornata-16.html" target="day-frame" class="md-pill">16</a>
+            <a href="campionato/giornata-17.html" target="day-frame" class="md-pill">17</a>
+            <a href="campionato/giornata-18.html" target="day-frame" class="md-pill">18</a>
+            <a href="campionato/giornata-19.html" target="day-frame" class="md-pill">19</a>
+            <a href="campionato/giornata-20.html" target="day-frame" class="md-pill">20</a>
+            <a href="campionato/giornata-21.html" target="day-frame" class="md-pill">21</a>
+            <a href="campionato/giornata-22.html" target="day-frame" class="md-pill">22</a>
+            <a href="campionato/giornata-23.html" target="day-frame" class="md-pill">23</a>
+            <a href="campionato/giornata-24.html" target="day-frame" class="md-pill">24</a>
+            <a href="campionato/giornata-25.html" target="day-frame" class="md-pill">25</a>
+            <a href="campionato/giornata-26.html" target="day-frame" class="md-pill">26</a>
+            <a href="campionato/giornata-27.html" target="day-frame" class="md-pill">27</a>
+            <a href="campionato/giornata-28.html" target="day-frame" class="md-pill">28</a>
+            </div>
         </div>
+        <iframe id="day-frame" scrolling="no" name="day-frame" class="day-frame" src="campionato/giornata-01.html" title="Dettaglio Giornata Campionato"></iframe>
 
     
     <footer class="site-footer">
@@ -409,5 +413,30 @@
             }
         })();
     </script>
+
+<script>
+    (function () {
+        const pills = document.querySelectorAll("#day-pills .md-pill");
+        const frame = document.getElementById("day-frame");
+        pills.forEach((pill) => {
+            pill.addEventListener("click", () => {
+                pills.forEach((p) => p.classList.remove("active"));
+                pill.classList.add("active");
+            });
+        });
+        window.addEventListener("message", (e) => {
+            if (e.data && e.data.type === "resize-day-frame" && e.data.height > 200) {
+                frame.style.height = e.data.height + "px";
+            }
+        });
+        frame.addEventListener("load", () => {
+            try {
+                const main = frame.contentWindow.document.querySelector("main.main");
+                const h = main ? main.scrollHeight + 48 : frame.contentWindow.document.body.scrollHeight;
+                if (h > 200) frame.style.height = h + "px";
+            } catch (e) {}
+        });
+    })();
+</script>
 </body>
 </html>

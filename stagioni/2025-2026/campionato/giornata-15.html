@@ -9,50 +9,14 @@
 <body class="subpage">
 
 <main class="main">
-    <a href="../campionato.html" class="back-link">← Torna al Riepilogo Campionato</a>
-    <div class="page-header">
+<div class="page-header">
       <div>
         <h1 class="season-title">⚽ 15ª Giornata</h1>
         <p>Stagione 2025/2026 • 18 Gennaio 2026</p>
       </div>
       <span class="card-tag">31° Campionato</span>
     </div>
-    <div class="matchday-bar">
-      <div class="matchday-bar-label">Vai alla giornata</div>
-      <div class="matchday-grid">
-        <a href="giornata-01.html" class="md-pill">1</a>
-        <a href="giornata-02.html" class="md-pill">2</a>
-        <a href="giornata-03.html" class="md-pill">3</a>
-        <a href="giornata-04.html" class="md-pill">4</a>
-        <a href="giornata-05.html" class="md-pill">5</a>
-        <a href="giornata-06.html" class="md-pill">6</a>
-        <a href="giornata-07.html" class="md-pill">7</a>
-        <a href="giornata-08.html" class="md-pill">8</a>
-        <a href="giornata-09.html" class="md-pill">9</a>
-        <a href="giornata-10.html" class="md-pill">10</a>
-        <a href="giornata-11.html" class="md-pill">11</a>
-        <a href="giornata-12.html" class="md-pill">12</a>
-        <a href="giornata-13.html" class="md-pill">13</a>
-        <a href="giornata-14.html" class="md-pill">14</a>
-        <a href="giornata-15.html" class="md-pill active">15</a>
-        <a href="giornata-16.html" class="md-pill">16</a>
-        <a href="giornata-17.html" class="md-pill">17</a>
-        <a href="giornata-18.html" class="md-pill">18</a>
-        <a href="giornata-19.html" class="md-pill">19</a>
-        <a href="giornata-20.html" class="md-pill">20</a>
-        <a href="giornata-21.html" class="md-pill">21</a>
-        <a href="giornata-22.html" class="md-pill">22</a>
-        <a href="giornata-23.html" class="md-pill">23</a>
-        <a href="giornata-24.html" class="md-pill">24</a>
-        <a href="giornata-25.html" class="md-pill">25</a>
-        <a href="giornata-26.html" class="md-pill">26</a>
-        <a href="giornata-27.html" class="md-pill">27</a>
-        <a href="giornata-28.html" class="md-pill">28</a>
-      </div>
-    </div>
-
-
-        <div class="grid-main">
+<div class="grid-main">
             
             <!-- RISULTATI -->
             <div>
@@ -342,5 +306,16 @@
       <p>&copy; 2026 Fantaprica.it • Lega Fanta-Prica dal 1995/1996</p>
     </footer>
   </main>
+<script>
+  (function () {
+    function notifyHeight() {
+      var main = document.querySelector("main.main");
+      var h = main ? main.scrollHeight + 48 : document.body.scrollHeight;
+      window.parent.postMessage({ type: "resize-day-frame", height: h }, "*");
+    }
+    window.addEventListener("load", notifyHeight);
+    window.addEventListener("resize", notifyHeight);
+  })();
+</script>
 </body>
 </html>

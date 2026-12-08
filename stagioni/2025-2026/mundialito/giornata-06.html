@@ -9,29 +9,14 @@
 <body class="subpage">
 
 <main class="main">
-    <a href="../mundialito.html" class="back-link">← Torna al Riepilogo Mundialito</a>
-    <div class="page-header">
+<div class="page-header">
       <div>
         <h1 class="season-title">🌍 6ª Giornata</h1>
         <p>26° Mundialito 2025/2026 • 22 Marzo 2026</p>
       </div>
       <span class="card-tag">26° Mundialito</span>
     </div>
-    <div class="matchday-bar">
-      <div class="matchday-bar-label">Fasi e Giornate</div>
-      <div class="matchday-grid">
-        <a href="giornata-01.html" class="md-pill">1</a>
-        <a href="giornata-02.html" class="md-pill">2</a>
-        <a href="giornata-03.html" class="md-pill">3</a>
-        <a href="giornata-04.html" class="md-pill">4</a>
-        <a href="giornata-05.html" class="md-pill">5</a>
-        <a href="giornata-06.html" class="md-pill active">6</a>
-        <a href="giornata-07.html" class="md-pill">SF</a>
-        <a href="giornata-08.html" class="md-pill">F</a>
-      </div>
-    </div>
-
-        <div class="grid-main">
+<div class="grid-main">
             <div>
                 <h2 class="section-title" style="margin-top:0;">Risultati Incontri</h2>
                 <div class="matches-stack">
@@ -214,5 +199,16 @@
       <p>&copy; 2026 Fantaprica.it • Lega Fanta-Prica dal 1995/1996</p>
     </footer>
   </main>
+<script>
+  (function () {
+    function notifyHeight() {
+      var main = document.querySelector("main.main");
+      var h = main ? main.scrollHeight + 48 : document.body.scrollHeight;
+      window.parent.postMessage({ type: "resize-day-frame", height: h }, "*");
+    }
+    window.addEventListener("load", notifyHeight);
+    window.addEventListener("resize", notifyHeight);
+  })();
+</script>
 </body>
 </html>
