@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>27° Campionato 2021/2022 - Fantaprica</title>
+  <link rel="stylesheet" href="../../assets/style.css" />
+</head>
+<body class="subpage">
+
+<main class="main">
+    <div class="page-header">
+      <div>
+        <h1 class="season-title">⚽ 27° Campionato Lega Fanta-Prica (2021/2022)</h1>
+        <p>Classifica Finale (1ª – 28ª Giornata) e Archivio Risultati</p>
+      </div>
+      <span class="card-tag">Stagione Conclusa</span>
+    </div>
+
+    <div class="comp-tabs">
+      <a href="index.html" class="comp-tab">Panoramica</a>
+      <a href="campionato.html" class="comp-tab active">Campionato</a>
+      <a href="fantacoppa.html" class="comp-tab">F.P.-Cup</a>
+      <a href="mundialito.html" class="comp-tab">Mundialito</a>
+    </div>
+
+        <h2 class="section-title">🏆 Classifica Finale</h2>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Pos</th><th class="team-col">Squadra</th><th>PT</th><th>Score</th><th>G</th><th>V</th><th>N</th><th>P</th><th>GF</th><th>GS</th><th>DR</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="champion">
+                        <td><span class="pos-badge">1</span></td>
+                        <td class="team-col">S.S. Serenissimi 🏆</td>
+                        <td><strong>48</strong></td>
+                        <td>2041.5</td>
+                        <td>28</td>
+                        <td>14</td>
+                        <td>6</td>
+                        <td>8</td>
+                        <td>61</td>
+                        <td>62</td>
+                        <td>-1</td>
+                    </tr>
+                    <tr class="silver">
+                        <td><span class="pos-badge">2</span></td>
+                        <td class="team-col">F.T. Merengues</td>
+                        <td><strong>45</strong></td>
+                        <td>2070.5</td>
+                        <td>28</td>
+                        <td>13</td>
+                        <td>6</td>
+                        <td>9</td>
+                        <td>69</td>
+                        <td>52</td>
+                        <td>+17</td>
+                    </tr>
+                    <tr class="bronze">
+                        <td><span class="pos-badge">3</span></td>
+                        <td class="team-col">F.C. Azulgrana</td>
+                        <td><strong>43</strong></td>
+                        <td>2066.0</td>
+                        <td>28</td>
+                        <td>11</td>
+                        <td>10</td>
+                        <td>7</td>
+                        <td>66</td>
+                        <td>50</td>
+                        <td>+16</td>
+                    </tr>
+                    <tr>
+                        <td><span class="pos-badge">4</span></td>
+                        <td class="team-col">A.C. Equinox</td>
+                        <td><strong>43</strong></td>
+                        <td>2055.0</td>
+                        <td>28</td>
+                        <td>13</td>
+                        <td>4</td>
+                        <td>11</td>
+                        <td>67</td>
+                        <td>56</td>
+                        <td>+11</td>
+                    </tr>
+                    <tr>
+                        <td><span class="pos-badge">5</span></td>
+                        <td class="team-col">Nonloso</td>
+                        <td><strong>38</strong></td>
+                        <td>2004.5</td>
+                        <td>28</td>
+                        <td>9</td>
+                        <td>11</td>
+                        <td>8</td>
+                        <td>52</td>
+                        <td>60</td>
+                        <td>-8</td>
+                    </tr>
+                    <tr>
+                        <td><span class="pos-badge">6</span></td>
+                        <td class="team-col">A.C. Lemonsoda</td>
+                        <td><strong>31</strong></td>
+                        <td>1955.0</td>
+                        <td>28</td>
+                        <td>8</td>
+                        <td>7</td>
+                        <td>13</td>
+                        <td>45</td>
+                        <td>58</td>
+                        <td>-13</td>
+                    </tr>
+                    <tr>
+                        <td><span class="pos-badge">7</span></td>
+                        <td class="team-col">F.C. Gotto</td>
+                        <td><strong>30</strong></td>
+                        <td>1905.5</td>
+                        <td>28</td>
+                        <td>8</td>
+                        <td>6</td>
+                        <td>14</td>
+                        <td>40</td>
+                        <td>54</td>
+                        <td>-14</td>
+                    </tr>
+                    <tr>
+                        <td><span class="pos-badge">8</span></td>
+                        <td class="team-col">F.C. Borgorosso</td>
+                        <td><strong>29</strong></td>
+                        <td>1991.5</td>
+                        <td>28</td>
+                        <td>7</td>
+                        <td>8</td>
+                        <td>13</td>
+                        <td>51</td>
+                        <td>59</td>
+                        <td>-8</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2 class="section-title">📈 Andamento Temporale del Campionato</h2>
+        <div class="race-card" id="race-section">
+            <div class="race-controls">
+                <button type="button" class="race-btn" id="race-toggle">▶ Play</button>
+                <button type="button" class="race-btn secondary" id="race-restart">↺ Riparti</button>
+                <div class="race-slider-wrap">
+                    <input type="range" class="race-slider" id="race-slider" min="0" max="27" step="0.01" value="0" aria-label="Seleziona giornata">
+                </div>
+                <select class="race-speed" id="race-speed" aria-label="Velocità animazione">
+                    <option value="0.3">0.5x</option>
+                    <option value="0.6" selected>1x</option>
+                    <option value="1.2">2x</option>
+                </select>
+                <div class="race-day-badge" id="race-day-label">1ª Giornata / 28</div>
+            </div>
+            <div class="race-stage">
+                <div class="race-grid" id="race-grid"></div>
+                <div class="race-bars" id="race-bars"></div>
+            </div>
+        </div>
+
+        <h2 class="section-title">📅 Le 28 Giornate di Campionato</h2>
+        <div class="matchday-bar">
+            <div class="matchday-bar-label">Vai alla giornata</div>
+            <div class="matchday-grid" id="day-pills">
+            <a href="campionato/giornata-01.html" target="day-frame" class="md-pill active">1</a>
+            <a href="campionato/giornata-02.html" target="day-frame" class="md-pill">2</a>
+            <a href="campionato/giornata-03.html" target="day-frame" class="md-pill">3</a>
+            <a href="campionato/giornata-04.html" target="day-frame" class="md-pill">4</a>
+            <a href="campionato/giornata-05.html" target="day-frame" class="md-pill">5</a>
+            <a href="campionato/giornata-06.html" target="day-frame" class="md-pill">6</a>
+            <a href="campionato/giornata-07.html" target="day-frame" class="md-pill">7</a>
+            <a href="campionato/giornata-08.html" target="day-frame" class="md-pill">8</a>
+            <a href="campionato/giornata-09.html" target="day-frame" class="md-pill">9</a>
+            <a href="campionato/giornata-10.html" target="day-frame" class="md-pill">10</a>
+            <a href="campionato/giornata-11.html" target="day-frame" class="md-pill">11</a>
+            <a href="campionato/giornata-12.html" target="day-frame" class="md-pill">12</a>
+            <a href="campionato/giornata-13.html" target="day-frame" class="md-pill">13</a>
+            <a href="campionato/giornata-14.html" target="day-frame" class="md-pill">14</a>
+            <a href="campionato/giornata-15.html" target="day-frame" class="md-pill">15</a>
+            <a href="campionato/giornata-16.html" target="day-frame" class="md-pill">16</a>
+            <a href="campionato/giornata-17.html" target="day-frame" class="md-pill">17</a>
+            <a href="campionato/giornata-18.html" target="day-frame" class="md-pill">18</a>
+            <a href="campionato/giornata-19.html" target="day-frame" class="md-pill">19</a>
+            <a href="campionato/giornata-20.html" target="day-frame" class="md-pill">20</a>
+            <a href="campionato/giornata-21.html" target="day-frame" class="md-pill">21</a>
+            <a href="campionato/giornata-22.html" target="day-frame" class="md-pill">22</a>
+            <a href="campionato/giornata-23.html" target="day-frame" class="md-pill">23</a>
+            <a href="campionato/giornata-24.html" target="day-frame" class="md-pill">24</a>
+            <a href="campionato/giornata-25.html" target="day-frame" class="md-pill">25</a>
+            <a href="campionato/giornata-26.html" target="day-frame" class="md-pill">26</a>
+            <a href="campionato/giornata-27.html" target="day-frame" class="md-pill">27</a>
+            <a href="campionato/giornata-28.html" target="day-frame" class="md-pill">28</a>
+            </div>
+        </div>
+        <iframe id="day-frame" scrolling="no" name="day-frame" class="day-frame" src="campionato/giornata-01.html" title="Dettaglio Giornata Campionato"></iframe>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Fantaprica.it • Lega Fanta-Prica dal 1995/1996</p>
+    </footer>
+  </main>
+
+<script>
+        (function () {
+            const TEAM_COLORS = {
+                "A.C. Lemonsoda": "#2d6a4f",
+                "F.T. Merengues": "#475569",
+                "S.S. Serenissimi": "#1d4ed8",
+                "A.C. Equinox": "#d97706",
+                "F.C. Gotto": "#0891b2",
+                "Nonloso": "#7c3aed",
+                "F.C. Borgorosso": "#be123c",
+                "F.C. Azulgrana": "#b91c1c"
+            };
+
+            const TEAMS_DATA = [
+                {"name": "S.S. Serenissimi", "points": [1, 2, 5, 5, 6, 7, 10, 10, 11, 11, 14, 14, 17, 20, 23, 23, 26, 26, 26, 29, 32, 35, 38, 38, 41, 44, 47, 48], "scores": [72.5, 154.0, 238.0, 308.0, 373.0, 443.5, 514.5, 580.0, 655.0, 723.5, 800.5, 868.5, 947.5, 1021.5, 1094.5, 1163.0, 1241.0, 1303.5, 1366.5, 1438.5, 1515.5, 1581.5, 1652.0, 1724.5, 1804.5, 1875.5, 1957.0, 2041.5]},
+                {"name": "F.T. Merengues", "points": [1, 2, 5, 8, 11, 12, 12, 12, 15, 15, 15, 18, 21, 21, 21, 21, 22, 25, 28, 29, 29, 32, 35, 38, 41, 44, 44, 45], "scores": [71.0, 144.5, 222.0, 297.0, 376.5, 446.0, 514.5, 576.0, 665.5, 734.5, 805.0, 883.5, 963.5, 1033.5, 1100.0, 1165.5, 1234.5, 1309.0, 1386.0, 1449.0, 1522.5, 1606.5, 1683.0, 1760.0, 1839.5, 1918.0, 1987.5, 2070.5]},
+                {"name": "F.C. Azulgrana", "points": [1, 2, 3, 6, 7, 10, 13, 16, 17, 20, 23, 26, 26, 27, 30, 33, 34, 34, 35, 36, 37, 37, 37, 40, 40, 40, 40, 43], "scores": [71.0, 150.0, 229.0, 299.0, 379.5, 457.5, 545.0, 621.5, 699.0, 767.0, 850.0, 924.0, 989.5, 1050.5, 1127.5, 1212.5, 1279.5, 1344.5, 1412.0, 1485.5, 1556.5, 1630.5, 1698.5, 1776.5, 1843.0, 1915.0, 1985.0, 2066.0]},
+                {"name": "A.C. Equinox", "points": [3, 6, 7, 10, 10, 13, 16, 17, 17, 17, 17, 17, 17, 20, 23, 24, 25, 28, 28, 31, 34, 37, 37, 37, 37, 37, 40, 43], "scores": [81.0, 149.0, 228.0, 315.5, 378.5, 455.0, 527.0, 600.5, 672.5, 734.0, 804.0, 878.5, 948.5, 1030.5, 1114.0, 1180.5, 1248.0, 1316.5, 1374.0, 1450.0, 1531.0, 1607.0, 1672.5, 1739.5, 1815.0, 1889.5, 1969.5, 2055.0]},
+                {"name": "Nonloso", "points": [0, 1, 1, 2, 3, 4, 4, 5, 6, 9, 12, 15, 15, 16, 16, 19, 19, 22, 25, 26, 27, 27, 30, 33, 34, 35, 38, 38], "scores": [63.5, 140.5, 210.5, 284.0, 356.5, 424.5, 497.5, 571.5, 640.0, 716.5, 801.5, 880.5, 951.0, 1016.5, 1086.0, 1166.0, 1234.0, 1311.5, 1391.0, 1451.5, 1522.0, 1590.0, 1659.0, 1739.5, 1806.0, 1870.5, 1941.5, 2004.5]},
+                {"name": "A.C. Lemonsoda", "points": [3, 4, 4, 4, 5, 5, 5, 8, 9, 12, 15, 18, 21, 21, 22, 22, 23, 23, 26, 27, 27, 27, 27, 28, 28, 28, 31, 31], "scores": [70.5, 147.5, 218.0, 291.5, 354.5, 415.5, 483.0, 563.5, 630.0, 703.0, 780.5, 852.5, 930.0, 1000.5, 1060.5, 1137.5, 1205.0, 1254.0, 1325.0, 1396.5, 1470.5, 1548.5, 1614.0, 1683.5, 1749.0, 1815.5, 1891.0, 1955.0]},
+                {"name": "F.C. Gotto", "points": [0, 0, 0, 0, 1, 2, 2, 2, 5, 8, 8, 8, 8, 8, 9, 10, 11, 14, 14, 14, 17, 20, 23, 23, 26, 27, 27, 30], "scores": [67.0, 131.5, 202.0, 266.5, 339.0, 409.5, 479.0, 545.5, 624.5, 695.5, 738.5, 810.0, 883.5, 948.0, 1007.0, 1075.0, 1143.0, 1219.0, 1270.5, 1325.5, 1398.5, 1480.0, 1549.0, 1620.0, 1692.0, 1756.5, 1830.0, 1905.5]},
+                {"name": "F.C. Borgorosso", "points": [1, 2, 5, 6, 7, 7, 10, 13, 13, 13, 13, 13, 16, 19, 19, 22, 23, 23, 24, 24, 24, 24, 24, 25, 26, 29, 29, 29], "scores": [73.0, 144.5, 226.0, 297.0, 377.0, 448.0, 518.5, 605.5, 678.5, 746.5, 821.5, 890.5, 968.0, 1038.0, 1105.0, 1178.0, 1244.0, 1304.0, 1373.5, 1442.5, 1510.5, 1574.5, 1642.0, 1709.0, 1775.5, 1852.0, 1927.5, 1991.5]}
+            ];
+
+            const ROW_HEIGHT = 43;
+            const MAX_G_IDX = 27; // 0..27 => 1ª..28ª Giornata
+            const barsContainer = document.getElementById("race-bars");
+            const gridContainer = document.getElementById("race-grid");
+            const dayLabel = document.getElementById("race-day-label");
+            const toggleBtn = document.getElementById("race-toggle");
+            const restartBtn = document.getElementById("race-restart");
+            const slider = document.getElementById("race-slider");
+            const speedSelect = document.getElementById("race-speed");
+            const raceSection = document.getElementById("race-section");
+
+            const teams = TEAMS_DATA.map((t, idx) => {
+                const rowEl = document.createElement("div");
+                rowEl.className = "race-row";
+                rowEl.style.transform = `translateY(${idx * ROW_HEIGHT}px)`;
+
+                const labelEl = document.createElement("div");
+                labelEl.className = "race-label";
+                labelEl.textContent = t.name;
+
+                const trackEl = document.createElement("div");
+                trackEl.className = "race-track";
+
+                const barEl = document.createElement("div");
+                barEl.className = "race-bar";
+                barEl.style.backgroundColor = TEAM_COLORS[t.name] || "#2d6a4f";
+                barEl.style.width = "0%";
+
+                const valEl = document.createElement("span");
+                valEl.className = "race-value";
+                valEl.textContent = "0 pt";
+
+                barEl.appendChild(valEl);
+                trackEl.appendChild(barEl);
+                rowEl.appendChild(labelEl);
+                rowEl.appendChild(trackEl);
+                barsContainer.appendChild(rowEl);
+
+                return { ...t, rowEl, barEl, valEl };
+            });
+
+            function renderGrid(minVal, maxVal) {
+                const range = maxVal - minVal;
+                const step = range <= 8 ? 1 : range <= 16 ? 2 : range <= 40 ? 5 : 10;
+                const firstTick = Math.ceil(minVal / step) * step;
+                gridContainer.innerHTML = "";
+                for (let v = firstTick; v <= maxVal; v += step) {
+                    const pct = ((v - minVal) / range) * 100;
+                    if (pct < 2 || pct > 98) continue;
+                    const tick = document.createElement("div");
+                    tick.className = "race-tick";
+                    tick.style.left = pct.toFixed(2) + "%";
+                    const lbl = document.createElement("div");
+                    lbl.className = "race-tick-label";
+                    lbl.textContent = String(Math.round(v));
+                    tick.appendChild(lbl);
+                    gridContainer.appendChild(tick);
+                }
+            }
+
+            let currentT = 0;
+            let playing = false;
+            let lastTime = null;
+            let rafId = null;
+            let hasAutoStarted = false;
+
+            function renderAt(t) {
+                const clampedT = Math.max(0, Math.min(MAX_G_IDX, t));
+                const g0 = Math.floor(clampedT);
+                const g1 = Math.min(MAX_G_IDX, g0 + 1);
+                const frac = clampedT - g0;
+
+                const snapshot = teams.map((team) => {
+                    const p0 = team.points[g0];
+                    const p1 = team.points[g1];
+                    const val = p0 + (p1 - p0) * frac;
+                    const s0 = team.scores[g0];
+                    const s1 = team.scores[g1];
+                    const score = s0 + (s1 - s0) * frac;
+                    return { team, val, score };
+                });
+
+                snapshot.sort((a, b) => (b.val - a.val) || (b.score - a.score));
+                const leaderVal = snapshot[0].val;
+                const lastVal = snapshot[snapshot.length - 1].val;
+                const spread = Math.max(3, leaderVal - lastVal);
+                const axisMin = Math.max(0, lastVal - spread * 0.25);
+                const axisMax = Math.max(3, leaderVal + spread * 0.12);
+
+                renderGrid(axisMin, axisMax);
+
+                snapshot.forEach((item, rank) => {
+                    const pct = Math.max(2, ((item.val - axisMin) / (axisMax - axisMin)) * 100);
+                    item.team.rowEl.style.transform = `translateY(${rank * ROW_HEIGHT}px)`;
+                    item.team.barEl.style.width = pct.toFixed(2) + "%";
+                    item.team.valEl.textContent = Math.round(item.val) + " pt";
+                });
+
+                const currentDay = Math.min(28, Math.floor(clampedT + 0.0001) + 1);
+                dayLabel.textContent = currentDay + "ª Giornata / 28";
+                slider.value = clampedT.toFixed(2);
+            }
+
+            function step(timestamp) {
+                if (!playing) return;
+                if (lastTime !== null) {
+                    const dt = (timestamp - lastTime) / 1000;
+                    const speed = parseFloat(speedSelect.value);
+                    currentT += dt * speed;
+                    if (currentT >= MAX_G_IDX) {
+                        currentT = MAX_G_IDX;
+                        renderAt(currentT);
+                        pause();
+                        return;
+                    }
+                    renderAt(currentT);
+                }
+                lastTime = timestamp;
+                rafId = requestAnimationFrame(step);
+            }
+
+            function play() {
+                if (currentT >= MAX_G_IDX) {
+                    currentT = 0;
+                }
+                playing = true;
+                lastTime = null;
+                toggleBtn.textContent = "⏸ Pausa";
+                rafId = requestAnimationFrame(step);
+            }
+
+            function pause() {
+                playing = false;
+                lastTime = null;
+                toggleBtn.textContent = currentT >= MAX_G_IDX ? "↺ Rivedi" : "▶ Play";
+                if (rafId) cancelAnimationFrame(rafId);
+            }
+
+            toggleBtn.addEventListener("click", () => {
+                if (playing) pause();
+                else play();
+            });
+
+            restartBtn.addEventListener("click", () => {
+                currentT = 0;
+                renderAt(0);
+                play();
+            });
+
+            slider.addEventListener("input", () => {
+                pause();
+                currentT = parseFloat(slider.value);
+                renderAt(currentT);
+            });
+
+            renderAt(0);
+
+            if ("IntersectionObserver" in window) {
+                const observer = new IntersectionObserver((entries) => {
+                    if (entries[0].isIntersecting && !hasAutoStarted) {
+                        hasAutoStarted = true;
+                        play();
+                        observer.disconnect();
+                    }
+                }, { threshold: 0.35 });
+                observer.observe(raceSection);
+            } else {
+                play();
+            }
+        })();
+    </script>
+
+<script>
+    (function () {
+        const pills = document.querySelectorAll("#day-pills .md-pill");
+        const frame = document.getElementById("day-frame");
+        pills.forEach((pill) => {
+            pill.addEventListener("click", () => {
+                pills.forEach((p) => p.classList.remove("active"));
+                pill.classList.add("active");
+            });
+        });
+        window.addEventListener("message", (e) => {
+            if (e.data && e.data.type === "resize-day-frame" && e.data.height > 200) {
+                frame.style.height = e.data.height + "px";
+            }
+        });
+        frame.addEventListener("load", () => {
+            try {
+                const main = frame.contentWindow.document.querySelector("main.main");
+                const h = main ? main.scrollHeight + 48 : frame.contentWindow.document.body.scrollHeight;
+                if (h > 200) frame.style.height = h + "px";
+            } catch (e) {}
+        });
+    })();
+</script>
+</body>
+</html>

@@ -1,0 +1,1390 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>F.C. Borgorosso - Stagione 2022/2023 - Fantaprica</title>
+  <link rel="stylesheet" href="../../../assets/style.css" />
+</head>
+<body class="subpage">
+
+<main class="main">
+    <a href="../index.html" class="back-link">← Torna alla Stagione 2022/2023</a>
+    <div class="page-header">
+      <div>
+        <h1 class="season-title">🛡️ F.C. Borgorosso</h1>
+        <p>Stagione 2022/2023 (XXVIII Lega Fanta-Prica) • Presidente: Toi • Cambi riparazione: 3</p>
+      </div>
+      <span class="card-tag">Scheda Squadra</span>
+    </div>
+
+        <!-- 1. PIAZZAMENTI NELLE TRE COMPETIZIONI -->
+        <h2 class="section-title">🏆 Piazzamenti nelle Tre Competizioni</h2>
+        <div class="winners-grid">
+            <div class="winner-card">
+                <div>
+                    <h3>⚽ 28° Campionato</h3>
+                    <div class="comp-place">6° Posto</div>
+                    <div class="comp-meta">31 punti • 1.958,5 Score<br>8V • 7N • 13P (GF 41 / GS 52 • DR -11)</div>
+                </div>
+                <a href="../campionato.html" class="btn">Dettagli Campionato</a>
+            </div>
+            <div class="winner-card">
+                <div>
+                    <h3>🏆 25° F.P.-Cup</h3>
+                    <div class="comp-place">5° Posto</div>
+                    <div class="comp-meta">1.599,0 punti totali (23 giornate)<br>Media di 69,52 punti a giornata</div>
+                </div>
+                <a href="../fantacoppa.html" class="btn">Dettagli F.P.-Cup</a>
+            </div>
+            <div class="winner-card">
+                <div>
+                    <h3>🌍 23° Mundialito</h3>
+                    <div class="comp-place">Quarti di Finale</div>
+                    <div class="comp-meta">Eliminata ai Quarti da A.C. Lemonsoda<br>(1 - 1 and., 3 - 4 rit.)</div>
+                </div>
+                <a href="../mundialito.html" class="btn">Dettagli Mundialito</a>
+            </div>
+        </div>
+
+        <!-- 2. ROSA E VOTI GIORNATA PER GIORNATA -->
+        <h2 class="section-title">📋 Rosa e Voti Stagionali (32 Giornate Totali)</h2>
+        <div class="toolbar">
+            <div class="filter-pills" id="role-filters">
+                <button type="button" class="pill-btn active" data-role="ALL">Tutti</button>
+                <button type="button" class="pill-btn" data-role="P">Portieri</button>
+                <button type="button" class="pill-btn" data-role="D">Difensori</button>
+                <button type="button" class="pill-btn" data-role="C">Centrocampisti</button>
+                <button type="button" class="pill-btn" data-role="A">Attaccanti</button>
+            </div>
+            <label class="toggle-active-only">
+                <input type="checkbox" id="active-only-toggle"> Mostra solo i voti da titolare/subentrato
+            </label>
+        </div>
+        <div class="legend">
+            <span><span class="leg-sample leg-active">6.5</span> Titolare / subentrato</span>
+            <span><span class="leg-sample leg-bench">6.0</span> Panchina / tribuna</span>
+            <span><span class="leg-sample leg-bonus">10.0</span> Bonus (Gol, Assist, ecc.)</span>
+            <span><span class="leg-sample leg-malus">5.5</span> Malus (Amm., Esp., Gol subiti, ecc.)</span>
+            <span><span class="badge-in">ACQ. FEB</span> Acq. riparazione</span>
+            <span><span class="badge-out">CED. FEB</span> Ceduto a feb.</span>
+        </div>
+        <div class="table-wrapper">
+            <table class="votes-table" id="votes-table">
+                <thead>
+                    <tr>
+                        <th class="sticky-col">Giocatore</th>
+                        <th>Pres.</th>
+                        <th>MV</th>
+                        <th>FM</th>
+                        <th title="Gol fatti (da schierato)">Gol</th>
+                        <th title="Assist (da schierato)">Ass</th>
+                        <th title="Gol subiti portiere (da schierato)">GS</th>
+                        <th title="Ammonizioni (da schierato)">Amm</th>
+                        <th title="Espulsioni (da schierato)">Esp</th>
+                        <th title="Altri bonus/malus (da schierato): Rigori parati (RP), Rigori sbagliati (RS), Autogol (Aut)">Altri</th>
+                        <th title="Mundialito Quarti Andata (10/11)">MQA<span class="th-date">10/11</span></th>
+                        <th title="Campionato (08/01)">C10<span class="th-date">08/01</span></th>
+                        <th title="Campionato (15/01)">C11<span class="th-date">15/01</span></th>
+                        <th title="Campionato (22/01)">C12<span class="th-date">22/01</span></th>
+                        <th title="Campionato (29/01)">C13<span class="th-date">29/01</span></th>
+                        <th title="Campionato (05/02)">C14<span class="th-date">05/02</span></th>
+                        <th title="Mundialito Quarti Ritorno (12/02)">MQR<span class="th-date">12/02</span></th>
+                        <th title="Campionato (19/02)">C15<span class="th-date">19/02</span></th>
+                        <th title="Campionato (26/02)">C16<span class="th-date">26/02</span></th>
+                        <th title="Campionato (05/03)">C17<span class="th-date">05/03</span></th>
+                        <th title="Campionato (12/03)">C18<span class="th-date">12/03</span></th>
+                        <th title="Campionato (19/03)">C9<span class="th-date">19/03</span></th>
+                        <th title="Campionato (19/03)">C19<span class="th-date">19/03</span></th>
+                        <th title="Campionato (02/04)">C20<span class="th-date">02/04</span></th>
+                        <th title="Mundialito Semifinali / F.P.-Cup 14ª (08/04)">MSF/FP14<span class="th-date">08/04</span></th>
+                        <th title="Campionato (16/04)">C1<span class="th-date">16/04</span></th>
+                        <th title="Campionato (16/04)">C21<span class="th-date">16/04</span></th>
+                        <th title="Campionato (23/04)">C2<span class="th-date">23/04</span></th>
+                        <th title="Campionato (23/04)">C22<span class="th-date">23/04</span></th>
+                        <th title="Campionato (30/04)">C3<span class="th-date">30/04</span></th>
+                        <th title="Campionato (30/04)">C23<span class="th-date">30/04</span></th>
+                        <th title="Campionato (03/05)">C4<span class="th-date">03/05</span></th>
+                        <th title="Campionato (03/05)">C24<span class="th-date">03/05</span></th>
+                        <th title="Campionato (07/05)">C5<span class="th-date">07/05</span></th>
+                        <th title="Campionato (07/05)">C25<span class="th-date">07/05</span></th>
+                        <th title="Campionato (14/05)">C6<span class="th-date">14/05</span></th>
+                        <th title="Campionato (14/05)">C26<span class="th-date">14/05</span></th>
+                        <th title="Campionato (21/05)">C7<span class="th-date">21/05</span></th>
+                        <th title="Campionato (21/05)">C27<span class="th-date">21/05</span></th>
+                        <th title="Campionato (28/05)">C8<span class="th-date">28/05</span></th>
+                        <th title="Campionato (28/05)">C28<span class="th-date">28/05</span></th>
+                        <th title="Mundialito Finale / F.P.-Cup 23ª (04/06)">MF/FP23<span class="th-date">04/06</span></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="role-sep" data-role="P"><td colspan="42"><span>Portieri</span></td></tr>
+                    <tr class="player-row" data-role="P">
+                        <td class="sticky-col">Handanovic</td>
+                        <td class="stat-col">5</td>
+                        <td class="stat-col">5,90</td>
+                        <td class="stat-col">4,70</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-malus">6</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 4.5 (-1 Gol sub.)">4.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active has-malus" title="Voto puro: 5.5 | Fantavoto: 3.5 (-2 Gol sub.)">3.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-bench" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.0 | Fantavoto: 4.0 (-2 Gol sub.)">4.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.0 | Fantavoto: 4.0 (-2 Gol sub.)">4.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                    </tr>
+                    <tr class="player-row" data-role="P">
+                        <td class="sticky-col">Skorupski</td>
+                        <td class="stat-col">10</td>
+                        <td class="stat-col">5,95</td>
+                        <td class="stat-col">4,65</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-malus">15</td>
+                        <td class="stat-col stat-malus">2</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-bonus">+1 RP</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: -1.0 (-6 Gol sub.)">-1.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 3.5 (-2 Gol sub.)">3.5</td>
+                        <td class="cell-bench" title="Voto puro: 7.0 | Fantavoto: 6.0 (-1 Gol sub.)">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 4.5 (-1 Gol sub. -0.5 Amm.)">4.5</td>
+                        <td class="cell-bench" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 5.5 (-1 Gol sub.)">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 5.0 (-1 Gol sub.)">5.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.0 | Fantavoto: 9.0 (+3 Rig. par. -1 Gol sub.)">9.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 5.0 (-1 Gol sub.)">5.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 4.0 (-2 Gol sub.)">4.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 4.0 (-2 Gol sub.)">4.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 5.0 (-1 Gol sub.)">5.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 5.0 (-1 Gol sub.)">5.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 5.5 | Fantavoto: 3.0 (-2 Gol sub. -0.5 Amm.)">3.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 5.5 | Fantavoto: 3.0 (-2 Gol sub. -0.5 Amm.)">3.0</td>
+                        <td class="cell-bench" title="Voto puro: 7.5 | Fantavoto: 9.5 (+3 Rig. par. -1 Gol sub.)">9.5</td>
+                        <td class="cell-bench" title="Voto puro: 7.5 | Fantavoto: 9.5 (+3 Rig. par. -1 Gol sub.)">9.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 2.5 (-3 Gol sub.)">2.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 2.5 (-3 Gol sub.)">2.5</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.0 | Fantavoto: 5.0 (-1 Gol sub.)">5.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.0 | Fantavoto: 5.0 (-1 Gol sub.)">5.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.5 | Fantavoto: 5.5 (-1 Gol sub.)">5.5</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.5 | Fantavoto: 5.5 (-1 Gol sub.)">5.5</td>
+                        <td class="cell-active has-malus" title="Voto puro: 5.0 | Fantavoto: 3.0 (-2 Gol sub.)">3.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 5.0 | Fantavoto: 3.0 (-2 Gol sub.)">3.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.5 | Fantavoto: 4.5 (-2 Gol sub.)">4.5</td>
+                    </tr>
+                    <tr class="player-row" data-role="P">
+                        <td class="sticky-col">Onana</td>
+                        <td class="stat-col">17</td>
+                        <td class="stat-col">6,06</td>
+                        <td class="stat-col">5,24</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-malus">14</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.5 | Fantavoto: 5.5 (-1 Gol sub.)">5.5</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.0 | Fantavoto: 4.0 (-2 Gol sub.)">4.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 4.5 | Fantavoto: 3.5 (-1 Gol sub.)">3.5</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.5 | Fantavoto: 5.5 (-1 Gol sub.)">5.5</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.0 | Fantavoto: 5.0 (-1 Gol sub.)">5.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.0 | Fantavoto: 5.0 (-1 Gol sub.)">5.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.0 | Fantavoto: 5.0 (-1 Gol sub.)">5.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.5 | Fantavoto: 5.5 (-1 Gol sub.)">5.5</td>
+                        <td class="cell-active has-malus" title="Voto puro: 5.0 | Fantavoto: 4.0 (-1 Gol sub.)">4.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.0 | Fantavoto: 5.0 (-1 Gol sub.)">5.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.0 | Fantavoto: 5.0 (-1 Gol sub.)">5.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active has-malus" title="Voto puro: 7.0 | Fantavoto: 6.0 (-1 Gol sub.)">6.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 7.0 | Fantavoto: 6.0 (-1 Gol sub.)">6.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-bench" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 3.0 (-3 Gol sub.)">3.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 3.0 (-3 Gol sub.)">3.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 2.5 (-2 Gol sub. -2 Aut.)">2.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 2.5 (-2 Gol sub. -2 Aut.)">2.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                    </tr>
+                    <tr class="role-sep" data-role="D"><td colspan="42"><span>Difensori</span></td></tr>
+                    <tr class="player-row" data-role="D">
+                        <td class="sticky-col">Kim</td>
+                        <td class="stat-col">29</td>
+                        <td class="stat-col">6,38</td>
+                        <td class="stat-col">6,40</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-bonus">2</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-malus">3</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 5.5 | Fantavoto: 5.0 (-0.5 Amm.)">5.0</td>
+                        <td class="cell-active" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 6.5 | Fantavoto: 7.5 (+1 Ass)">7.5</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 7.5 | Fantavoto: 7.5">7.5</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 4.5 | Fantavoto: 4.5">4.5</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 6.0 | Fantavoto: 7.0 (+1 Ass)">7.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-active" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.5 | Fantavoto: 6.0 (-0.5 Amm.)">6.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.5 | Fantavoto: 6.0 (-0.5 Amm.)">6.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                    </tr>
+                    <tr class="player-row" data-role="D">
+                        <td class="sticky-col">Hernandez T.</td>
+                        <td class="stat-col">22</td>
+                        <td class="stat-col">6,07</td>
+                        <td class="stat-col">6,36</td>
+                        <td class="stat-col stat-bonus">3</td>
+                        <td class="stat-col stat-bonus">1</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-malus">3</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-malus">-1 Aut</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 4.5 | Fantavoto: 2.5 (-2 Aut.)">2.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active" title="Voto puro: 4.0 | Fantavoto: 4.0">4.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 6.5 | Fantavoto: 7.5 (+1 Ass)">7.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 7.5 | Fantavoto: 7.5">7.5</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 6.0 | Fantavoto: 9.0 (+3 Gol)">9.0</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-active" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 8.0 | Fantavoto: 11.0 (+3 Gol)">11.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 8.0 | Fantavoto: 11.0 (+3 Gol)">11.0</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 5.5 | Fantavoto: 5.0 (-0.5 Amm.)">5.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 5.5 | Fantavoto: 5.0 (-0.5 Amm.)">5.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.0 | Fantavoto: 5.5 (-0.5 Amm.)">5.5</td>
+                    </tr>
+                    <tr class="player-row" data-role="D">
+                        <td class="sticky-col">Biraghi</td>
+                        <td class="stat-col">4</td>
+                        <td class="stat-col">5,88</td>
+                        <td class="stat-col">5,88</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 8.0 | Fantavoto: 11.0 (+3 Gol)">11.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 4.5 (+1 Ass -2 Aut.)">4.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 4.5 (+1 Ass -2 Aut.)">4.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 7.5 (+1 Ass)">7.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 7.5 (+1 Ass)">7.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 9.0 (+3 Gol)">9.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 9.0 (+3 Gol)">9.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 5.5 (-0.5 Amm.)">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 5.5 (-0.5 Amm.)">5.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                    </tr>
+                    <tr class="player-row" data-role="D">
+                        <td class="sticky-col">Scalvini</td>
+                        <td class="stat-col">26</td>
+                        <td class="stat-col">6,12</td>
+                        <td class="stat-col">6,29</td>
+                        <td class="stat-col stat-bonus">1</td>
+                        <td class="stat-col stat-bonus">4</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-malus">5</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.0 | Fantavoto: 10.0 (+3 Gol)">10.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.5 | Fantavoto: 6.0 (-0.5 Amm.)">6.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 7.0 | Fantavoto: 6.5 (-0.5 Amm.)">6.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active has-malus" title="Voto puro: 5.5 | Fantavoto: 5.0 (-0.5 Amm.)">5.0</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-active" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 6.5 | Fantavoto: 7.5 (+1 Ass)">7.5</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 6.5 | Fantavoto: 7.5 (+1 Ass)">7.5</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active has-malus" title="Voto puro: 5.0 | Fantavoto: 4.5 (-0.5 Amm.)">4.5</td>
+                        <td class="cell-active has-malus" title="Voto puro: 5.0 | Fantavoto: 4.5 (-0.5 Amm.)">4.5</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 5.5 | Fantavoto: 6.5 (+1 Ass)">6.5</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 5.5 | Fantavoto: 6.5 (+1 Ass)">6.5</td>
+                        <td class="cell-active" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                    </tr>
+                    <tr class="player-row" data-role="D">
+                        <td class="sticky-col">Singo</td>
+                        <td class="stat-col">7</td>
+                        <td class="stat-col">5,71</td>
+                        <td class="stat-col">5,57</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-malus">2</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 9.0 (+3 Gol)">9.0</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-bench" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-bench" title="Voto puro: 7.0 | Fantavoto: 10.0 (+3 Gol)">10.0</td>
+                        <td class="cell-bench" title="Voto puro: 4.5 | Fantavoto: 4.5">4.5</td>
+                        <td class="cell-bench" title="Voto puro: 4.5 | Fantavoto: 4.5">4.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.0 (-0.5 Amm.)">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.0 (-0.5 Amm.)">6.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.0 | Fantavoto: 5.5 (-0.5 Amm.)">5.5</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.0 | Fantavoto: 5.5 (-0.5 Amm.)">5.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 4.5 (-0.5 Amm.)">4.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 4.5 (-0.5 Amm.)">4.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.0 (-0.5 Amm.)">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.0 (-0.5 Amm.)">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 5.5 (-0.5 Amm.)">5.5</td>
+                    </tr>
+                    <tr class="player-row" data-role="D">
+                        <td class="sticky-col">Vojvoda</td>
+                        <td class="stat-col">7</td>
+                        <td class="stat-col">5,93</td>
+                        <td class="stat-col">6,14</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-bonus">2</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-malus">1</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 5.5 | Fantavoto: 6.5 (+1 Ass)">6.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.0 | Fantavoto: 8.0 (+1 Ass)">8.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active has-malus" title="Voto puro: 5.0 | Fantavoto: 4.5 (-0.5 Amm.)">4.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 5.5 (-0.5 Amm.)">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 7.0 (+1 Ass)">7.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 7.0 (+1 Ass)">7.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-bench" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                    </tr>
+                    <tr class="player-row" data-role="D">
+                        <td class="sticky-col">Schuurs</td>
+                        <td class="stat-col">23</td>
+                        <td class="stat-col">6,13</td>
+                        <td class="stat-col">6,15</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-bonus">1</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-malus">1</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 6.0 | Fantavoto: 7.0 (+1 Ass)">7.0</td>
+                        <td class="cell-active" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.0 | Fantavoto: 5.5 (-0.5 Amm.)">5.5</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-active" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-active" title="Voto puro: 4.5 | Fantavoto: 4.5">4.5</td>
+                        <td class="cell-active" title="Voto puro: 4.5 | Fantavoto: 4.5">4.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 4.5 (-0.5 Amm.)">4.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active" title="Voto puro: 7.5 | Fantavoto: 7.5">7.5</td>
+                        <td class="cell-active" title="Voto puro: 7.5 | Fantavoto: 7.5">7.5</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                    </tr>
+                    <tr class="player-row" data-role="D">
+                        <td class="sticky-col">Maehle</td>
+                        <td class="stat-col">5</td>
+                        <td class="stat-col">6,00</td>
+                        <td class="stat-col">6,20</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-bonus">2</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-malus">1</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 9.5 (+3 Gol)">9.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 9.5 (+3 Gol)">9.5</td>
+                        <td class="cell-active has-malus" title="Voto puro: 5.5 | Fantavoto: 4.5 (-1 Esp.)">4.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 5.5 (-0.5 Amm.)">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 8.5 (+3 Gol -0.5 Amm.)">8.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 8.5 (+3 Gol -0.5 Amm.)">8.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 4.5 (-0.5 Amm.)">4.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 4.5 (-0.5 Amm.)">4.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.0 | Fantavoto: 9.0 (+2 Ass)">9.0</td>
+                    </tr>
+                    <tr class="role-sep" data-role="C"><td colspan="42"><span>Centrocampisti</span></td></tr>
+                    <tr class="player-row" data-role="C">
+                        <td class="sticky-col">Brozovic</td>
+                        <td class="stat-col">20</td>
+                        <td class="stat-col">6,28</td>
+                        <td class="stat-col">6,70</td>
+                        <td class="stat-col stat-bonus">1</td>
+                        <td class="stat-col stat-bonus">8</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-malus">5</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 5.0 | Fantavoto: 4.5 (-0.5 Amm.)">4.5</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.0 | Fantavoto: 5.5 (-0.5 Amm.)">5.5</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.0 | Fantavoto: 5.5 (-0.5 Amm.)">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 7.0 (+1 Ass)">7.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 7.0 (+1 Ass)">7.0</td>
+                        <td class="cell-bench" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-bench" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.5 | Fantavoto: 9.5 (+2 Ass)">9.5</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.5 | Fantavoto: 9.5 (+2 Ass)">9.5</td>
+                        <td class="cell-active" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-active" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 6.5 | Fantavoto: 7.0 (+1 Ass -0.5 Amm.)">7.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 6.5 | Fantavoto: 7.0 (+1 Ass -0.5 Amm.)">7.0</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.5 | Fantavoto: 8.5 (+1 Ass)">8.5</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.5 | Fantavoto: 8.5 (+1 Ass)">8.5</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 6.5 | Fantavoto: 9.5 (+3 Gol)">9.5</td>
+                    </tr>
+                    <tr class="player-row" data-role="C">
+                        <td class="sticky-col">Chiesa</td>
+                        <td class="stat-col">6</td>
+                        <td class="stat-col">6,58</td>
+                        <td class="stat-col">7,00</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-bonus">3</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-malus">1</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.0 | Fantavoto: 8.0 (+1 Ass)">8.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.5 | Fantavoto: 6.0 (-0.5 Amm.)">6.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 7.5 (+1 Ass)">7.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 4.5 (-0.5 Amm.)">4.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 4.5 (-0.5 Amm.)">4.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 7.0 (+1 Ass)">7.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 7.0 (+1 Ass)">7.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.0 | Fantavoto: 8.0 (+1 Ass)">8.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.0 | Fantavoto: 8.0 (+1 Ass)">8.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 9.5 (+3 Gol)">9.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 9.5 (+3 Gol)">9.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-bench" title="Voto puro: 7.0 | Fantavoto: 10.0 (+3 Gol)">10.0</td>
+                    </tr>
+                    <tr class="player-row" data-role="C">
+                        <td class="sticky-col">Strefezza</td>
+                        <td class="stat-col">27</td>
+                        <td class="stat-col">5,98</td>
+                        <td class="stat-col">6,35</td>
+                        <td class="stat-col stat-bonus">4</td>
+                        <td class="stat-col stat-bonus">6</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-malus">4</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-malus">-2 RS</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 6.5 | Fantavoto: 9.5 (+3 Gol)">9.5</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.0 | Fantavoto: 10.0 (+3 Gol)">10.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 5.5 | Fantavoto: 5.0 (-0.5 Amm.)">5.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 6.5 | Fantavoto: 7.5 (+1 Ass)">7.5</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.0 | Fantavoto: 5.5 (-0.5 Amm.)">5.5</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 6.5 | Fantavoto: 7.5 (+1 Ass)">7.5</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 6.5 | Fantavoto: 7.5 (+1 Ass)">7.5</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.0 | Fantavoto: 9.5 (+3 Gol -0.5 Amm.)">9.5</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.0 | Fantavoto: 9.5 (+3 Gol -0.5 Amm.)">9.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 5.5 | Fantavoto: 3.5 (+1 Ass -3 Rig. sb.)">3.5</td>
+                        <td class="cell-active has-malus" title="Voto puro: 5.5 | Fantavoto: 3.5 (+1 Ass -3 Rig. sb.)">3.5</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 6.0 | Fantavoto: 7.0 (+1 Ass)">7.0</td>
+                    </tr>
+                    <tr class="player-row" data-role="C">
+                        <td class="sticky-col">Bajrami</td>
+                        <td class="stat-col">10</td>
+                        <td class="stat-col">5,40</td>
+                        <td class="stat-col">5,35</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-malus">1</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 7.5 (+1 Ass)">7.5</td>
+                        <td class="cell-active has-malus" title="Voto puro: 5.0 | Fantavoto: 4.5 (-0.5 Amm.)">4.5</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 9.5 (+3 Gol)">9.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                    </tr>
+                    <tr class="player-row" data-role="C">
+                        <td class="sticky-col">Sabiri</td>
+                        <td class="stat-col">0</td>
+                        <td class="stat-col">—</td>
+                        <td class="stat-col">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 5.5 (-0.5 Amm.)">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0 (+3 Gol -3 Rig. sb.)">6.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 4.5 | Fantavoto: 4.5">4.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 5.5 (-0.5 Amm.)">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 5.5 (-0.5 Amm.)">5.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                    </tr>
+                    <tr class="player-row" data-role="C">
+                        <td class="sticky-col">Ederson</td>
+                        <td class="stat-col">28</td>
+                        <td class="stat-col">6,23</td>
+                        <td class="stat-col">6,30</td>
+                        <td class="stat-col stat-bonus">1</td>
+                        <td class="stat-col stat-bonus">1</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-malus">4</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.0 | Fantavoto: 10.0 (+3 Gol)">10.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.0 | Fantavoto: 5.5 (-0.5 Amm.)">5.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.5 | Fantavoto: 6.0 (-0.5 Amm.)">6.0</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 6.5 | Fantavoto: 7.5 (+1 Ass)">7.5</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 7.0 | Fantavoto: 6.5 (-0.5 Amm.)">6.5</td>
+                        <td class="cell-active has-malus" title="Voto puro: 7.0 | Fantavoto: 6.5 (-0.5 Amm.)">6.5</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                    </tr>
+                    <tr class="player-row" data-role="C">
+                        <td class="sticky-col">Ricci <span class="badge-in">ACQ. FEB</span></td>
+                        <td class="stat-col">12</td>
+                        <td class="stat-col">6,12</td>
+                        <td class="stat-col">6,54</td>
+                        <td class="stat-col stat-bonus">2</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-malus">2</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 5.5 (-0.5 Amm.)">5.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-bench" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.5 | Fantavoto: 6.0 (-0.5 Amm.)">6.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.5 | Fantavoto: 6.0 (-0.5 Amm.)">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-bench" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.5 | Fantavoto: 10.5 (+3 Gol)">10.5</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.5 | Fantavoto: 10.5 (+3 Gol)">10.5</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                    </tr>
+                    <tr class="player-row" data-role="C">
+                        <td class="sticky-col">Nicolussi Caviglia <span class="badge-in">ACQ. FEB</span></td>
+                        <td class="stat-col">1</td>
+                        <td class="stat-col">5,00</td>
+                        <td class="stat-col">5,00</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.0 (-0.5 Amm.)">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                    </tr>
+                    <tr class="player-row is-out" data-role="C">
+                        <td class="sticky-col">Makengo <span class="badge-out">CED. FEB</span></td>
+                        <td class="stat-col">1</td>
+                        <td class="stat-col">5,50</td>
+                        <td class="stat-col">5,50</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                    </tr>
+                    <tr class="player-row is-out" data-role="C">
+                        <td class="sticky-col">Zanimacchia <span class="badge-out">CED. FEB</span></td>
+                        <td class="stat-col">0</td>
+                        <td class="stat-col">—</td>
+                        <td class="stat-col">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                    </tr>
+                    <tr class="role-sep" data-role="A"><td colspan="42"><span>Attaccanti</span></td></tr>
+                    <tr class="player-row" data-role="A">
+                        <td class="sticky-col">Kvaratshelia</td>
+                        <td class="stat-col">30</td>
+                        <td class="stat-col">6,42</td>
+                        <td class="stat-col">7,28</td>
+                        <td class="stat-col stat-bonus">7</td>
+                        <td class="stat-col stat-bonus">6</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-malus">2</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.5 | Fantavoto: 12.5 (+3 Gol +2 Ass)">12.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 6.5 | Fantavoto: 7.5 (+1 Ass)">7.5</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.5 | Fantavoto: 11.5 (+3 Gol +1 Ass)">11.5</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.0 | Fantavoto: 10.0 (+3 Gol)">10.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.5 | Fantavoto: 10.5 (+3 Gol)">10.5</td>
+                        <td class="cell-active" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 8.0 | Fantavoto: 11.0 (+3 Gol)">11.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.5 | Fantavoto: 11.5 (+3 Gol +1 Ass)">11.5</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.5 | Fantavoto: 11.5 (+3 Gol +1 Ass)">11.5</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.0 | Fantavoto: 5.5 (-0.5 Amm.)">5.5</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.0 | Fantavoto: 5.5 (-0.5 Amm.)">5.5</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-active" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-active" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                    </tr>
+                    <tr class="player-row" data-role="A">
+                        <td class="sticky-col">Beto</td>
+                        <td class="stat-col">9</td>
+                        <td class="stat-col">6,06</td>
+                        <td class="stat-col">6,39</td>
+                        <td class="stat-col stat-bonus">1</td>
+                        <td class="stat-col stat-bonus">1</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-malus">2</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.0 | Fantavoto: 10.0 (+3 Gol)">10.0</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 6.5 | Fantavoto: 7.0 (+1 Ass -0.5 Amm.)">7.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-bench" title="Voto puro: 7.0 | Fantavoto: 10.0 (+3 Gol)">10.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.0 | Fantavoto: 5.5 (-0.5 Amm.)">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 7.5 | Fantavoto: 10.5 (+3 Gol)">10.5</td>
+                        <td class="cell-bench" title="Voto puro: 7.5 | Fantavoto: 10.5 (+3 Gol)">10.5</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 9.5 (+3 Gol)">9.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                    </tr>
+                    <tr class="player-row" data-role="A">
+                        <td class="sticky-col">Hojlund</td>
+                        <td class="stat-col">21</td>
+                        <td class="stat-col">6,12</td>
+                        <td class="stat-col">7,31</td>
+                        <td class="stat-col stat-bonus">8</td>
+                        <td class="stat-col stat-bonus">1</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 7.0 | Fantavoto: 10.0 (+3 Gol)">10.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 8.5 | Fantavoto: 11.5 (+3 Gol)">11.5</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.5 | Fantavoto: 10.5 (+3 Gol)">10.5</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 6.0 | Fantavoto: 9.0 (+3 Gol)">9.0</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.0 | Fantavoto: 10.0 (+3 Gol)">10.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.0 | Fantavoto: 10.0 (+3 Gol)">10.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.0 | Fantavoto: 8.0 (+1 Ass)">8.0</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.0 | Fantavoto: 10.0 (+3 Gol)">10.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.0 | Fantavoto: 10.0 (+3 Gol)">10.0</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 6.5 | Fantavoto: 9.5 (+3 Gol)">9.5</td>
+                    </tr>
+                    <tr class="player-row" data-role="A">
+                        <td class="sticky-col">Sanabria</td>
+                        <td class="stat-col">17</td>
+                        <td class="stat-col">6,56</td>
+                        <td class="stat-col">8,06</td>
+                        <td class="stat-col stat-bonus">8</td>
+                        <td class="stat-col stat-bonus">2</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-malus">1</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 9.0 (+3 Gol)">9.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.0 (-0.5 Amm.)">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 7.0 | Fantavoto: 10.0 (+3 Gol)">10.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 6.5 | Fantavoto: 9.0 (+3 Gol -0.5 Amm.)">9.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.0 | Fantavoto: 10.0 (+3 Gol)">10.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 7.5 (+1 Ass)">7.5</td>
+                        <td class="cell-bench" title="Voto puro: 7.0 | Fantavoto: 10.0 (+3 Gol)">10.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 7.5 | Fantavoto: 10.5 (+3 Gol)">10.5</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 6.5 | Fantavoto: 9.5 (+3 Gol)">9.5</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 6.5 | Fantavoto: 9.5 (+3 Gol)">9.5</td>
+                        <td class="cell-active" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-active" title="Voto puro: 7.0 | Fantavoto: 7.0">7.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.0 | Fantavoto: 10.0 (+3 Gol)">10.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.0 | Fantavoto: 10.0 (+3 Gol)">10.0</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.0 | Fantavoto: 10.0 (+3 Gol)">10.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.0 | Fantavoto: 10.0 (+3 Gol)">10.0</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 6.5 | Fantavoto: 7.5 (+1 Ass)">7.5</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 6.5 | Fantavoto: 7.5 (+1 Ass)">7.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 9.5 (+3 Gol)">9.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 9.5 (+3 Gol)">9.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 7.0 (+1 Ass)">7.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 7.0 (+1 Ass)">7.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                    </tr>
+                    <tr class="player-row" data-role="A">
+                        <td class="sticky-col">Lozano</td>
+                        <td class="stat-col">9</td>
+                        <td class="stat-col">5,83</td>
+                        <td class="stat-col">6,22</td>
+                        <td class="stat-col stat-bonus">1</td>
+                        <td class="stat-col stat-bonus">1</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-malus">1</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="cell-active has-bonus" title="Voto puro: 7.5 | Fantavoto: 11.5 (+3 Gol +1 Ass)">11.5</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-active has-malus" title="Voto puro: 6.0 | Fantavoto: 5.5 (-0.5 Amm.)">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 5.5 (-0.5 Amm.)">5.5</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-active" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.5 | Fantavoto: 5.5">5.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 6.0">6.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-active" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                    </tr>
+                    <tr class="player-row" data-role="A">
+                        <td class="sticky-col">Brekalo <span class="badge-in">ACQ. FEB</span></td>
+                        <td class="stat-col">0</td>
+                        <td class="stat-col">—</td>
+                        <td class="stat-col">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 6.0 | Fantavoto: 5.5 (-0.5 Amm.)">5.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-bench" title="Voto puro: 6.5 | Fantavoto: 6.5">6.5</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-bench" title="Voto puro: 5.0 | Fantavoto: 5.0">5.0</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                    </tr>
+                    <tr class="player-row is-out" data-role="A">
+                        <td class="sticky-col">Pellegri <span class="badge-out">CED. FEB</span></td>
+                        <td class="stat-col">0</td>
+                        <td class="stat-col">—</td>
+                        <td class="stat-col">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="stat-col stat-zero">—</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-sv" title="Voto puro: s.v.">s.v.</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                        <td class="cell-none">—</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Fantaprica.it • Lega Fanta-Prica dal 1995/1996</p>
+    </footer>
+  </main>
+
+<script>
+        (function () {
+            const buttons = document.querySelectorAll("#role-filters .pill-btn");
+            const rows = document.querySelectorAll("#votes-table tbody tr");
+            const table = document.getElementById("votes-table");
+            const toggle = document.getElementById("active-only-toggle");
+
+            buttons.forEach((btn) => {
+                btn.addEventListener("click", () => {
+                    buttons.forEach((b) => b.classList.remove("active"));
+                    btn.classList.add("active");
+                    const role = btn.dataset.role;
+                    rows.forEach((tr) => {
+                        tr.style.display = (role === "ALL" || tr.dataset.role === role) ? "" : "none";
+                    });
+                });
+            });
+
+            toggle.addEventListener("change", () => {
+                table.classList.toggle("hide-bench", toggle.checked);
+            });
+        })();
+    </script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+credentials.json
+token.json
+allegati_gmail/
+__pycache__/
+*.pyc
+.env
+.pw_profile/
+fantacalcio_capture/

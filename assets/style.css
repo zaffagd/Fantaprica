@@ -639,6 +639,24 @@ tr.champion td:first-child {
   border-left: 3px solid var(--gold-color);
 }
 
+tr.silver {
+  background-color: #f8fafc;
+  font-weight: 600;
+}
+
+tr.silver td:first-child {
+  border-left: 3px solid #94a3b8;
+}
+
+tr.bronze {
+  background-color: #fdf7f2;
+  font-weight: 600;
+}
+
+tr.bronze td:first-child {
+  border-left: 3px solid #cd7f32;
+}
+
 tr.qualified {
   background-color: #f0fdf4;
 }
@@ -662,6 +680,37 @@ tr.qualified td:first-child {
 tr.champion .pos-badge {
   background: var(--gold-color);
   color: #fff;
+}
+
+tr.silver .pos-badge {
+  background: #94a3b8;
+  color: #fff;
+}
+
+tr.bronze .pos-badge {
+  background: #cd7f32;
+  color: #fff;
+}
+
+td.place-gold {
+  background-color: #fef9c3;
+  color: #854d0e;
+  font-weight: 700;
+  box-shadow: inset 3px 0 0 var(--gold-color);
+}
+
+td.place-silver {
+  background-color: #f1f5f9;
+  color: #334155;
+  font-weight: 600;
+  box-shadow: inset 3px 0 0 #94a3b8;
+}
+
+td.place-bronze {
+  background-color: #fdf3e7;
+  color: #9a3412;
+  font-weight: 600;
+  box-shadow: inset 3px 0 0 #cd7f32;
 }
 
 tr.qualified .pos-badge {
@@ -1064,6 +1113,31 @@ tr.qualified .pos-badge {
   white-space: nowrap;
 }
 
+.scores-table th:first-child,
+.scores-table td:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 5;
+  width: 48px;
+  min-width: 48px;
+  max-width: 48px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.scores-table thead th:first-child {
+  background-color: #f1f5f9;
+  z-index: 6;
+}
+
+.scores-table tbody td:first-child {
+  background-color: var(--bg-surface);
+}
+
+.scores-table tbody tr.champion td:first-child {
+  background-color: #fffdf0;
+}
+
 .scores-table th.sticky-col,
 .scores-table td.sticky-col,
 .votes-table th.sticky-col,
@@ -1074,6 +1148,11 @@ tr.qualified .pos-badge {
   text-align: left;
   padding-left: 0.85rem;
   padding-right: 0.85rem;
+}
+
+.scores-table th.sticky-col,
+.scores-table td.sticky-col {
+  left: 48px;
 }
 
 .scores-table thead th.sticky-col,
@@ -1378,6 +1457,12 @@ table.votes-table {
   font-size: 0.76rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
+}
+
+.role-sep td span {
+  position: sticky;
+  left: 0.85rem;
+  display: inline-block;
 }
 
 .stat-col { font-weight: 700; background-color: #f8fafc; }

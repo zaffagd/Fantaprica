@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Finale - 16° Mundialito 2015/2016 - Fantaprica</title>
+  <link rel="stylesheet" href="../../../assets/style.css" />
+</head>
+<body class="subpage">
+
+<main class="main">
+<div class="page-header">
+      <div>
+        <h1 class="season-title">🌍 Finale</h1>
+        <p>16° Mundialito 2015/2016 • 15 Maggio 2016</p>
+      </div>
+      <span class="card-tag">16° Mundialito</span>
+    </div>
+<h2 class="section-title" style="margin-top:0;">Risultati Incontri</h2>
+        <div class="matches-stack">
+            <div class="match-card">
+                <div class="team home winner">F.C. Azulgrana</div>
+                <div style="text-align:center;">
+                    <span class="group-pill">Finale</span>
+                    <div class="match-score">4 - 1</div>
+                    <div class="match-details">79.0 - 68.5</div>
+                </div>
+                <div class="team away">S.S. Serenissimi</div>
+            </div>
+        </div>
+        <div class="matchup-container">
+            <h2 class="section-title">⚔️ Scontri Diretti e Formazioni Titolari</h2>
+            <p style="font-size: 0.9rem; color: #666; margin-bottom: 1.5rem;">Confronto diretto tra le squadre con voti e dettaglio di bonus/malus dei singoli giocatori:</p>
+            <div class="matchup-box">
+                <div class="matchup-header">
+                    <span>Finale • F.C. Azulgrana - S.S. Serenissimi</span>
+                    <span>4 - 1 (Tot. 79.0 - 68.5)</span>
+                </div>
+                <div class="matchup-grid">
+                    <div class="team-lineup-pane">
+                        <div class="pane-title"><span>F.C. Azulgrana</span> <span>Tot: 79.0</span></div>
+                        <div class="lineup-roles">
+                            <div class="role-group"><span class="role-tag">Por</span> <span class="player-chip malus">Consigli A. <span class="player-score">6.0</span> <span class="malus-tag">-1 Gol subito</span></span></div>
+                            <div class="role-group"><span class="role-tag">Dif</span> <span class="player-chip">Koulibaly K. <span class="player-score">6.5</span></span> <span class="player-chip malus">Murillo J. <span class="player-score">3.0</span> <span class="malus-tag">-1 Esp.</span></span> <span class="player-chip malus">Hysaj E. <span class="player-score">7.0</span> <span class="malus-tag">+1 Assist</span></span> <span class="player-chip malus">Juan J. <span class="player-score">5.0</span> <span class="malus-tag">-0.5 Amm.</span></span></div>
+                            <div class="role-group"><span class="role-tag">Cen</span> <span class="player-chip">Hetemaj P. <span class="player-score">6.0</span></span> <span class="player-chip malus">Allan M. <span class="player-score">7.0</span> <span class="malus-tag">+1 Assist</span></span> <span class="player-chip malus">Jorginho J. <span class="player-score">6.5</span> <span class="malus-tag">-0.5 Amm.</span></span></div>
+                            <div class="role-group"><span class="role-tag">Att</span> <span class="player-chip bonus">Higuain G. <span class="player-score">19.0</span> <span class="bonus-tag">+9 Gol (3)</span></span> <span class="player-chip">Callejon J. <span class="player-score">6.5</span></span> <span class="player-chip">Insigne L. <span class="player-score">6.5</span></span></div>
+                        </div>
+                    </div>
+                    <div class="team-lineup-pane">
+                        <div class="pane-title"><span>S.S. Serenissimi</span> <span>Tot: 68.5</span></div>
+                        <div class="lineup-roles">
+                            <div class="role-group"><span class="role-tag">Por</span> <span class="player-chip">Neto N. <span class="player-score">6.5</span></span></div>
+                            <div class="role-group"><span class="role-tag">Dif</span> <span class="player-chip malus">Gagliolo R. <span class="player-score">5.5</span> <span class="malus-tag">-0.5 Amm.</span></span> <span class="player-chip malus">Cannavaro P. <span class="player-score">5.5</span> <span class="malus-tag">-0.5 Amm.</span></span> <span class="player-chip">Ansaldi C. <span class="player-score">5.5</span></span></div>
+                            <div class="role-group"><span class="role-tag">Cen</span> <span class="player-chip">Rigoni N. <span class="player-score">5.5</span></span> <span class="player-chip">Brienza F. <span class="player-score">6.0</span></span> <span class="player-chip">Felipe Anderson P. <span class="player-score">6.0</span></span> <span class="player-chip malus">Magnanelli F. <span class="player-score">6.0</span> <span class="malus-tag">-0.5 Amm.</span></span></div>
+                            <div class="role-group"><span class="role-tag">Att</span> <span class="player-chip">Borriello M. <span class="player-score">6.0</span></span> <span class="player-chip">Immobile <span class="player-score">6.0</span></span> <span class="player-chip bonus">Vazquez F. <span class="player-score">10.0</span> <span class="bonus-tag">+3 Gol -0.5 Amm.</span></span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+  </main>
+<script>
+  (function () {
+    var lastH = 0;
+    function notifyHeight() {
+      var main = document.querySelector("main.main");
+      var h = Math.ceil(
+        Math.max(
+          document.body.scrollHeight,
+          main ? main.scrollHeight + 32 : 0
+        )
+      );
+      if (h > 100 && h !== lastH) {
+        lastH = h;
+        window.parent.postMessage({ type: "resize-day-frame", height: h }, "*");
+      }
+    }
+    if ("ResizeObserver" in window) {
+      new ResizeObserver(notifyHeight).observe(document.body);
+    }
+    window.addEventListener("DOMContentLoaded", notifyHeight);
+    window.addEventListener("load", function () {
+      notifyHeight();
+      setTimeout(notifyHeight, 120);
+      setTimeout(notifyHeight, 400);
+    });
+    window.addEventListener("resize", notifyHeight);
+  })();
+</script>
+</body>
+</html>

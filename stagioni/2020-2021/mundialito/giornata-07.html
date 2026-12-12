@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Finale - 21° Mundialito 2020/2021 - Fantaprica</title>
+  <link rel="stylesheet" href="../../../assets/style.css" />
+</head>
+<body class="subpage">
+
+<main class="main">
+<div class="page-header">
+      <div>
+        <h1 class="season-title">🌍 Finale</h1>
+        <p>21° Mundialito 2020/2021 • 23 Maggio 2021</p>
+      </div>
+      <span class="card-tag">21° Mundialito</span>
+    </div>
+<h2 class="section-title" style="margin-top:0;">Risultati Incontri</h2>
+        <div class="matches-stack">
+            <div class="match-card">
+                <div class="team home">A.C. Lemonsoda</div>
+                <div style="text-align:center;">
+                    <span class="group-pill">Finale</span>
+                    <div class="match-score">2 - 4</div>
+                    <div class="match-details">71.0 - 81.5</div>
+                </div>
+                <div class="team away winner">F.T. Merengues</div>
+            </div>
+        </div>
+        <div class="matchup-container">
+            <h2 class="section-title">⚔️ Scontri Diretti e Formazioni Titolari</h2>
+            <p style="font-size: 0.9rem; color: #666; margin-bottom: 1.5rem;">Confronto diretto tra le squadre con voti e dettaglio di bonus/malus dei singoli giocatori:</p>
+            <div class="matchup-box">
+                <div class="matchup-header">
+                    <span>Finale • A.C. Lemonsoda - F.T. Merengues</span>
+                    <span>2 - 4 (Tot. 71.0 - 81.5)</span>
+                </div>
+                <div class="matchup-grid">
+                    <div class="team-lineup-pane">
+                        <div class="pane-title"><span>A.C. Lemonsoda</span> <span>Tot: 71.0</span></div>
+                        <div class="lineup-roles">
+                            <div class="role-group"><span class="role-tag">Por</span> <span class="player-chip bonus">Szczesny W. <span class="player-score">7.5</span> <span class="bonus-tag">+1 Assist</span></span></div>
+                            <div class="role-group"><span class="role-tag">Dif</span> <span class="player-chip">Lykogiannis C. <span class="player-score">5.5</span></span> <span class="player-chip">Alex Sandro <span class="player-score">6.0</span></span> <span class="player-chip">Yoshida M. <span class="player-score">6.0</span></span></div>
+                            <div class="role-group"><span class="role-tag">Cen</span> <span class="player-chip">Zajc M. <span class="player-score">6.0</span></span> <span class="player-chip bonus">Mkhitaryan H. <span class="player-score">9.5</span> <span class="bonus-tag">+3 Gol</span></span> <span class="player-chip">Djuricic F. <span class="player-score">6.0</span></span> <span class="player-chip">Saelemaekers A. <span class="player-score">7.0</span></span></div>
+                            <div class="role-group"><span class="role-tag">Att</span> <span class="player-chip">Ribery F. <span class="player-score">6.5</span></span> <span class="player-chip">Correa J. <span class="player-score">6.0</span></span> <span class="player-chip">Okaka S. <span class="player-score">5.0</span></span></div>
+                        </div>
+                    </div>
+                    <div class="team-lineup-pane">
+                        <div class="pane-title"><span>F.T. Merengues</span> <span>Tot: 81.5</span></div>
+                        <div class="lineup-roles">
+                            <div class="role-group"><span class="role-tag">Por</span> <span class="player-chip malus">Meret A. <span class="player-score">5.5</span> <span class="malus-tag">-1 Gol subito</span></span></div>
+                            <div class="role-group"><span class="role-tag">Dif</span> <span class="player-chip">Hakimi A. <span class="player-score">6.5</span></span> <span class="player-chip">De Ligt M. <span class="player-score">6.0</span></span> <span class="player-chip">Bastoni A. <span class="player-score">6.5</span></span></div>
+                            <div class="role-group"><span class="role-tag">Cen</span> <span class="player-chip bonus">Candreva A. <span class="player-score">8.0</span> <span class="bonus-tag">+1 Assist</span></span> <span class="player-chip">Nandez N. <span class="player-score">6.0</span></span> <span class="player-chip bonus">Eriksen C. <span class="player-score">10.0</span> <span class="bonus-tag">+3 Gol</span></span> <span class="player-chip bonus">Kulusevski D. <span class="player-score">8.5</span> <span class="bonus-tag">+1 Assist</span></span></div>
+                            <div class="role-group"><span class="role-tag">Att</span> <span class="player-chip">Simy <span class="player-score">5.0</span></span> <span class="player-chip bonus">Lukaku R. <span class="player-score">9.5</span> <span class="bonus-tag">+3 Gol</span></span> <span class="player-chip bonus">Quagliarella F. <span class="player-score">10.0</span> <span class="bonus-tag">+3 Gol</span></span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+  </main>
+<script>
+  (function () {
+    var lastH = 0;
+    function notifyHeight() {
+      var main = document.querySelector("main.main");
+      var h = Math.ceil(
+        Math.max(
+          document.body.scrollHeight,
+          main ? main.scrollHeight + 32 : 0
+        )
+      );
+      if (h > 100 && h !== lastH) {
+        lastH = h;
+        window.parent.postMessage({ type: "resize-day-frame", height: h }, "*");
+      }
+    }
+    if ("ResizeObserver" in window) {
+      new ResizeObserver(notifyHeight).observe(document.body);
+    }
+    window.addEventListener("DOMContentLoaded", notifyHeight);
+    window.addEventListener("load", function () {
+      notifyHeight();
+      setTimeout(notifyHeight, 120);
+      setTimeout(notifyHeight, 400);
+    });
+    window.addEventListener("resize", notifyHeight);
+  })();
+</script>
+</body>
+</html>

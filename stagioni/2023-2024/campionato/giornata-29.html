@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spareggio Scudetto - 29° Campionato 2023/2024 - Fantaprica</title>
+  <link rel="stylesheet" href="../../../assets/style.css" />
+</head>
+<body class="subpage">
+
+<main class="main">
+<div class="page-header">
+      <div>
+        <h1 class="season-title">⚽ Spareggio Scudetto</h1>
+        <p>Stagione 2023/2024 • 26 Maggio 2024</p>
+      </div>
+      <span class="card-tag">29° Campionato</span>
+    </div>
+<h2 class="section-title" style="margin-top:0;">Risultato Spareggio</h2>
+        <div class="matches-stack">
+            <div class="match-card">
+                <div class="team home">S.S. Serenissimi</div>
+                <div>
+                    <div class="match-score">0 - 3</div>
+                    <div class="match-details">53.0 - 77.0</div>
+                </div>
+                <div class="team away winner">F.T. Merengues</div>
+            </div>
+        </div>
+        <div class="matchup-container">
+            <h2 class="section-title">⚔️ Scontro Diretto e Formazioni Titolari</h2>
+            <p style="font-size: 0.9rem; color: #666; margin-bottom: 1.5rem;">Spareggio per l'assegnazione del 29° Campionato:</p>
+            <div class="matchup-box">
+                <div class="matchup-header">
+                    <span>S.S. Serenissimi - F.T. Merengues</span>
+                    <span>0 - 3 (Tot. 53.0 - 77.0)</span>
+                </div>
+                <div class="matchup-grid">
+                    <div class="team-lineup-pane">
+                        <div class="pane-title"><span>S.S. Serenissimi</span> <span>Tot: 53.0</span></div>
+                        <div class="lineup-roles">
+                            <div class="role-group"><span class="role-tag">Por</span> <span class="player-chip malus">Provedel I. <span class="player-score">5.0</span> <span class="malus-tag">-1 Gol subito</span></span></div>
+                            <div class="role-group"><span class="role-tag">Dif</span> <span class="player-chip">Doig J. <span class="player-score">6.0</span></span> <span class="player-chip">Beukema S. <span class="player-score">5.0</span></span> <span class="player-chip">Ranieri L. <span class="player-score">5.0</span></span></div>
+                            <div class="role-group"><span class="role-tag">Cen</span> <span class="player-chip">Calhanoglu H. <span class="player-score">6.0</span></span> <span class="player-chip">Brescianini M. <span class="player-score">6.5</span></span> <span class="player-chip bonus">Frattesi D. <span class="player-score">8.0</span> <span class="bonus-tag">+1 Assist</span></span></div>
+                            <div class="role-group"><span class="role-tag">Att</span> <span class="player-chip">Thuram M. <span class="player-score">6.0</span></span> <span class="player-chip">Dybala P. <span class="player-score">5.5</span></span></div>
+                        </div>
+                    </div>
+                    <div class="team-lineup-pane">
+                        <div class="pane-title"><span>F.T. Merengues</span> <span>Tot: 77.0</span></div>
+                        <div class="lineup-roles">
+                            <div class="role-group"><span class="role-tag">Por</span> <span class="player-chip malus">Audero E. <span class="player-score">4.0</span> <span class="malus-tag">-2 Gol subiti</span></span></div>
+                            <div class="role-group"><span class="role-tag">Dif</span> <span class="player-chip">Bellanova R. <span class="player-score">6.0</span></span> <span class="player-chip">Acerbi F. <span class="player-score">5.5</span></span> <span class="player-chip">Pongracic M. <span class="player-score">6.5</span></span></div>
+                            <div class="role-group"><span class="role-tag">Cen</span> <span class="player-chip malus">Barella N. <span class="player-score">5.5</span> <span class="malus-tag">-0.5 Amm.</span></span> <span class="player-chip">Soulè <span class="player-score">7.0</span></span> <span class="player-chip">Pessina M. <span class="player-score">6.0</span></span> <span class="player-chip bonus">Suslov T. <span class="player-score">11.0</span> <span class="bonus-tag">+3 Gol +1 Ass</span></span></div>
+                            <div class="role-group"><span class="role-tag">Att</span> <span class="player-chip bonus">Niang M'B. <span class="player-score">9.5</span> <span class="bonus-tag">+3 Gol -0.5 Amm.</span></span> <span class="player-chip bonus">Scamacca G. <span class="player-score">10.5</span> <span class="bonus-tag">+3 Gol</span></span> <span class="player-chip">Immobile <span class="player-score">5.5</span></span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+  </main>
+<script>
+  (function () {
+    var lastH = 0;
+    function notifyHeight() {
+      var main = document.querySelector("main.main");
+      var h = Math.ceil(
+        Math.max(
+          document.body.scrollHeight,
+          main ? main.scrollHeight + 32 : 0
+        )
+      );
+      if (h > 100 && h !== lastH) {
+        lastH = h;
+        window.parent.postMessage({ type: "resize-day-frame", height: h }, "*");
+      }
+    }
+    if ("ResizeObserver" in window) {
+      new ResizeObserver(notifyHeight).observe(document.body);
+    }
+    window.addEventListener("DOMContentLoaded", notifyHeight);
+    window.addEventListener("load", function () {
+      notifyHeight();
+      setTimeout(notifyHeight, 120);
+      setTimeout(notifyHeight, 400);
+    });
+    window.addEventListener("resize", notifyHeight);
+  })();
+</script>
+</body>
+</html>

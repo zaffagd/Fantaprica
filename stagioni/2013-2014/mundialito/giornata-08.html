@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Finale - 14° Mundialito 2013/2014 - Fantaprica</title>
+  <link rel="stylesheet" href="../../../assets/style.css" />
+</head>
+<body class="subpage">
+
+<main class="main">
+<div class="page-header">
+      <div>
+        <h1 class="season-title">🌍 Finale</h1>
+        <p>14° Mundialito 2013/2014 • 18 Maggio 2014</p>
+      </div>
+      <span class="card-tag">14° Mundialito</span>
+    </div>
+<h2 class="section-title" style="margin-top:0;">Risultati Incontri</h2>
+        <div class="matches-stack">
+            <div class="match-card">
+                <div class="team home winner">F.C. Gotto</div>
+                <div style="text-align:center;">
+                    <span class="group-pill">Finale</span>
+                    <div class="match-score">2 - 0</div>
+                    <div class="match-details">71.5 - 58.0</div>
+                </div>
+                <div class="team away">F.T. Merengues</div>
+            </div>
+        </div>
+        <div class="matchup-container">
+            <h2 class="section-title">⚔️ Scontri Diretti e Formazioni Titolari</h2>
+            <p style="font-size: 0.9rem; color: #666; margin-bottom: 1.5rem;">Confronto diretto tra le squadre con voti e dettaglio di bonus/malus dei singoli giocatori:</p>
+            <div class="matchup-box">
+                <div class="matchup-header">
+                    <span>Finale • F.C. Gotto - F.T. Merengues</span>
+                    <span>2 - 0 (Tot. 71.5 - 58.0)</span>
+                </div>
+                <div class="matchup-grid">
+                    <div class="team-lineup-pane">
+                        <div class="pane-title"><span>F.C. Gotto</span> <span>Tot: 71.5</span></div>
+                        <div class="lineup-roles">
+                            <div class="role-group"><span class="role-tag">Por</span> <span class="player-chip">Mirante A. <span class="player-score">6.0</span></span></div>
+                            <div class="role-group"><span class="role-tag">Dif</span> <span class="player-chip">Maggio C. <span class="player-score">6.0</span></span> <span class="player-chip">Moretti E. <span class="player-score">6.0</span></span> <span class="player-chip">Castan L. <span class="player-score">6.0</span></span> <span class="player-chip">Gastaldello D. <span class="player-score">5.5</span></span></div>
+                            <div class="role-group"><span class="role-tag">Cen</span> <span class="player-chip">Florenzi A. <span class="player-score">5.5</span></span> <span class="player-chip">Ljajic A. <span class="player-score">6.0</span></span> <span class="player-chip">Dzemaili B. <span class="player-score">6.5</span></span></div>
+                            <div class="role-group"><span class="role-tag">Att</span> <span class="player-chip bonus">Iturbe J. <span class="player-score">9.0</span> <span class="bonus-tag">+3 Gol</span></span> <span class="player-chip bonus">Bergessio G. <span class="player-score">9.0</span> <span class="bonus-tag">+3 Gol +1 Ass</span></span> <span class="player-chip">Paulinho S. <span class="player-score">6.0</span></span></div>
+                        </div>
+                    </div>
+                    <div class="team-lineup-pane">
+                        <div class="pane-title"><span>F.T. Merengues</span> <span>Tot: 58.0</span></div>
+                        <div class="lineup-roles">
+                            <div class="role-group"><span class="role-tag">Por</span> <span class="player-chip malus">Brkic Z. <span class="player-score">3.0</span> <span class="malus-tag">-3 Gol subiti</span></span></div>
+                            <div class="role-group"><span class="role-tag">Dif</span> <span class="player-chip">Paletta G. <span class="player-score">6.5</span></span> <span class="player-chip malus">Rodriguez G. <span class="player-score">5.5</span> <span class="malus-tag">-0.5 Amm.</span></span> <span class="player-chip">De Silvestri L. <span class="player-score">6.0</span></span></div>
+                            <div class="role-group"><span class="role-tag">Cen</span> <span class="player-chip">Nainggolan R. <span class="player-score">6.0</span></span> <span class="player-chip">Parolo M. <span class="player-score">6.5</span></span> <span class="player-chip">Lulic S. <span class="player-score">5.5</span></span> <span class="player-chip malus">Cerci A. <span class="player-score">2.5</span> <span class="malus-tag">+1 Assist -3 Rig. sb.</span></span></div>
+                            <div class="role-group"><span class="role-tag">Att</span> <span class="player-chip">Milito D. <span class="player-score">6.0</span></span> <span class="player-chip">Balotelli M. <span class="player-score">5.5</span></span> <span class="player-chip">Toni L. <span class="player-score">5.0</span></span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+  </main>
+<script>
+  (function () {
+    var lastH = 0;
+    function notifyHeight() {
+      var main = document.querySelector("main.main");
+      var h = Math.ceil(
+        Math.max(
+          document.body.scrollHeight,
+          main ? main.scrollHeight + 32 : 0
+        )
+      );
+      if (h > 100 && h !== lastH) {
+        lastH = h;
+        window.parent.postMessage({ type: "resize-day-frame", height: h }, "*");
+      }
+    }
+    if ("ResizeObserver" in window) {
+      new ResizeObserver(notifyHeight).observe(document.body);
+    }
+    window.addEventListener("DOMContentLoaded", notifyHeight);
+    window.addEventListener("load", function () {
+      notifyHeight();
+      setTimeout(notifyHeight, 120);
+      setTimeout(notifyHeight, 400);
+    });
+    window.addEventListener("resize", notifyHeight);
+  })();
+</script>
+</body>
+</html>
