@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resoconto Generazione Stagioni 2001/2002 – 2008/2009 - Fantaprica</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body style="display:block;">
+  <main class="main" style="margin-left:0; max-width:100%;">
+    <div class="page-header">
+      <div>
+        <h1 class="season-title">📋 Resoconto Generazione Stagioni 2001/2002 – 2008/2009</h1>
+        <p>Riepilogo delle attività svolte, verifica di completezza e confronto con il formato della stagione 2025/2026</p>
+      </div>
+      <span class="card-tag">382 Pagine Generate</span>
+    </div>
+
+    <div class="legend">
+      ℹ️ Tutte le <strong>8 stagioni</strong> dalla <strong>2001/2002</strong> alla <strong>2008/2009</strong> sono state generate in <code>stagioni/</code> partendo dai file Excel manuali in <code>allegati_gmail/</code>, adattandole al layout e alle classi CSS della stagione di riferimento <strong>2025/2026</strong>.
+    </div>
+
+    <h2 class="section-title" style="margin-top:0;">⚙️ 1. Azioni Eseguite</h2>
+    <div class="table-wrapper" style="margin-bottom:1.75rem;">
+      <table>
+        <thead>
+          <tr>
+            <th>Fase</th>
+            <th class="team-col">Dettaglio delle operazioni</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>1. Analisi sorgenti manuali</strong></td>
+            <td class="team-col">Inventariati tutti i file nelle 8 cartelle <code>allegati_gmail/Fanta - Prica 2001-2002</code> … <code>2008-2009</code>, gestendo le differenze di nomenclatura dei file (es. <code>001G..xls</code>, <code>036g.8m..xls</code>, esclusione di template <code>base*</code> e <code>giornata per stampa*</code>).</td>
+          </tr>
+          <tr>
+            <td><strong>2. Parser multi-formato giornate</strong></td>
+            <td class="team-col">Implementati 3 parser per i file delle singole giornate: formato griglia <code>all.:</code> (<code>2001-2003</code>), formato campo tattico (<code>2003-2004</code> giornate <code>1ª–11ª</code>) e formato tabellare <code>titolari:</code> (<code>2003-2004</code> dalla <code>12ª</code> in poi fino al <code>2008-2009</code>). Estratti anche i cartellini gialli (<code>Amm.</code>) e rossi (<code>Esp.</code>) dai colori di sfondo delle celle voto in Excel.</td>
+          </tr>
+          <tr>
+            <td><strong>3. Competizioni &amp; Rose</strong></td>
+            <td class="team-col">Gestiti entrambi gli orientamenti della tabella F.P.-Cup (a colonne in <code>2001-2003</code>, a righe multi-blocco fino a 21 giornate in <code>2003-2009</code>) ed entrambi i formati del Mundialito (solo eliminazione diretta in <code>2001-2004</code>, fase a gironi + eliminazione diretta in <code>2004-2009</code>). Confrontate le rose finali (<code>Gioc.</code>) con le presenze nelle giornate per individuare giocatori ceduti (<code>CED.</code>) e acquistati (<code>ACQ.</code>).</td>
+          </tr>
+          <tr>
+            <td><strong>4. Adattamento a 2025/2026</strong></td>
+            <td class="team-col">Applicate tutte le convenzioni della stagione <code>2025-2026</code>: podio Campionato oro/argento/bronzo, grafici animati <code>race-card</code> in Campionato e F.P.-Cup, selettore giornate con iframe auto-ridimensionante, evidenziazione <code>best-day</code> + nota in F.P.-Cup, classi <code>cell-sv</code> e <code>player-out-name</code> nelle schede squadra e nessun evidenziazione per 2°/3° posto in Coppa/Mundialito.</td>
+          </tr>
+          <tr>
+            <td><strong>5. Verifica automatica</strong></td>
+            <td class="team-col">Verificati su tutti i <strong>382 file HTML</strong> generati il bilanciamento dei tag HTML, la validità di tutti i collegamenti interni (0 link rotti) e la coerenza delle classi CSS rispetto a <code>2025-2026</code>.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 class="section-title">🏆 2. Riepilogo Stagioni Generate</h2>
+    <div class="table-wrapper" style="margin-bottom:1.75rem;">
+      <table>
+        <thead>
+          <tr>
+            <th>Stagione</th>
+            <th>File HTML</th>
+            <th class="team-col">⚽ Campionato</th>
+            <th class="team-col">🏆 F.P.-Cup</th>
+            <th class="team-col">🌍 Mundialito</th>
+            <th>Link</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>2008 / 2009</strong> (XIV)</td>
+            <td>49</td>
+            <td class="team-col">S.S. Serenissimi</td>
+            <td class="team-col">S.S. Serenissimi (21g)</td>
+            <td class="team-col">S.S. Serenissimi (9g)</td>
+            <td><a href="stagioni/2008-2009/index.html" class="btn" style="padding:0.3rem 0.65rem; font-size:0.78rem;">Apri 08/09</a></td>
+          </tr>
+          <tr>
+            <td><strong>2007 / 2008</strong> (XIII)</td>
+            <td>48</td>
+            <td class="team-col">F.C. Azulgrana</td>
+            <td class="team-col">F.C. Azulgrana (21g)</td>
+            <td class="team-col">Non Lo So (8g)</td>
+            <td><a href="stagioni/2007-2008/index.html" class="btn" style="padding:0.3rem 0.65rem; font-size:0.78rem;">Apri 07/08</a></td>
+          </tr>
+          <tr>
+            <td><strong>2006 / 2007</strong> (XII)</td>
+            <td>50</td>
+            <td class="team-col">F.T. Merengues</td>
+            <td class="team-col">F.T. Merengues (20g)</td>
+            <td class="team-col">F.T. Merengues (10g)</td>
+            <td><a href="stagioni/2006-2007/index.html" class="btn" style="padding:0.3rem 0.65rem; font-size:0.78rem;">Apri 06/07</a></td>
+          </tr>
+          <tr>
+            <td><strong>2005 / 2006</strong> (XI)</td>
+            <td>49</td>
+            <td class="team-col">F.T. Merengues</td>
+            <td class="team-col">A.C. Tarheels (21g)</td>
+            <td class="team-col">F.C. Azulgrana (9g)</td>
+            <td><a href="stagioni/2005-2006/index.html" class="btn" style="padding:0.3rem 0.65rem; font-size:0.78rem;">Apri 05/06</a></td>
+          </tr>
+          <tr>
+            <td><strong>2004 / 2005</strong> (X)</td>
+            <td>50</td>
+            <td class="team-col">F.T. Merengues</td>
+            <td class="team-col">F.T. Merengues (22g)</td>
+            <td class="team-col">F.T. Merengues (10g)</td>
+            <td><a href="stagioni/2004-2005/index.html" class="btn" style="padding:0.3rem 0.65rem; font-size:0.78rem;">Apri 04/05</a></td>
+          </tr>
+          <tr>
+            <td><strong>2003 / 2004</strong> (IX)</td>
+            <td>45</td>
+            <td class="team-col">A.C. Lemonsoda</td>
+            <td class="team-col">A.C. Lemonsoda (20g)</td>
+            <td class="team-col">A.C. Tarheels (5g, KO)</td>
+            <td><a href="stagioni/2003-2004/index.html" class="btn" style="padding:0.3rem 0.65rem; font-size:0.78rem;">Apri 03/04</a></td>
+          </tr>
+          <tr>
+            <td><strong>2002 / 2003</strong> (VIII)</td>
+            <td>46</td>
+            <td class="team-col">F.T. Merengues</td>
+            <td class="team-col">F.C. Fuss (19g)</td>
+            <td class="team-col">A.C. Tarheels (6g, KO)</td>
+            <td><a href="stagioni/2002-2003/index.html" class="btn" style="padding:0.3rem 0.65rem; font-size:0.78rem;">Apri 02/03</a></td>
+          </tr>
+          <tr>
+            <td><strong>2001 / 2002</strong> (VII)</td>
+            <td>45</td>
+            <td class="team-col">F.T. Merengues</td>
+            <td class="team-col">F.C. Gotto (18g)</td>
+            <td class="team-col">F.T. Merengues (5g, KO)</td>
+            <td><a href="stagioni/2001-2002/index.html" class="btn" style="padding:0.3rem 0.65rem; font-size:0.78rem;">Apri 01/02</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 class="section-title">🔍 3. Differenze rispetto alla Stagione 2025/2026</h2>
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Ambito</th>
+            <th class="team-col">Differenza rilevata e motivazione</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Mundialito 2001–2004</strong></td>
+            <td class="team-col">Nelle stagioni <code>2001-2002</code>, <code>2002-2003</code> e <code>2003-2004</code> il Mundialito era disputato interamente a eliminazione diretta (Quarti A/R, Semifinali A/R, Finale), quindi nella pagina <code>mundialito.html</code> non sono presenti le tabelle dei gironi <code>A</code> e <code>B</code>.</td>
+          </tr>
+          <tr>
+            <td><strong>Campionato 2003/2004 (1ª–11ª)</strong></td>
+            <td class="team-col">I primi 11 file di giornata usavano un layout a campo tattico senza il nome della squadra ospite sopra il campo; nelle relative pagine giornata alcune formazioni ospite risultano quindi incomplete rispetto alle giornate <code>12ª–28ª</code>.</td>
+          </tr>
+          <tr>
+            <td><strong>Voti panchina e toggle</strong></td>
+            <td class="team-col">Nei file Excel manuali <code>2001–2009</code> non venivano registrati i voti dei panchinari non subentrati: nelle schede squadra <code>squadre/*.html</code> non sono quindi presenti le celle <code>cell-bench</code> né la checkbox <em>Mostra solo i voti da titolare/subentrato</em>.</td>
+          </tr>
+          <tr>
+            <td><strong>Dettaglio Assist e Altri</strong></td>
+            <td class="team-col">Nei file manuali non è presente la scomposizione testuale di <code>Assist</code>, <code>Rigori</code> e <code>Autogol</code>; nelle tabelle squadra le colonne <code>Ass</code> e <code>Altri</code> riportano <code>—</code> (mentre sono valorizzati <code>Pres.</code>, <code>MV</code>, <code>FM</code>, <code>Gol</code>, <code>GS</code> portieri, <code>Amm</code> ed <code>Esp</code>).</td>
+          </tr>
+          <tr>
+            <td><strong>Nomi squadra &amp; Badge</strong></td>
+            <td class="team-col">Presenti le squadre storiche <code>A.C. Tarheels</code> e <code>F.C. Fuss</code> (e dicitura <code>Non Lo So</code>); i badge di mercato sono etichettati <code>ACQ.</code> / <code>CED.</code> anziché <code>ACQ. FEB</code> / <code>CED. FEB</code>.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Fantaprica.it • Lega Fanta-Prica dal 1995/1996</p>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Finale - 10° Mundialito 2009/2010 - Fantaprica</title>
+  <link rel="stylesheet" href="../../../assets/style.css" />
+</head>
+<body class="subpage">
+
+<main class="main">
+    <div class="page-header">
+      <div>
+        <h1 class="season-title">🌍 Finale</h1>
+        <p>10° Mundialito 2009/2010 • 16/05</p>
+      </div>
+      <span class="card-tag">10° Mundialito</span>
+    </div>
+        <div>
+            <h2 class="section-title" style="margin-top:0;">Risultati Incontri</h2>
+            <div class="matches-stack">
+                    <div class="match-card">
+                        <div class="team home winner">F.C. Fuss</div>
+                        <div style="text-align:center;">
+                            <span class="group-pill">Finale</span>
+                            <div class="match-score">2 - 2</div>
+                            <div class="match-details">73.5 - 71.0</div>
+                        </div>
+                        <div class="team away">F.C. Gotto</div>
+                    </div>
+            </div>
+        </div>
+        <div class="matchup-container">
+            <h2 class="section-title">⚔️ Scontri Diretti e Formazioni Titolari</h2>
+            <p style="font-size: 0.9rem; color: #666; margin-bottom: 1.5rem;">Confronto diretto tra le squadre con voti e dettaglio di bonus/malus dei singoli giocatori:</p>
+            <div class="matchup-box">
+                <div class="matchup-header">
+                    <span>Finale • F.C. Fuss - F.C. Gotto</span>
+                    <span>2 - 2 (Tot. 73.5 - 71.0)</span>
+                </div>
+                <div class="matchup-grid">
+                    <div class="team-lineup-pane">
+                        <div class="pane-title"><span>F.C. Fuss</span> <span>Tot: 73.5</span></div>
+                        <div class="lineup-roles">
+                            <div class="role-group"><span class="role-tag">Por</span> <span class="player-chip malus">Amelia <span class="player-score">5.0</span> <span class="malus-tag">-1 Gol subito</span></span></div>
+                            <div class="role-group"><span class="role-tag">Dif</span> <span class="player-chip">Bovo <span class="player-score">6.0</span></span> <span class="player-chip">Chiellini <span class="player-score">5.5</span></span> <span class="player-chip">Silvestre <span class="player-score">6.5</span></span> <span class="player-chip">Zapata <span class="player-score">5.5</span></span></div>
+                            <div class="role-group"><span class="role-tag">Cen</span> <span class="player-chip">Biondini <span class="player-score">6.0</span></span> <span class="player-chip">Candreva <span class="player-score">6.0</span></span> <span class="player-chip">Mesto <span class="player-score">5.5</span></span></div>
+                            <div class="role-group"><span class="role-tag">Att</span> <span class="player-chip bonus">Di Natale <span class="player-score">10.0</span> <span class="bonus-tag">+3 Gol</span></span> <span class="player-chip bonus">Cavani <span class="player-score">12.5</span> <span class="bonus-tag">+6 Gol (2)</span></span> <span class="player-chip">Pepe <span class="player-score">5.0</span></span></div>
+                        </div>
+                    </div>
+                    <div class="team-lineup-pane">
+                        <div class="pane-title"><span>F.C. Gotto</span> <span>Tot: 71.0</span></div>
+                        <div class="lineup-roles">
+                            <div class="role-group"><span class="role-tag">Por</span> <span class="player-chip malus">Consigli <span class="player-score">5.0</span> <span class="malus-tag">-2 Gol subiti</span></span></div>
+                            <div class="role-group"><span class="role-tag">Dif</span> <span class="player-chip">Maicon <span class="player-score">5.5</span></span> <span class="player-chip">Zaccardo <span class="player-score">6.5</span></span> <span class="player-chip">Yepes <span class="player-score">6.0</span></span></div>
+                            <div class="role-group"><span class="role-tag">Cen</span> <span class="player-chip">Conti <span class="player-score">6.0</span></span> <span class="player-chip">Cambiasso <span class="player-score">7.0</span></span> <span class="player-chip">Pastore <span class="player-score">6.5</span></span> <span class="player-chip">Pizarro <span class="player-score">6.0</span></span></div>
+                            <div class="role-group"><span class="role-tag">Att</span> <span class="player-chip">Mascara <span class="player-score">6.5</span></span> <span class="player-chip">Zarate <span class="player-score">6.0</span></span> <span class="player-chip bonus">Maxi Lopez <span class="player-score">10.0</span> <span class="bonus-tag">+3 Gol</span></span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+  </main>
+
+<script>
+  (function () {
+    var lastH = 0;
+    function sendHeight() {
+      var main = document.querySelector("main.main");
+      var h = main ? main.scrollHeight + 48 : document.body.scrollHeight;
+      if (h > 100 && h !== lastH) {
+        lastH = h;
+        window.parent.postMessage({ type: "resize-day-frame", height: h }, "*");
+      }
+    }
+    window.addEventListener("load", sendHeight);
+    window.addEventListener("resize", sendHeight);
+    if ("ResizeObserver" in window) {
+      new ResizeObserver(sendHeight).observe(document.body);
+    }
+    setTimeout(sendHeight, 100);
+  })();
+</script>
+</body>
+</html>

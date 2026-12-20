@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A.C. Uga - Riepilogo Storico - Fantaprica</title>
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body style="display:block;">
+  <main class="main" style="margin-left:0; max-width:100%;">
+    <div class="page-header">
+      <div>
+        <h1 class="season-title">🛡️ A.C. Uga</h1>
+        <p>Storico risultati nelle stagioni disponibili (4 stagioni: 1995/1996 – 1998/1999) • Presidente: Gigi</p>
+      </div>
+      <span class="card-tag">Profilo Storico Squadra</span>
+    </div>
+
+    <div class="legend">
+      ℹ️ Riepilogo dei piazzamenti e delle statistiche della squadra nelle competizioni ufficiali per tutte le stagioni disputate in archivio (<strong>1995/1996 – 1998/1999</strong>).<br>Denominazioni storiche accorpate: <strong>A.C. Uga</strong> (1995/1996 – 1996/1997), <strong>A.C. Denti</strong> (1997/1998) e <strong>A.C. Tua</strong> (1998/1999).
+    </div>
+
+    <h2 class="section-title" style="margin-top:0;">🏆 Piazzamenti nelle Tre Competizioni</h2>
+    <div class="winners-grid" style="margin-bottom:1.75rem;">
+      <div class="winner-card champion-card">
+        <div>
+          <h3>⚽ Campionato</h3>
+          <div class="comp-place">1 🏆 · 0 🥈 · 0 🥉</div>
+          <div class="comp-meta">1° posto: 1 (97/98)</div>
+        </div>
+      </div>
+      <div class="winner-card">
+        <div>
+          <h3>🏆 F.P.-Cup</h3>
+          <div class="comp-place">0 🏆</div>
+          <div class="comp-meta">Nessuna vittoria</div>
+        </div>
+      </div>
+      <div class="winner-card">
+        <div>
+          <h3>🌍 Mundialito</h3>
+          <div class="comp-place">0 🏆</div>
+          <div class="comp-meta">Nessuna vittoria</div>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="section-title">📅 Piazzamenti per Stagione</h2>
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Stagione</th>
+            <th>⚽ Campionato</th>
+            <th>🏆 F.P.-Cup</th>
+            <th>🌍 Mundialito</th>
+            <th>Dettaglio</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>1998 / 1999</strong></td>
+            <td>5° (42 pt)</td>
+            <td style="color:#94a3b8;">&mdash;</td>
+            <td style="color:#94a3b8;">&mdash;</td>
+            <td><a href="../stagioni/1998-1999/squadre/tua.html" class="btn" style="padding:0.3rem 0.65rem; font-size:0.78rem;">Rosa 98/99</a></td>
+          </tr>
+          <tr>
+            <td><strong>1997 / 1998</strong></td>
+            <td class="place-gold">1° 🏆 (54 pt)</td>
+            <td style="color:#94a3b8;">&mdash;</td>
+            <td style="color:#94a3b8;">&mdash;</td>
+            <td><a href="../stagioni/1997-1998/squadre/denti.html" class="btn" style="padding:0.3rem 0.65rem; font-size:0.78rem;">Rosa 97/98</a></td>
+          </tr>
+          <tr>
+            <td><strong>1996 / 1997</strong></td>
+            <td>6° (35 pt)</td>
+            <td style="color:#94a3b8;">&mdash;</td>
+            <td style="color:#94a3b8;">&mdash;</td>
+            <td><a href="../stagioni/1996-1997/squadre/uga.html" class="btn" style="padding:0.3rem 0.65rem; font-size:0.78rem;">Rosa 96/97</a></td>
+          </tr>
+          <tr>
+            <td><strong>1995 / 1996</strong></td>
+            <td>4° (20 pt)</td>
+            <td style="color:#94a3b8;">&mdash;</td>
+            <td style="color:#94a3b8;">&mdash;</td>
+            <td><a href="../stagioni/1995-1996/squadre/uga.html" class="btn" style="padding:0.3rem 0.65rem; font-size:0.78rem;">Rosa 95/96</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 class="section-title">📋 Statistiche Storiche Giocatori</h2>
+    <div class="legend">
+      ℹ️ Per le stagioni disputate dalla squadra (1995/1996 – 1998/1999) sono disponibili le rose di fine stagione nelle singole pagine di dettaglio, ma non i voti e le presenze individuali giornata per giornata.
+    </div>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Fantaprica.it • Lega Fanta-Prica dal 1995/1996</p>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll("#role-filters .pill-btn");
+      const rows = document.querySelectorAll("#votes-table tbody tr");
+      buttons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          buttons.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          const role = btn.dataset.role;
+          rows.forEach((tr) => {
+            tr.style.display = (role === "ALL" || tr.dataset.role === role) ? "" : "none";
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

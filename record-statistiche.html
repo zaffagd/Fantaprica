@@ -5,19 +5,553 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Record &amp; Statistiche - Fantaprica</title>
   <link rel="stylesheet" href="assets/style.css" />
+  <style>
+    .records-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+    .records-grid .table-wrapper {
+      margin-bottom: 0;
+    }
+    .sub-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin: 0 0 0.6rem 0;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+  </style>
 </head>
 <body style="display:block;">
   <main class="main" style="margin-left:0; max-width:100%;">
     <div class="page-header">
       <div>
-        <h1 class="season-title">📊 Record &amp; Statistiche</h1>
-        <p>Primati storici e statistiche complessive della Lega Fanta-Prica</p>
+        <h1 class="season-title">📊 Record &amp; Statistiche Storiche</h1>
+        <p>Medagliere, primati di squadra e statistiche individuali della Lega Fanta-Prica (1995/1996 – 2025/2026)</p>
       </div>
-      <span class="card-tag">In preparazione</span>
+      <span class="card-tag">31 Stagioni • Archivio Completo</span>
     </div>
 
-    <div class="legend">
-      ℹ️ Sezione pronta per raccogliere i record storici (miglior punteggio di giornata, record punti in campionato, serie di vittorie, marcatori storici) man mano che verranno importate tutte le stagioni.
+    <!-- SEZIONE 1 -->
+    <h2 class="section-title" style="margin-top:0;">🏆 1. Medagliere All-Time (1995/96 – 2025/26)</h2>
+    <div class="table-wrapper" style="margin-bottom:1.75rem;">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th class="team-col">Squadra</th>
+            <th title="Stagioni disputate">Stag.</th>
+            <th title="Trofei totali vinti">Tot. 🏆</th>
+            <th>⚽ Camp.</th>
+            <th>🏆 Cup</th>
+            <th>🌍 Mun.</th>
+            <th title="Campionato + F.P.-Cup + Mundialito nella stessa stagione">Triplete</th>
+            <th title="Due competizioni vinte nella stessa stagione">Double</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td class="team-col"><a href="squadre/merengues.html" style="color:inherit; font-weight:700; text-decoration:none;">F.T. Merengues</a></td>
+            <td>31</td>
+            <td class="place-gold"><strong>29</strong></td>
+            <td><strong>14</strong></td>
+            <td><strong>8</strong></td>
+            <td><strong>7</strong></td>
+            <td>3</td>
+            <td>4</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td class="team-col"><a href="squadre/lemonsoda.html" style="color:inherit; font-weight:700; text-decoration:none;">A.C. Lemonsoda</a></td>
+            <td>31</td>
+            <td class="place-gold"><strong>12</strong></td>
+            <td><strong>4</strong></td>
+            <td><strong>5</strong></td>
+            <td><strong>3</strong></td>
+            <td><span style="color:#94a3b8;">&mdash;</span></td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td class="team-col"><a href="squadre/azulgrana.html" style="color:inherit; font-weight:700; text-decoration:none;">F.C. Azulgrana</a></td>
+            <td>31</td>
+            <td class="place-gold"><strong>10</strong></td>
+            <td><strong>4</strong></td>
+            <td><strong>2</strong></td>
+            <td><strong>4</strong></td>
+            <td>1</td>
+            <td>1</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td class="team-col"><a href="squadre/serenissimi.html" style="color:inherit; font-weight:700; text-decoration:none;">S.S. Serenissimi</a></td>
+            <td>28</td>
+            <td class="place-gold"><strong>9</strong></td>
+            <td><strong>5</strong></td>
+            <td><strong>2</strong></td>
+            <td><strong>2</strong></td>
+            <td>1</td>
+            <td>1</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td class="team-col"><a href="squadre/gotto.html" style="color:inherit; font-weight:700; text-decoration:none;">F.C. Gotto</a></td>
+            <td>31</td>
+            <td class="place-gold"><strong>8</strong></td>
+            <td><strong>1</strong></td>
+            <td><strong>4</strong></td>
+            <td><strong>3</strong></td>
+            <td>1</td>
+            <td>1</td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td class="team-col"><a href="squadre/fuss.html" style="color:inherit; font-weight:700; text-decoration:none;">F.C. Fuss</a></td>
+            <td>21</td>
+            <td class="place-gold"><strong>6</strong></td>
+            <td><strong>2</strong></td>
+            <td><strong>2</strong></td>
+            <td><strong>2</strong></td>
+            <td><span style="color:#94a3b8;">&mdash;</span></td>
+            <td>1</td>
+          </tr>
+          <tr>
+            <td>7</td>
+            <td class="team-col"><a href="squadre/tarheels.html" style="color:inherit; font-weight:700; text-decoration:none;">A.C. Tarheels</a></td>
+            <td>12</td>
+            <td class="place-gold"><strong>4</strong></td>
+            <td><strong>0</strong></td>
+            <td><strong>2</strong></td>
+            <td><strong>2</strong></td>
+            <td><span style="color:#94a3b8;">&mdash;</span></td>
+            <td><span style="color:#94a3b8;">&mdash;</span></td>
+          </tr>
+          <tr>
+            <td>8</td>
+            <td class="team-col"><a href="squadre/equinox.html" style="color:inherit; font-weight:700; text-decoration:none;">A.C. Equinox</a></td>
+            <td>15</td>
+            <td class="place-gold"><strong>3</strong></td>
+            <td><strong>0</strong></td>
+            <td><strong>1</strong></td>
+            <td><strong>2</strong></td>
+            <td><span style="color:#94a3b8;">&mdash;</span></td>
+            <td>1</td>
+          </tr>
+          <tr>
+            <td>9</td>
+            <td class="team-col"><a href="squadre/uga.html" style="color:inherit; font-weight:700; text-decoration:none;">A.C. Uga</a></td>
+            <td>4</td>
+            <td class="place-gold"><strong>1</strong></td>
+            <td><strong>1</strong></td>
+            <td><strong>0</strong></td>
+            <td><strong>0</strong></td>
+            <td><span style="color:#94a3b8;">&mdash;</span></td>
+            <td><span style="color:#94a3b8;">&mdash;</span></td>
+          </tr>
+          <tr>
+            <td>10</td>
+            <td class="team-col"><a href="squadre/borgorosso.html" style="color:inherit; font-weight:700; text-decoration:none;">F.C. Borgorosso</a></td>
+            <td>10</td>
+            <td class="place-gold"><strong>1</strong></td>
+            <td><strong>0</strong></td>
+            <td><strong>1</strong></td>
+            <td><strong>0</strong></td>
+            <td><span style="color:#94a3b8;">&mdash;</span></td>
+            <td><span style="color:#94a3b8;">&mdash;</span></td>
+          </tr>
+          <tr>
+            <td>11</td>
+            <td class="team-col"><a href="squadre/nonloso.html" style="color:inherit; font-weight:700; text-decoration:none;">Nonloso</a></td>
+            <td>30</td>
+            <td class="place-gold"><strong>1</strong></td>
+            <td><strong>0</strong></td>
+            <td><strong>0</strong></td>
+            <td><strong>1</strong></td>
+            <td><span style="color:#94a3b8;">&mdash;</span></td>
+            <td><span style="color:#94a3b8;">&mdash;</span></td>
+          </tr>
+          <tr>
+            <td>12</td>
+            <td class="team-col"><a href="squadre/ironxii.html" style="color:inherit; font-weight:700; text-decoration:none;">Iron X II</a></td>
+            <td>4</td>
+            <td class="place-gold"><strong>0</strong></td>
+            <td><strong>0</strong></td>
+            <td><strong>0</strong></td>
+            <td><strong>0</strong></td>
+            <td><span style="color:#94a3b8;">&mdash;</span></td>
+            <td><span style="color:#94a3b8;">&mdash;</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- SEZIONE 2 -->
+    <h2 class="section-title">⚡ 2. Record di Squadra</h2>
+
+    <h3 class="sub-title">📈 Stagione dei Record (Campionato)</h3>
+    <div class="winners-grid">
+            <div class="winner-card champion-card">
+        <div>
+          <h3>Record Punti (28 giornate)</h3>
+          <div class="winner-name" style="font-size:1.3rem;">66 pt</div>
+          <div class="winner-meta"><strong>F.T. Merengues</strong> (2006/2007)<br>21V 3N 4P • Media 2,36 pt/g</div>
+        </div>
+      </div>
+            <div class="winner-card champion-card">
+        <div>
+          <h3>Miglior Media Punti / Partita</h3>
+          <div class="winner-name" style="font-size:1.3rem;">2,43 pt/g</div>
+          <div class="winner-meta"><strong>F.T. Merengues</strong> (1995/1996)<br>34 pt in 14 giornate</div>
+        </div>
+      </div>
+            <div class="winner-card">
+        <div>
+          <h3>Peggior Stagione (28 giornate)</h3>
+          <div class="winner-name" style="font-size:1.3rem;">12 pt</div>
+          <div class="winner-meta"><strong>A.C. Lemonsoda</strong> (2008/2009)<br>2V 6N 20P • DR -44</div>
+        </div>
+      </div>
+            <div class="winner-card">
+        <div>
+          <h3>Miglior Attacco (28 giornate)</h3>
+          <div class="winner-name" style="font-size:1.3rem;">76 gol</div>
+          <div class="winner-meta"><strong>F.T. Merengues</strong> (2020/2021)<br>Differenza reti: +25</div>
+        </div>
+      </div>
+            <div class="winner-card">
+        <div>
+          <h3>Miglior Difesa (28 giornate)</h3>
+          <div class="winner-name" style="font-size:1.3rem;">25 gol subiti</div>
+          <div class="winner-meta"><strong>F.C. Fuss</strong> (2011/2012)<br>Media 0,89 gol/partita</div>
+        </div>
+      </div>
+            <div class="winner-card">
+        <div>
+          <h3>Migliore &amp; Peggiore Differenza Reti</h3>
+          <div class="winner-name" style="font-size:1.3rem;">+43 / -44</div>
+          <div class="winner-meta">Top: <strong>F.C. Fuss</strong> (2011/2012)<br>Flop: <strong>A.C. Lemonsoda</strong> (2008/2009)</div>
+        </div>
+      </div>
+            <div class="winner-card">
+        <div>
+          <h3>Scudetto più Dominato</h3>
+          <div class="winner-name" style="font-size:1.3rem;">+21 pt</div>
+          <div class="winner-meta"><strong>F.C. Fuss</strong> su S.S. Serenissimi<br>(2011/2012: 64 vs 43 pt)</div>
+        </div>
+      </div>
+            <div class="winner-card">
+        <div>
+          <h3>Scudetti più Combattuti</h3>
+          <div class="winner-name" style="font-size:1.3rem;">+0 pt</div>
+          <div class="winner-meta">2023/2024: <strong>F.T. Merengues</strong> su S.S. Serenissimi (48 - 48 pt)</div>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="sub-title">🏆 Record F.P.-Cup (Media per giornata • 1999/00 – 2025/26)</h3>
+    <div class="winners-grid">
+            <div class="winner-card champion-card">
+        <div>
+          <h3>Miglior Media in F.P.-Cup</h3>
+          <div class="winner-name" style="font-size:1.3rem;">71,34 pt/g</div>
+          <div class="winner-meta"><strong>F.T. Merengues</strong> (2020/2021)<br>1783,5 pt in 25 giornate</div>
+        </div>
+      </div>
+            <div class="winner-card">
+        <div>
+          <h3>Peggior Media in F.P.-Cup</h3>
+          <div class="winner-name" style="font-size:1.3rem;">47,85 pt/g</div>
+          <div class="winner-meta"><strong>A.C. Tarheels</strong> (2004/2005)<br>1100,5 pt in 23 giornate</div>
+        </div>
+      </div>
+            <div class="winner-card">
+        <div>
+          <h3>Vittoria più Netta</h3>
+          <div class="winner-name" style="font-size:1.3rem;">+3,20 pt/g</div>
+          <div class="winner-meta"><strong>F.C. Gotto</strong> su F.T. Merengues (2018/2019)<br>+64,0 pt totali su 20 giornate</div>
+        </div>
+      </div>
+            <div class="winner-card">
+        <div>
+          <h3>Vittoria più Risicata</h3>
+          <div class="winner-name" style="font-size:1.3rem;">+0,11 pt/g</div>
+          <div class="winner-meta"><strong>A.C. Tarheels</strong> su A.C. Lemonsoda (2000/2001)<br>Appena +2,5 pt su 23 giornate</div>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="sub-title">💥 Partita Singola &amp; Strisce Storiche (2000/01 – 2025/26)</h3>
+    <div class="winners-grid">
+            <div class="winner-card champion-card">
+        <div>
+          <h3>Punteggio Singolo più Alto</h3>
+          <div class="winner-name" style="font-size:1.3rem;">97,0 pt</div>
+          <div class="winner-meta"><strong>F.T. Merengues</strong> 97,0 (2002/2003 G12, vs S.S. Serenissimi 8-1)<br><strong>Nonloso</strong> 97,0 (2023/2024 G1, vs A.C. Lemonsoda 8-2)<br><strong>F.C. Fuss</strong> 95,5 (2002/2003 G8, vs F.C. Gotto 8-1)</div>
+        </div>
+      </div>
+            <div class="winner-card">
+        <div>
+          <h3>Vittoria più Larga</h3>
+          <div class="winner-name" style="font-size:1.3rem;">+7 gol</div>
+          <div class="winner-meta"><strong>S.S. Serenissimi</strong> - A.C. Lemonsoda <strong>7-0</strong> (2007/2008 G27, 93.5-61.5)<br><strong>F.C. Azulgrana</strong> - F.C. Borgorosso <strong>7-0</strong> (2017/2018 G2, 94.0-65.0)<br><strong>F.T. Merengues</strong> - S.S. Serenissimi <strong>8-1</strong> (2002/2003 G12, 97.0-68.5)</div>
+        </div>
+      </div>
+            <div class="winner-card">
+        <div>
+          <h3>Sconfitta più Beffarda</h3>
+          <div class="winner-name" style="font-size:1.3rem;">85,5 pt KO</div>
+          <div class="winner-meta"><strong>F.C. Gotto</strong> 85,5 vs F.C. Fuss (5-6, 85.5-89.0, 2008/2009 G12)<br><strong>A.C. Equinox</strong> 82,0 vs F.C. Azulgrana (4-5, 82.0-82.5, 2015/2016 G3)<br><strong>Nonloso</strong> 82,0 vs F.C. Azulgrana (4-5, 82.0-83.0, 2022/2023 G24)</div>
+        </div>
+      </div>
+    </div>
+    <div class="winners-grid">
+            <div class="winner-card champion-card">
+        <div>
+          <h3>Vittorie Consecutive</h3>
+          <div class="winner-name" style="font-size:1.3rem;">15 gare</div>
+          <div class="winner-meta"><strong>F.T. Merengues</strong><br>2005/2006 G23 &rarr; 2006/2007 G9</div>
+        </div>
+      </div>
+            <div class="winner-card">
+        <div>
+          <h3>Imbattibilità Consecutiva</h3>
+          <div class="winner-name" style="font-size:1.3rem;">19 gare</div>
+          <div class="winner-meta"><strong>A.C. Lemonsoda</strong><br>2002/2003 G21 &rarr; 2003/2004 G11</div>
+        </div>
+      </div>
+            <div class="winner-card">
+        <div>
+          <h3>Digiuno di Vittorie</h3>
+          <div class="winner-name" style="font-size:1.3rem;">19 gare</div>
+          <div class="winner-meta"><strong>F.C. Fuss</strong><br>2015/2016 G1 &rarr; 2015/2016 G19</div>
+        </div>
+      </div>
+            <div class="winner-card">
+        <div>
+          <h3>Sconfitte Consecutive</h3>
+          <div class="winner-name" style="font-size:1.3rem;">8 gare</div>
+          <div class="winner-meta"><strong>A.C. Tarheels</strong><br>2004/2005 G18 &rarr; 2004/2005 G25</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SEZIONE 3 -->
+    <h2 class="section-title">🌟 3. Leggende &amp; Statistiche Giocatori (2000/01 – 2025/26)</h2>
+    <div class="records-grid">
+      <div class="table-wrapper">
+        <table>
+          <thead><tr><th colspan="5" style="text-align:left;">👕 Top 10 Presenze All-Time</th></tr>
+          <tr><th>#</th><th class="team-col">Giocatore</th><th>Stag.</th><th>Pres.</th><th>FM</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td class="team-col"><strong>Buffon</strong> <span class="role-tag">POR</span></td><td>16</td><td>404</td><td><strong>5,52</strong></td></tr>
+<tr><td>2</td><td class="team-col"><strong>Handanovic</strong> <span class="role-tag">POR</span></td><td>14</td><td>345</td><td><strong>5,28</strong></td></tr>
+<tr><td>3</td><td class="team-col"><strong>Quagliarella</strong> <span class="role-tag">ATT</span></td><td>13</td><td>295</td><td><strong>7,01</strong></td></tr>
+<tr><td>4</td><td class="team-col"><strong>De Rossi</strong> <span class="role-tag">CEN</span></td><td>13</td><td>292</td><td><strong>6,27</strong></td></tr>
+<tr><td>5</td><td class="team-col"><strong>Candreva</strong> <span class="role-tag">CEN</span></td><td>12</td><td>273</td><td><strong>6,67</strong></td></tr>
+<tr><td>6</td><td class="team-col"><strong>Pirlo</strong> <span class="role-tag">CEN</span></td><td>12</td><td>268</td><td><strong>6,31</strong></td></tr>
+<tr><td>7</td><td class="team-col"><strong>Barella</strong> <span class="role-tag">CEN</span></td><td>9</td><td>266</td><td><strong>6,53</strong></td></tr>
+<tr><td>8</td><td class="team-col"><strong>Hamsik</strong> <span class="role-tag">CEN</span></td><td>8</td><td>265</td><td><strong>6,62</strong></td></tr>
+<tr><td>9</td><td class="team-col"><strong>Immobile</strong> <span class="role-tag">ATT</span></td><td>11</td><td>260</td><td><strong>8,09</strong></td></tr>
+<tr><td>10</td><td class="team-col"><strong>Gilardino</strong> <span class="role-tag">ATT</span></td><td>13</td><td>257</td><td><strong>7,48</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead><tr><th colspan="5" style="text-align:left;">⚽ Top 10 Marcatori All-Time</th></tr>
+          <tr><th>#</th><th class="team-col">Giocatore</th><th>Stag.</th><th>Pres.</th><th>Gol</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td class="team-col"><strong>Immobile</strong> <span class="role-tag">ATT</span></td><td>11</td><td>260</td><td><strong>169</strong></td></tr>
+<tr><td>2</td><td class="team-col"><strong>Totti</strong> <span class="role-tag">ATT</span></td><td>10</td><td>235</td><td><strong>123</strong></td></tr>
+<tr><td>3</td><td class="team-col"><strong>Toni</strong> <span class="role-tag">ATT</span></td><td>10</td><td>234</td><td><strong>120</strong></td></tr>
+<tr><td>4</td><td class="team-col"><strong>Gilardino</strong> <span class="role-tag">ATT</span></td><td>13</td><td>257</td><td><strong>112</strong></td></tr>
+<tr><td>5</td><td class="team-col"><strong>Higuain</strong> <span class="role-tag">ATT</span></td><td>6</td><td>184</td><td><strong>104</strong></td></tr>
+<tr><td>6</td><td class="team-col"><strong>Di Natale</strong> <span class="role-tag">ATT</span></td><td>10</td><td>243</td><td><strong>102</strong></td></tr>
+<tr><td>7</td><td class="team-col"><strong>Martinez L.</strong> <span class="role-tag">ATT</span></td><td>8</td><td>207</td><td><strong>102</strong></td></tr>
+<tr><td>8</td><td class="team-col"><strong>Ibrahimovic</strong> <span class="role-tag">ATT</span></td><td>9</td><td>190</td><td><strong>102</strong></td></tr>
+<tr><td>9</td><td class="team-col"><strong>Quagliarella</strong> <span class="role-tag">ATT</span></td><td>13</td><td>295</td><td><strong>101</strong></td></tr>
+<tr><td>10</td><td class="team-col"><strong>Shevchenko</strong> <span class="role-tag">ATT</span></td><td>7</td><td>189</td><td><strong>95</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead><tr><th colspan="5" style="text-align:left;">🎯 Top 10 Assistman All-Time</th></tr>
+          <tr><th>#</th><th class="team-col">Giocatore</th><th>Stag.</th><th>Pres.</th><th>Ass</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td class="team-col"><strong>Candreva</strong> <span class="role-tag">CEN</span></td><td>12</td><td>273</td><td><strong>56</strong></td></tr>
+<tr><td>2</td><td class="team-col"><strong>Dybala</strong> <span class="role-tag">ATT</span></td><td>12</td><td>248</td><td><strong>49</strong></td></tr>
+<tr><td>3</td><td class="team-col"><strong>Calhanoglu</strong> <span class="role-tag">CEN</span></td><td>9</td><td>227</td><td><strong>48</strong></td></tr>
+<tr><td>4</td><td class="team-col"><strong>Barella</strong> <span class="role-tag">CEN</span></td><td>9</td><td>266</td><td><strong>34</strong></td></tr>
+<tr><td>5</td><td class="team-col"><strong>Berardi</strong> <span class="role-tag">ATT</span></td><td>12</td><td>183</td><td><strong>34</strong></td></tr>
+<tr><td>6</td><td class="team-col"><strong>Immobile</strong> <span class="role-tag">ATT</span></td><td>11</td><td>260</td><td><strong>32</strong></td></tr>
+<tr><td>7</td><td class="team-col"><strong>Mkhitaryan</strong> <span class="role-tag">CEN</span></td><td>7</td><td>148</td><td><strong>32</strong></td></tr>
+<tr><td>8</td><td class="team-col"><strong>Dzeko</strong> <span class="role-tag">ATT</span></td><td>8</td><td>216</td><td><strong>28</strong></td></tr>
+<tr><td>9</td><td class="team-col"><strong>Dimarco</strong> <span class="role-tag">DIF</span></td><td>5</td><td>99</td><td><strong>28</strong></td></tr>
+<tr><td>10</td><td class="team-col"><strong>Callejon</strong> <span class="role-tag">ATT</span></td><td>6</td><td>160</td><td><strong>27</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead><tr><th colspan="5" style="text-align:left;">⭐ Top 10 Fantamedia Carriera (&ge; 50 pres.)</th></tr>
+          <tr><th>#</th><th class="team-col">Giocatore</th><th>Stag.</th><th>Pres.</th><th>FM</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td class="team-col"><strong>Ronaldo C.</strong> <span class="role-tag">ATT</span></td><td>2</td><td>59</td><td><strong>8,83</strong></td></tr>
+<tr><td>2</td><td class="team-col"><strong>Ronaldo</strong> <span class="role-tag">ATT</span></td><td>5</td><td>57</td><td><strong>8,70</strong></td></tr>
+<tr><td>3</td><td class="team-col"><strong>Ibrahimovic Z.</strong> <span class="role-tag">ATT</span></td><td>2</td><td>56</td><td><strong>8,57</strong></td></tr>
+<tr><td>4</td><td class="team-col"><strong>Di Natale A.</strong> <span class="role-tag">ATT</span></td><td>3</td><td>90</td><td><strong>8,54</strong></td></tr>
+<tr><td>5</td><td class="team-col"><strong>Cavani E.</strong> <span class="role-tag">ATT</span></td><td>3</td><td>92</td><td><strong>8,33</strong></td></tr>
+<tr><td>6</td><td class="team-col"><strong>Tevez</strong> <span class="role-tag">ATT</span></td><td>2</td><td>56</td><td><strong>8,30</strong></td></tr>
+<tr><td>7</td><td class="team-col"><strong>Vieri</strong> <span class="role-tag">ATT</span></td><td>9</td><td>138</td><td><strong>8,28</strong></td></tr>
+<tr><td>8</td><td class="team-col"><strong>Milito</strong> <span class="role-tag">ATT</span></td><td>3</td><td>69</td><td><strong>8,23</strong></td></tr>
+<tr><td>9</td><td class="team-col"><strong>Scamacca</strong> <span class="role-tag">ATT</span></td><td>3</td><td>58</td><td><strong>8,21</strong></td></tr>
+<tr><td>10</td><td class="team-col"><strong>Immobile</strong> <span class="role-tag">ATT</span></td><td>11</td><td>260</td><td><strong>8,09</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="records-grid">
+      <div class="table-wrapper">
+        <table>
+          <thead><tr><th colspan="4" style="text-align:left;">🚩 Bandiere (più presenze nello stesso club)</th></tr>
+          <tr><th>#</th><th class="team-col">Giocatore</th><th class="team-col">Squadra</th><th>Pres. (St.)</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td class="team-col"><strong>Barella</strong> <span class="role-tag">CEN</span></td><td class="team-col">F.T. Merengues</td><td><strong>211</strong> (7)</td></tr>
+<tr><td>2</td><td class="team-col"><strong>Nedved</strong> <span class="role-tag">CEN</span></td><td class="team-col">F.C. Fuss</td><td><strong>204</strong> (7)</td></tr>
+<tr><td>3</td><td class="team-col"><strong>De Vrij</strong> <span class="role-tag">DIF</span></td><td class="team-col">F.T. Merengues</td><td><strong>171</strong> (8)</td></tr>
+<tr><td>4</td><td class="team-col"><strong>Chiellini</strong> <span class="role-tag">DIF</span></td><td class="team-col">F.C. Fuss</td><td><strong>164</strong> (6)</td></tr>
+<tr><td>5</td><td class="team-col"><strong>Buffon</strong> <span class="role-tag">POR</span></td><td class="team-col">S.S. Serenissimi</td><td><strong>161</strong> (6)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead><tr><th colspan="4" style="text-align:left;">🧳 Giramondo (più squadre diverse)</th></tr>
+          <tr><th>#</th><th class="team-col">Giocatore</th><th>Squadre</th><th>Pres.</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td class="team-col"><strong>Cannavaro P.</strong> <span class="role-tag">DIF</span></td><td><strong>8</strong></td><td>162</td></tr>
+<tr><td>2</td><td class="team-col"><strong>Perin</strong> <span class="role-tag">POR</span></td><td><strong>8</strong></td><td>73</td></tr>
+<tr><td>3</td><td class="team-col"><strong>Buffon</strong> <span class="role-tag">POR</span></td><td><strong>7</strong></td><td>404</td></tr>
+<tr><td>4</td><td class="team-col"><strong>Handanovic</strong> <span class="role-tag">POR</span></td><td><strong>7</strong></td><td>345</td></tr>
+<tr><td>5</td><td class="team-col"><strong>Gilardino</strong> <span class="role-tag">ATT</span></td><td><strong>7</strong></td><td>257</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead><tr><th colspan="4" style="text-align:left;">🧤 Portieri: Rigori Parati &amp; Top FM (&ge; 40 pres.)</th></tr>
+          <tr><th>#</th><th class="team-col">Portiere</th><th>Pres.</th><th>RP / FM</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td class="team-col"><strong>Handanovic</strong></td><td>345</td><td class="stat-bonus"><strong>+10 RP</strong></td></tr>
+<tr><td>2</td><td class="team-col"><strong>Szczesny</strong></td><td>237</td><td class="stat-bonus"><strong>+10 RP</strong></td></tr>
+<tr><td>3</td><td class="team-col"><strong>Donnarumma</strong></td><td>170</td><td class="stat-bonus"><strong>+9 RP</strong></td></tr>
+<tr><td>4</td><td class="team-col"><strong>Buffon</strong></td><td>404</td><td class="stat-bonus"><strong>+6 RP</strong></td></tr>
+<tr><td>5</td><td class="team-col"><strong>Meret</strong></td><td>105</td><td class="stat-bonus"><strong>+6 RP</strong></td></tr>
+            <tr><td>1</td><td class="team-col"><strong>Svilar</strong></td><td>59</td><td><strong>FM 5,83</strong></td></tr>
+<tr><td>2</td><td class="team-col"><strong>Buffon G.</strong></td><td>69</td><td><strong>FM 5,72</strong></td></tr>
+<tr><td>3</td><td class="team-col"><strong>Carnesecchi</strong></td><td>71</td><td><strong>FM 5,69</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="records-grid">
+      <div class="table-wrapper">
+        <table>
+          <thead><tr><th colspan="5" style="text-align:left;">🔥 Record Gol in una Stagione</th></tr>
+          <tr><th>#</th><th class="team-col">Giocatore</th><th class="team-col">Squadra</th><th>Stag.</th><th>Gol</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td class="team-col"><strong>Immobile</strong></td><td class="team-col">F.C. Azulgrana</td><td>2019/2020</td><td class="stat-bonus"><strong>33</strong></td></tr>
+<tr><td>2</td><td class="team-col"><strong>Higuain</strong></td><td class="team-col">F.C. Azulgrana</td><td>2015/2016</td><td class="stat-bonus"><strong>32</strong></td></tr>
+<tr><td>3</td><td class="team-col"><strong>Ronaldo C.</strong></td><td class="team-col">S.S. Serenissimi</td><td>2019/2020</td><td class="stat-bonus"><strong>29</strong></td></tr>
+<tr><td>4</td><td class="team-col"><strong>Di Natale A.</strong></td><td class="team-col">A.C. Lemonsoda</td><td>2010/2011</td><td class="stat-bonus"><strong>28</strong></td></tr>
+<tr><td>5</td><td class="team-col"><strong>Immobile</strong></td><td class="team-col">A.C. Equinox</td><td>2017/2018</td><td class="stat-bonus"><strong>28</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead><tr><th colspan="5" style="text-align:left;">🚀 Top Fantamedia Stagionale (&ge; 15 pres.)</th></tr>
+          <tr><th>#</th><th class="team-col">Giocatore</th><th class="team-col">Squadra</th><th>Stag. (Pr.)</th><th>FM</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td class="team-col"><strong>Higuain</strong></td><td class="team-col">F.C. Azulgrana</td><td>2015/2016 (33)</td><td class="stat-bonus"><strong>9,89</strong></td></tr>
+<tr><td>2</td><td class="team-col"><strong>Immobile</strong></td><td class="team-col">F.C. Azulgrana</td><td>2019/2020 (32)</td><td class="stat-bonus"><strong>9,53</strong></td></tr>
+<tr><td>3</td><td class="team-col"><strong>Immobile</strong></td><td class="team-col">A.C. Equinox</td><td>2017/2018 (29)</td><td class="stat-bonus"><strong>9,47</strong></td></tr>
+<tr><td>4</td><td class="team-col"><strong>Vieri</strong></td><td class="team-col">F.T. Merengues</td><td>2002/2003 (15)</td><td class="stat-bonus"><strong>9,27</strong></td></tr>
+<tr><td>5</td><td class="team-col"><strong>Ronaldo C.</strong></td><td class="team-col">S.S. Serenissimi</td><td>2019/2020 (31)</td><td class="stat-bonus"><strong>9,21</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- SEZIONE 4 -->
+    <h2 class="section-title">😅 4. Curiosità &amp; Premi Speciali (2000/01 – 2025/26)</h2>
+    <div class="winners-grid">
+            <div class="winner-card">
+        <div>
+          <h3>🟨 Più Ammonizioni</h3>
+          <div class="winner-name" style="font-size:1.3rem;">69 amm.</div>
+          <div class="winner-meta"><strong>De Rossi</strong>: 69 (292 pr.)<br><strong>Doni</strong>: 67 (194 pr.)<br><strong>Barella</strong>: 58 (266 pr.)<br><small>Singola stag.: Barella (13, 2017/2018)</small></div>
+        </div>
+      </div>
+            <div class="winner-card">
+        <div>
+          <h3>🟥 Più Espulsioni</h3>
+          <div class="winner-name" style="font-size:1.3rem;">8 esp.</div>
+          <div class="winner-meta"><strong>Muntari</strong>: 8 (89 pr.)<br><strong>D&#x27;Anna</strong>: 7 (102 pr.)<br><strong>Koulibaly</strong>: 6 (185 pr.)<br><small>Singola stag.: Simplicio (3, 2006/2007)</small></div>
+        </div>
+      </div>
+            <div class="winner-card">
+        <div>
+          <h3>🤦 Autogol &amp; Rigori Sbagliati</h3>
+          <div class="winner-name" style="font-size:1.3rem;">3 Aut / 8 RS</div>
+          <div class="winner-meta"><strong>Autogol:</strong> Handanovic (3), Skriniar (3), Chiellini (2)<br><strong>Rig. sbagliati:</strong> Immobile (8), Quagliarella (5), Martinez L. (5)</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="records-grid">
+      <div class="table-wrapper">
+        <table>
+          <thead><tr><th colspan="4" style="text-align:left;">👻 I "Fantasmi" (più stagioni con 0 presenze)</th></tr>
+          <tr><th>#</th><th class="team-col">Giocatore</th><th>Stagioni</th><th>Pres.</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td class="team-col"><strong>Pinsoglio</strong> <span class="role-tag">POR</span></td><td><strong>3</strong></td><td class="stat-zero">0</td></tr>
+<tr><td>2</td><td class="team-col"><strong>Scuffet</strong> <span class="role-tag">POR</span></td><td><strong>3</strong></td><td class="stat-zero">0</td></tr>
+<tr><td>3</td><td class="team-col"><strong>Ferron</strong> <span class="role-tag">POR</span></td><td><strong>2</strong></td><td class="stat-zero">0</td></tr>
+<tr><td>4</td><td class="team-col"><strong>Lopez C.</strong> <span class="role-tag">ATT</span></td><td><strong>2</strong></td><td class="stat-zero">0</td></tr>
+<tr><td>5</td><td class="team-col"><strong>Radu I.</strong> <span class="role-tag">POR</span></td><td><strong>2</strong></td><td class="stat-zero">0</td></tr>
+<tr><td>6</td><td class="team-col"><strong>Rossi G.</strong> <span class="role-tag">POR</span></td><td><strong>2</strong></td><td class="stat-zero">0</td></tr>
+<tr><td>7</td><td class="team-col"><strong>Rossi S.</strong> <span class="role-tag">POR</span></td><td><strong>2</strong></td><td class="stat-zero">0</td></tr>
+<tr><td>8</td><td class="team-col"><strong>Vivas</strong> <span class="role-tag">DIF</span></td><td><strong>2</strong></td><td class="stat-zero">0</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead><tr><th colspan="4" style="text-align:left;">🍀 I "Talismani" (% vittorie quando schierato, &ge; 30 gare)</th></tr>
+          <tr><th>#</th><th class="team-col">Giocatore</th><th>V / Gare</th><th>% Vitt.</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td class="team-col"><strong>Parisi</strong> <span class="role-tag">DIF</span></td><td>25 / 36</td><td class="stat-bonus"><strong>69,4%</strong></td></tr>
+<tr><td>2</td><td class="team-col"><strong>Baggio R.</strong> <span class="role-tag">ATT</span></td><td>20 / 31</td><td class="stat-bonus"><strong>64,5%</strong></td></tr>
+<tr><td>3</td><td class="team-col"><strong>Domizzi M.</strong> <span class="role-tag">DIF</span></td><td>25 / 41</td><td class="stat-bonus"><strong>61,0%</strong></td></tr>
+<tr><td>4</td><td class="team-col"><strong>Di Vaio M.</strong> <span class="role-tag">ATT</span></td><td>28 / 46</td><td class="stat-bonus"><strong>60,9%</strong></td></tr>
+<tr><td>5</td><td class="team-col"><strong>Pato</strong> <span class="role-tag">ATT</span></td><td>26 / 43</td><td class="stat-bonus"><strong>60,5%</strong></td></tr>
+<tr><td>6</td><td class="team-col"><strong>Maresca</strong> <span class="role-tag">CEN</span></td><td>21 / 35</td><td class="stat-bonus"><strong>60,0%</strong></td></tr>
+<tr><td>7</td><td class="team-col"><strong>Marazzina</strong> <span class="role-tag">ATT</span></td><td>19 / 32</td><td class="stat-bonus"><strong>59,4%</strong></td></tr>
+<tr><td>8</td><td class="team-col"><strong>Pellissier</strong> <span class="role-tag">ATT</span></td><td>40 / 68</td><td class="stat-bonus"><strong>58,8%</strong></td></tr>
+<tr><td>9</td><td class="team-col"><strong>Aronica</strong> <span class="role-tag">DIF</span></td><td>21 / 36</td><td class="stat-bonus"><strong>58,3%</strong></td></tr>
+<tr><td>10</td><td class="team-col"><strong>Alves B.</strong> <span class="role-tag">DIF</span></td><td>21 / 36</td><td class="stat-bonus"><strong>58,3%</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
     </div>
 
     <footer class="site-footer">

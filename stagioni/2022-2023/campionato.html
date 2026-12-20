@@ -220,7 +220,7 @@
         (function () {
             const TEAM_COLORS = {
                 "A.C. Lemonsoda": "#2d6a4f",
-                "F.T. Merengues": "#475569",
+                "F.T. Merengues": "linear-gradient(180deg, #a78bfa 0% 12%, #ffffff 12% 88%, #a78bfa 88% 100%)",
                 "S.S. Serenissimi": "#1d4ed8",
                 "A.C. Equinox": "#d97706",
                 "F.C. Gotto": "#0891b2",
@@ -265,7 +265,7 @@
 
                 const barEl = document.createElement("div");
                 barEl.className = "race-bar";
-                barEl.style.backgroundColor = TEAM_COLORS[t.name] || "#2d6a4f";
+                barEl.style.background = TEAM_COLORS[t.name] || "#2d6a4f"; if (t.name === "F.T. Merengues") barEl.style.boxShadow = "inset 0 0 0 1px rgba(148, 163, 184, 0.45), 0 1px 2px rgba(15, 23, 42, 0.12)";
                 barEl.style.width = "0%";
 
                 const valEl = document.createElement("span");
